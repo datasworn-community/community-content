@@ -72,3 +72,17 @@ packages:
     schemaLine: "0.3"
     description: "Datasworn JSON data for Revenant, a post-apocalyptic ruleset by Killian Gillespie, based on Starforged."
     license: "CC-BY-SA-4.0"
+
+  - id: cyberforged
+    type: expansion
+    source: source_data/cyberforged
+    packageName: "@datasworn-community/cyberforged"
+    schemaLine: "0.3"
+    description: "Datasworn JSON data for Cyberforged by Tim Tuinstra."
+    license: "CC-BY-4.0"
+    dependencies:
+      - starforged
+    publishDependencies:
+      - id: starforged
+        packageName: "@datasworn-community/starforged"
+        schemaLine: "0.3"

@@ -1,0 +1,1161 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+oracles:
+  infiltration:
+    name: Infiltration Oracles
+    canonical_name: Infiltration
+    type: oracle_collection
+    oracle_type: tables
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    contents:
+      payload:
+        name: Site Payload
+        oracle_type: table_text
+        type: oracle_rollable
+        _source:
+          <<: *Source
+        rows:
+          - roll: { min: 1, max: 3 }
+            text: CEO contact list
+          - roll: { min: 4, max: 5 }
+            text: CEO call history
+          - roll: { min: 6, max: 7 }
+            text: Missing personnel files
+          - roll: { min: 8, max: 10 }
+            text: Merger info
+          - roll: { min: 11, max: 12 }
+            text: Marketing data on clients
+          - roll: { min: 13, max: 15 }
+            text: Security configuration for another location
+          - roll: { min: 16, max: 17 }
+            text: Engineer's notes on R&D tech
+          - roll: { min: 18, max: 20 }
+            text: Explicit communication between two married individuals.
+          - roll: { min: 21, max: 22 }
+            text: Pictures of two important figures
+          - roll: { min: 23, max: 24 }
+            text: Pictures of health and safety violations
+          - roll: { min: 25, max: 27 }
+            text: Pictures of suspected faction members
+          - roll: { min: 28, max: 29 }
+            text: Progress report on criminal investigation
+          - roll: { min: 30, max: 32 }
+            text: Corporate internal memo
+          - roll: { min: 33, max: 34 }
+            text: Collection of schedules of VPs, CEOs and other important figures.
+          - roll: { min: 35, max: 37 }
+            text: Names of double agents
+          - roll: { min: 38, max: 39 }
+            text: Account keys
+          - roll: { min: 40, max: 42 }
+            text: The hidden home address of a popular celebrity
+          - roll: { min: 43, max: 44 }
+            text: Paparazzo data
+          - roll: { min: 45, max: 47 }
+            text: Voice recording of a shadow-deal
+          - roll: { min: 48, max: 49 }
+            text: Office floor plans
+          - roll: { min: 50, max: 51 }
+            text: Warehouse floor plans
+          - roll: { min: 52, max: 53 }
+            text: Starlet/exec will
+          - roll: { min: 54, max: 56 }
+            text: WitSec list
+          - roll: { min: 57, max: 58 }
+            text: Copy of yet to be released episode of popular show
+          - roll: { min: 59, max: 61 }
+            text: Scientist warning letters
+          - roll: { min: 62, max: 63 }
+            text: Proprietary narcotic recipe
+          - roll: { min: 64, max: 66 }
+            text: Invitation to celeb event
+          - roll: { min: 67, max: 68 }
+            text: Beta copy of a highly anticipated game
+          - roll: { min: 69, max: 71 }
+            text: Vault door code
+          - roll: { min: 72, max: 73 }
+            text: Communication between faction PR team and the media.
+          - roll: { min: 74, max: 76 }
+            text: Shift schedules.
+          - roll: { min: 77, max: 78 }
+            text: Personal data *
+          - roll: { min: 79, max: 81 }
+            text: Shipping timelines
+          - roll: { min: 82, max: 83 }
+            text: A stack of birth certificates.
+          - roll: { min: 84, max: 85 }
+            text: Restaurant's secret sauce recipe
+          - roll: { min: 86, max: 88 }
+            text: The original, unpublished, report of a journalist
+          - roll: { min: 89, max: 90 }
+            text: Research papers
+          - roll: { min: 91, max: 92 }
+            text: Decryption / Encryption codes
+          - roll: { min: 93, max: 95 }
+            text: The real identity of a mysterious fixer
+          - roll: { min: 96, max: 97 }
+            text: Invitation to a major corporate event
+          - roll: { min: 98, max: 99 }
+            text: Unfiled patent information on new vehicle / cybernetic.
+          - roll: { min: 100, max: 100 }
+            <<: &DescriptorFocus
+              text: '[Descriptor](datasworn:oracle_rollable:starforged/core/descriptor) + [Focus](datasworn:oracle_rollable:starforged/core/focus)'
+              oracle_rolls:
+                - oracle: oracle_rollable:starforged/core/descriptor
+                  auto: true
+                - oracle: oracle_rollable:starforged/core/focus
+                  auto: true
+    collections:
+      access:
+        name: Access
+        <<: &Site
+          oracle_type: tables
+          type: oracle_collection
+          _source:
+            <<: *Source
+        contents:
+          area:
+            <<: &Area
+              name: Area
+              oracle_type: table_text
+              type: oracle_rollable
+              _source:
+                <<: *Source
+            rows:
+              - roll: { min: 1, max: 12 }
+                text: Corridor
+              - roll: { min: 13, max: 24 }
+                text: Stairs or stairwell
+              - roll: { min: 25, max: 38 }
+                text: Lift / elevator
+              - roll: { min: 39, max: 50 }
+                text: Catwalk or Bridge
+              - roll: { min: 51, max: 62 }
+                text: Vertical shaft or Ladder
+              - roll: { min: 63, max: 74 }
+                text: Crawl space or air-duct
+              - roll: { min: 75, max: 86 }
+                text: Landing
+              - roll: { min: 87, max: 100 }
+                text: Balcony
+          feature:
+            <<: &Feature
+              name: Feature
+              oracle_type: table_text
+              type: oracle_rollable
+              _source:
+                <<: *Source
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Abandoned gear
+              - roll: { min: 9, max: 16 }
+                text: Blood trail
+              - roll: { min: 17, max: 26 }
+                text: Breached door or hatch
+              - roll: { min: 27, max: 33 }
+                text: Corpse
+              - roll: { min: 34, max: 42 }
+                text: Jack-in point
+              - roll: { min: 43, max: 49 }
+                text: Flickering overhead LEDs
+              - roll: { min: 50, max: 56 }
+                text: Leaking pipes
+              - roll: { min: 57, max: 65 }
+                text: Opened or missing floor panels
+              - roll: { min: 66, max: 72 }
+                text: Unidentified organic substance
+              - roll: { min: 73, max: 79 }
+                text: Ruined drone
+              - roll: { min: 80, max: 86 }
+                text: Graffiti
+              - roll: { min: 87, max: 93 }
+                text: Audible music
+              - roll: { min: 94, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: &Danger
+              name: Danger
+              oracle_type: table_text
+              type: oracle_rollable
+              _source:
+                <<: *Source
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Alarm triggered
+              - roll: { min: 11, max: 20 }
+                text: Remote controlled defenses
+              - roll: { min: 21, max: 30 }
+                text: Blocked or sealed path
+              - roll: { min: 31, max: 40 }
+                text: Stumble onto ongoing crime
+              - roll: { min: 41, max: 50 }
+                text: Foe closes in
+              - roll: { min: 51, max: 60 }
+                text: Bystanders block the way
+              - roll: { min: 61, max: 70 }
+                text: Hazardous environmental change
+              - roll: { min: 71, max: 80 }
+                text: Entered a network dark-zone
+              - roll: { min: 81, max: 90 }
+                text: Concealment or disguise fails
+              - roll: { min: 91, max: 98 }
+                <<: &ActionTheme
+                  text: '[Action](datasworn:oracle_rollable:starforged/core/action) + [Theme](datasworn:oracle_rollable:starforged/core/theme)'
+                  oracle_rolls:
+                    - oracle: oracle_rollable:starforged/core/action
+                      auto: true
+                    - oracle: oracle_rollable:starforged/core/theme
+                      auto: true
+              - roll: { min: 99, max: 100 }
+                <<: &RollTwice
+                  text: Roll twice
+                  oracle_rolls:
+                    - number_of_rolls: 2
+                      auto: true
+          opportunity:
+            <<: &Opportunity
+              name: Opportunity
+              oracle_type: table_text
+              type: oracle_rollable
+              _source:
+                <<: *Source
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Directions, shortcut or alternate path
+              - roll: { min: 18, max: 34 }
+                text: Encounter with an unlikely ally
+              - roll: { min: 35, max: 50 }
+                text: Distinct lack of security cameras
+              - roll: { min: 51, max: 67 }
+                text: Opening to outmaneuver or escape a threat or foe
+              - roll: { min: 68, max: 83 }
+                text: Useful equipment
+              - roll: { min: 84, max: 100 }
+                text: Useful knowledge
+      residential:
+        name: Residential
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Security office
+              - roll: { min: 9, max: 16 }
+                text: Bathroom (communal)
+              - roll: { min: 17, max: 26 }
+                text: Living space (inhabited)
+              - roll: { min: 27, max: 34 }
+                text: Communal space
+              - roll: { min: 35, max: 42 }
+                text: Living space (converted to gym)
+              - roll: { min: 43, max: 50 }
+                text: Maintenance room
+              - roll: { min: 51, max: 58 }
+                text: Parking garage
+              - roll: { min: 59, max: 66 }
+                text: Living space (converted to office)
+              - roll: { min: 67, max: 76 }
+                text: Attic
+              - roll: { min: 77, max: 86 }
+                text: Reception
+              - roll: { min: 87, max: 100 }
+                text: Laundry room
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Wandering pet
+              - roll: { min: 6, max: 12 }
+                text: Audible music
+              - roll: { min: 13, max: 17 }
+                text: Smell of rotting foods
+              - roll: { min: 18, max: 22 }
+                text: Graffiti tags
+              - roll: { min: 23, max: 28 }
+                text: Unopened mail
+              - roll: { min: 29, max: 33 }
+                text: Unusual art
+              - roll: { min: 34, max: 38 }
+                text: Small makeshift altar or shrine
+              - roll: { min: 39, max: 43 }
+                text: Flickering LED signage
+              - roll: { min: 44, max: 49 }
+                text: Multilevel layout
+              - roll: { min: 50, max: 54 }
+                text: Sounds of snoring
+              - roll: { min: 55, max: 59 }
+                text: Sounds of movement
+              - roll: { min: 60, max: 64 }
+                text: Damaged hospitality monitors
+              - roll: { min: 65, max: 69 }
+                text: Rubble or debris
+              - roll: { min: 70, max: 75 }
+                text: Sounds of gaming
+              - roll: { min: 76, max: 80 }
+                text: Ad-hoc memorial
+              - roll: { min: 81, max: 85 }
+                text: Commercial AR everywhere
+              - roll: { min: 86, max: 90 }
+                text: Weird smells
+              - roll: { min: 91, max: 95 }
+                text: Abandoned weapons
+              - roll: { min: 96, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Rampant disease
+              - roll: { min: 11, max: 20 }
+                text: Breached or broken structure
+              - roll: { min: 21, max: 30 }
+                text: Critter infestation
+              - roll: { min: 31, max: 40 }
+                text: Distressing signs of violence or death
+              - roll: { min: 41, max: 50 }
+                text: Foe approaches or lurks in concealment
+              - roll: { min: 51, max: 60 }
+                text: Fragile structural integrity
+              - roll: { min: 61, max: 70 }
+                text: Unable to stay anonymous
+              - roll: { min: 71, max: 80 }
+                text: Distressing written message
+              - roll: { min: 81, max: 90 }
+                text: Locals become hostile
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Master key or keypad
+              - roll: { min: 18, max: 34 }
+                text: Hidden stash of confiscated goods
+              - roll: { min: 35, max: 50 }
+                text: Overheard useful info about the site from a local
+              - roll: { min: 51, max: 67 }
+                text: Useful equipment
+              - roll: { min: 68, max: 83 }
+                text: Encounter an unlikely ally
+              - roll: { min: 84, max: 100 }
+                text: Potential safehouse opportunity for the future
+      commercial:
+        name: Commercial
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 11 }
+                text: Security
+              - roll: { min: 12, max: 22 }
+                text: Sales floor
+              - roll: { min: 23, max: 35 }
+                text: Storage
+              - roll: { min: 36, max: 46 }
+                text: Management office
+              - roll: { min: 47, max: 57 }
+                text: Common space
+              - roll: { min: 58, max: 68 }
+                text: Food court
+              - roll: { min: 69, max: 79 }
+                text: Break room
+              - roll: { min: 80, max: 90 }
+                text: Vault
+              - roll: { min: 91, max: 100 }
+                text: Hidden backroom
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Smell of rotting foods
+              - roll: { min: 9, max: 16 }
+                text: Leaking pipes
+              - roll: { min: 17, max: 26 }
+                text: Automated commercial over intercom system
+              - roll: { min: 27, max: 33 }
+                text: Muzak
+              - roll: { min: 34, max: 42 }
+                text: Signs of struggle
+              - roll: { min: 43, max: 49 }
+                text: Sealed or locked containers
+              - roll: { min: 50, max: 56 }
+                text: Tools
+              - roll: { min: 57, max: 65 }
+                text: Written manifest
+              - roll: { min: 66, max: 72 }
+                text: Screaming toddlers
+              - roll: { min: 73, max: 79 }
+                text: Self-checkouts
+              - roll: { min: 80, max: 86 }
+                text: Automated Floor Staff
+              - roll: { min: 87, max: 93 }
+                text: HAZMAT suit storage
+              - roll: { min: 94, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Remote controlled defenses
+              - roll: { min: 11, max: 20 }
+                text: Silent alarm triggered
+              - roll: { min: 21, max: 30 }
+                text: All exits sealed
+              - roll: { min: 31, max: 40 }
+                text: Foe approaches
+              - roll: { min: 41, max: 50 }
+                text: Booby trap
+              - roll: { min: 51, max: 60 }
+                text: Unsettling sound or smell
+              - roll: { min: 61, max: 70 }
+                text: Dreadful scene of death or violence
+              - roll: { min: 71, max: 80 }
+                text: Locked or sealed door
+              - roll: { min: 81, max: 90 }
+                text: Police are already on site
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Helpful AI
+              - roll: { min: 18, max: 34 }
+                text: Encounter an unlikely ally
+              - roll: { min: 35, max: 50 }
+                text: Unguarded merchandise
+              - roll: { min: 51, max: 67 }
+                text: Keycard or access code
+              - roll: { min: 68, max: 83 }
+                text: Useful equipment
+              - roll: { min: 84, max: 100 }
+                text: Unique prototype
+      technical:
+        name: Technical
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 11 }
+                text: Security
+              - roll: { min: 12, max: 22 }
+                text: Sales floor
+              - roll: { min: 23, max: 35 }
+                text: Storage
+              - roll: { min: 36, max: 46 }
+                text: Management office
+              - roll: { min: 47, max: 57 }
+                text: Break room
+              - roll: { min: 58, max: 68 }
+                text: Meeting room
+              - roll: { min: 69, max: 79 }
+                text: Server room
+              - roll: { min: 80, max: 90 }
+                text: Open floor plan
+              - roll: { min: 91, max: 100 }
+                text: CCTV room
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 9 }
+                text: Jack-in point
+              - roll: { min: 10, max: 18 }
+                text: Gaming devices / interfaces
+              - roll: { min: 19, max: 27 }
+                text: Unstocked shelves
+              - roll: { min: 28, max: 36 }
+                text: Muzak
+              - roll: { min: 37, max: 46 }
+                text: Leaking pipes
+              - roll: { min: 47, max: 55 }
+                text: CCTV cameras
+              - roll: { min: 56, max: 64 }
+                text: Metal detectors
+              - roll: { min: 65, max: 73 }
+                text: Broken appliances
+              - roll: { min: 74, max: 82 }
+                text: Self-checkouts
+              - roll: { min: 83, max: 91 }
+                text: Automated Floor Staff
+              - roll: { min: 92, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Fire or energy surge
+              - roll: { min: 11, max: 20 }
+                text: Dreadful scene of death or violence
+              - roll: { min: 21, max: 30 }
+                text: Sabotaged equipment
+              - roll: { min: 31, max: 40 }
+                text: Puzzling locking mechanism
+              - roll: { min: 41, max: 50 }
+                text: Corrosive leak
+              - roll: { min: 51, max: 60 }
+                text: Remote controlled defenses
+              - roll: { min: 61, max: 70 }
+                text: Biometric readers
+              - roll: { min: 71, max: 80 }
+                text: Biological critter defenses
+              - roll: { min: 81, max: 90 }
+                text: Hazardous gas trap triggered
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Helpful AI
+              - roll: { min: 18, max: 34 }
+                text: Advanced or experimental equipment
+              - roll: { min: 35, max: 50 }
+                text: Keycard or access code
+              - roll: { min: 51, max: 67 }
+                text: Distinct lack of security cameras
+              - roll: { min: 68, max: 83 }
+                text: Unique prototype
+              - roll: { min: 84, max: 100 }
+                text: Unsecured data storage
+      community:
+        name: Community
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Security
+              - roll: { min: 9, max: 16 }
+                text: Seating area
+              - roll: { min: 17, max: 26 }
+                text: VIP Area
+              - roll: { min: 27, max: 34 }
+                text: Kitchen
+              - roll: { min: 35, max: 42 }
+                text: Equipment storage
+              - roll: { min: 43, max: 50 }
+                text: Locker room
+              - roll: { min: 51, max: 58 }
+                text: Laundry
+              - roll: { min: 59, max: 66 }
+                text: Restrooms
+              - roll: { min: 67, max: 76 }
+                text: Seating area
+              - roll: { min: 77, max: 86 }
+                text: Bathroom
+              - roll: { min: 87, max: 100 }
+                text: Office
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 9 }
+                text: Expensive equipment
+              - roll: { min: 10, max: 18 }
+                text: Schedule billboard
+              - roll: { min: 19, max: 27 }
+                text: Automated announcements
+              - roll: { min: 28, max: 36 }
+                text: Gang tags
+              - roll: { min: 37, max: 46 }
+                text: Locked doors
+              - roll: { min: 47, max: 55 }
+                text: Cheap equipment
+              - roll: { min: 56, max: 64 }
+                text: Drunk / collapsed people
+              - roll: { min: 65, max: 73 }
+                text: One way mirror glass
+              - roll: { min: 74, max: 82 }
+                text: Sounds of exercise
+              - roll: { min: 83, max: 91 }
+                text: Children making noise
+              - roll: { min: 92, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Locals become hostile
+              - roll: { min: 11, max: 20 }
+                text: Breached or broken structure
+              - roll: { min: 21, max: 30 }
+                text: Puzzling locking mechanism
+              - roll: { min: 31, max: 40 }
+                text: Locked or sealed door
+              - roll: { min: 41, max: 50 }
+                text: Biometric readers
+              - roll: { min: 51, max: 60 }
+                text: Critter infestation
+              - roll: { min: 61, max: 70 }
+                text: Fragile structural integrity
+              - roll: { min: 71, max: 80 }
+                text: Dreadful scene of death or violence
+              - roll: { min: 81, max: 90 }
+                text: Foe lurks in concealment
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Chance to blend in or avoid a danger
+              - roll: { min: 18, max: 34 }
+                text: Site details
+              - roll: { min: 35, max: 50 }
+                text: Secure area offers a moment of peace
+              - roll: { min: 51, max: 67 }
+                text: Clues to ongoing events and staff
+              - roll: { min: 68, max: 83 }
+                text: Helpful hospitality drone
+              - roll: { min: 84, max: 100 }
+                text: Encounter an unlikely ally
+      corporate:
+        name: Corporate
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 6 }
+                text: Security
+              - roll: { min: 7, max: 11 }
+                text: Reception
+              - roll: { min: 12, max: 16 }
+                text: Cubicle space
+              - roll: { min: 17, max: 22 }
+                text: Open floor plan space
+              - roll: { min: 23, max: 27 }
+                text: Middle management office
+              - roll: { min: 28, max: 34 }
+                text: VP office
+              - roll: { min: 35, max: 39 }
+                text: Server room
+              - roll: { min: 40, max: 44 }
+                text: Business floor
+              - roll: { min: 45, max: 49 }
+                text: Maintenance closet
+              - roll: { min: 50, max: 57 }
+                text: Office restaurant
+              - roll: { min: 58, max: 63 }
+                text: Bathroom
+              - roll: { min: 64, max: 68 }
+                text: Office gym
+              - roll: { min: 69, max: 73 }
+                text: Office kitchen
+              - roll: { min: 74, max: 78 }
+                text: Lounge
+              - roll: { min: 79, max: 84 }
+                text: Garden
+              - roll: { min: 85, max: 89 }
+                text: Meeting / conference room
+              - roll: { min: 90, max: 95 }
+                text: CCTV room
+              - roll: { min: 96, max: 100 }
+                text: Executive Parking
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Locked blast doors
+              - roll: { min: 6, max: 12 }
+                text: Control terminal
+              - roll: { min: 13, max: 17 }
+                text: Air conditioning
+              - roll: { min: 18, max: 22 }
+                text: Closed gas vents
+              - roll: { min: 23, max: 27 }
+                text: Map of office floors
+              - roll: { min: 28, max: 34 }
+                text: Smell of soy-kaffe
+              - roll: { min: 35, max: 39 }
+                text: Automated intercom messages
+              - roll: { min: 40, max: 44 }
+                text: Corporate Mantra posters
+              - roll: { min: 45, max: 51 }
+                text: Bright lighting
+              - roll: { min: 52, max: 56 }
+                text: AR wall art
+              - roll: { min: 57, max: 61 }
+                text: Sliding doors
+              - roll: { min: 62, max: 66 }
+                text: One-way glass
+              - roll: { min: 67, max: 73 }
+                text: Locker room
+              - roll: { min: 74, max: 78 }
+                text: Exterior elevators
+              - roll: { min: 79, max: 85 }
+                text: Intricate control panel
+              - roll: { min: 86, max: 90 }
+                text: Exhausted workers
+              - roll: { min: 91, max: 95 }
+                text: Loose floor panels
+              - roll: { min: 96, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Biometric readers
+              - roll: { min: 11, max: 20 }
+                text: Displays reveal a new threat elsewhere in this site
+              - roll: { min: 21, max: 30 }
+                text: Automated defenses
+              - roll: { min: 31, max: 40 }
+                text: Puzzling security device
+              - roll: { min: 41, max: 50 }
+                text: Evidence of sinister experiments
+              - roll: { min: 51, max: 60 }
+                text: Biological infestation
+              - roll: { min: 61, max: 70 }
+                text: Sounds of heightened security
+              - roll: { min: 71, max: 80 }
+                text: Disturbing evidence of exploited labor
+              - roll: { min: 81, max: 90 }
+                text: Silent alarm triggered
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Keycard or access code
+              - roll: { min: 18, max: 34 }
+                text: Encounter an unlikely ally
+              - roll: { min: 35, max: 50 }
+                text: Helpful AI
+              - roll: { min: 51, max: 67 }
+                text: Unsecured data storage
+              - roll: { min: 68, max: 83 }
+                text: Cache of weapons or ammo
+              - roll: { min: 84, max: 100 }
+                text: Logs showing the patterns of VPs and Execs
+      industrial:
+        name: Industrial
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 11 }
+                text: Security
+              - roll: { min: 12, max: 22 }
+                text: Storage
+              - roll: { min: 23, max: 35 }
+                text: Processing
+              - roll: { min: 36, max: 46 }
+                text: Assembly lines
+              - roll: { min: 47, max: 57 }
+                text: Vat room
+              - roll: { min: 58, max: 68 }
+                text: Garage
+              - roll: { min: 69, max: 79 }
+                text: Management office
+              - roll: { min: 80, max: 90 }
+                text: Shipping Container
+              - roll: { min: 91, max: 100 }
+                text: CCTV room
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Assortment of critters
+              - roll: { min: 9, max: 17 }
+                text: Hissing pipes
+              - roll: { min: 18, max: 25 }
+                text: Loose floorpanels
+              - roll: { min: 26, max: 34 }
+                text: Scaffolding
+              - roll: { min: 35, max: 42 }
+                text: Heavy machinery
+              - roll: { min: 43, max: 50 }
+                text: Control terminal
+              - roll: { min: 51, max: 58 }
+                text: Flickering status monitors
+              - roll: { min: 59, max: 67 }
+                text: Sharp ozone smell
+              - roll: { min: 68, max: 76 }
+                text: Multilevel layout
+              - roll: { min: 77, max: 84 }
+                text: Vats of chemicals or gas
+              - roll: { min: 85, max: 92 }
+                text: Sealed containers
+              - roll: { min: 93, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Fire or energy surge
+              - roll: { min: 11, max: 20 }
+                text: Hazardous materials
+              - roll: { min: 21, max: 30 }
+                text: Toxic environment
+              - roll: { min: 31, max: 40 }
+                text: Signs of broken quarantine
+              - roll: { min: 41, max: 50 }
+                text: Claustrophobic spaces
+              - roll: { min: 51, max: 60 }
+                text: Fragile structural integrity
+              - roll: { min: 61, max: 70 }
+                text: Critter infestation
+              - roll: { min: 71, max: 80 }
+                text: Dangerous machinery
+              - roll: { min: 81, max: 90 }
+                text: Signs of a horrific death
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Helpful vehicle or transport
+              - roll: { min: 18, max: 34 }
+                text: Valuable cargo
+              - roll: { min: 35, max: 50 }
+                text: Rare or valuable resource
+              - roll: { min: 51, max: 67 }
+                text: Useful equipment
+              - roll: { min: 68, max: 83 }
+                text: Useful navigational or shipping data
+              - roll: { min: 84, max: 100 }
+                text: Chance to restore power or function
+      medical:
+        name: Medical
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 7 }
+                text: Security
+              - roll: { min: 8, max: 13 }
+                text: Waiting room
+              - roll: { min: 14, max: 19 }
+                text: Office
+              - roll: { min: 20, max: 26 }
+                text: Reception
+              - roll: { min: 27, max: 32 }
+                text: Furnace room
+              - roll: { min: 33, max: 40 }
+                text: Clean room
+              - roll: { min: 41, max: 46 }
+                text: Emergency
+              - roll: { min: 47, max: 52 }
+                text: Cold storage
+              - roll: { min: 53, max: 58 }
+                text: Bathroom
+              - roll: { min: 59, max: 67 }
+                text: Sealed room
+              - roll: { min: 68, max: 74 }
+                text: Admin
+              - roll: { min: 75, max: 80 }
+                text: Decontamination room
+              - roll: { min: 81, max: 86 }
+                text: CCTV room
+              - roll: { min: 87, max: 92 }
+                text: Surgery room
+              - roll: { min: 93, max: 100 }
+                text: Cybernetic storage
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 7 }
+                text: Covered corpse
+              - roll: { min: 8, max: 14 }
+                text: Blood spatters
+              - roll: { min: 15, max: 21 }
+                text: Medical equipment
+              - roll: { min: 22, max: 28 }
+                text: Sleeping doctor
+              - roll: { min: 29, max: 35 }
+                text: Improvised ER bed
+              - roll: { min: 36, max: 42 }
+                text: Medical monitors
+              - roll: { min: 43, max: 49 }
+                text: Sounds of grief
+              - roll: { min: 50, max: 56 }
+                text: Sounds of relief
+              - roll: { min: 57, max: 63 }
+                text: Running footsteps
+              - roll: { min: 64, max: 70 }
+                text: Pile of cyberlimbs
+              - roll: { min: 71, max: 77 }
+                text: Locked medicine cupboards
+              - roll: { min: 78, max: 84 }
+                text: AR headstone markers
+              - roll: { min: 85, max: 91 }
+                text: News reporter giving report
+              - roll: { min: 92, max: 98 }
+                text: HAZMAT suit storage
+              - roll: { min: 99, max: 100 }
+                text: Descriptor + Focus
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Remote controlled defenses
+              - roll: { min: 11, max: 20 }
+                text: Signs of broken quarantine
+              - roll: { min: 21, max: 30 }
+                text: Unable to stay anonymous
+              - roll: { min: 31, max: 40 }
+                text: Biometric readers
+              - roll: { min: 41, max: 50 }
+                text: Hazardous materials
+              - roll: { min: 51, max: 60 }
+                text: Unsettling sound or smell
+              - roll: { min: 61, max: 70 }
+                text: Lured into danger by cries of pain
+              - roll: { min: 71, max: 80 }
+                text: Evidence of a virulent disease
+              - roll: { min: 81, max: 90 }
+                text: Erratic patient on the loose
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Helpful medical bot
+              - roll: { min: 18, max: 34 }
+                text: Unsupervised prescribed meds
+              - roll: { min: 35, max: 50 }
+                text: Useful medical equipment
+              - roll: { min: 51, max: 67 }
+                text: Hippocratic oath adhering doctor
+              - roll: { min: 68, max: 83 }
+                text: Keycard or access code
+              - roll: { min: 84, max: 100 }
+                text: Secure area offers a moment of peace
+      criminal:
+        name: Criminal
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Security
+              - roll: { min: 9, max: 16 }
+                text: Reception
+              - roll: { min: 17, max: 26 }
+                text: Kitchen
+              - roll: { min: 27, max: 33 }
+                text: Bathroom
+              - roll: { min: 34, max: 42 }
+                text: Living room
+              - roll: { min: 43, max: 49 }
+                text: Armory
+              - roll: { min: 50, max: 56 }
+                text: Hidden storage
+              - roll: { min: 57, max: 65 }
+                text: CCTV room
+              - roll: { min: 66, max: 72 }
+                text: Garage
+              - roll: { min: 73, max: 79 }
+                text: Secure vault
+              - roll: { min: 80, max: 86 }
+                text: Dining room
+              - roll: { min: 87, max: 93 }
+                text: Lounge
+              - roll: { min: 94, max: 100 }
+                text: Makeshift bedroom
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 8 }
+                text: Written logs or logpad
+              - roll: { min: 9, max: 16 }
+                text: Pile of narcotics
+              - roll: { min: 17, max: 26 }
+                text: Pile of bodybags
+              - roll: { min: 27, max: 33 }
+                text: Sounds of gambling machines
+              - roll: { min: 34, max: 42 }
+                text: Liquor cabinet
+              - roll: { min: 43, max: 49 }
+                text: Weapons workbench
+              - roll: { min: 50, max: 56 }
+                text: Smells of urine
+              - roll: { min: 57, max: 65 }
+                text: Faint beat of music
+              - roll: { min: 66, max: 72 }
+                text: Weapons cabinet
+              - roll: { min: 73, max: 79 }
+                text: Busted furniture
+              - roll: { min: 80, max: 86 }
+                text: Graffiti
+              - roll: { min: 87, max: 93 }
+                text: One-way glass
+              - roll: { min: 94, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Foe approaches
+              - roll: { min: 11, max: 20 }
+                text: Dreadful scene of death or violence
+              - roll: { min: 21, max: 30 }
+                text: Sirens heard outside
+              - roll: { min: 31, max: 40 }
+                text: Fragile structural integrity
+              - roll: { min: 41, max: 50 }
+                text: Locked or sealed door
+              - roll: { min: 51, max: 60 }
+                text: Volatile materials
+              - roll: { min: 61, max: 70 }
+                text: Foe lurks in concealment
+              - roll: { min: 71, max: 80 }
+                text: Criminal infestation
+              - roll: { min: 81, max: 90 }
+                text: Critter infestation
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Cache of weapons or ammo
+              - roll: { min: 18, max: 34 }
+                text: Intact barricade or protected area
+              - roll: { min: 35, max: 50 }
+                text: Hidden stash of valuable contraband
+              - roll: { min: 51, max: 67 }
+                text: Unusual or rare specimen
+              - roll: { min: 68, max: 83 }
+                text: Keycard or access code
+              - roll: { min: 84, max: 100 }
+                text: Records of ongoing criminal activity
+      municipal:
+        name: Municipal
+        <<: *Site
+        contents:
+          area:
+            <<: *Area
+            rows:
+              - roll: { min: 1, max: 6 }
+                text: Security
+              - roll: { min: 7, max: 12 }
+                text: Reception
+              - roll: { min: 13, max: 19 }
+                text: Office
+              - roll: { min: 20, max: 25 }
+                text: Cubicle space
+              - roll: { min: 26, max: 31 }
+                text: Communal space
+              - roll: { min: 32, max: 39 }
+                text: Vehicle bay
+              - roll: { min: 40, max: 45 }
+                text: Admin
+              - roll: { min: 46, max: 51 }
+                text: Holding cell
+              - roll: { min: 52, max: 57 }
+                text: Library
+              - roll: { min: 58, max: 63 }
+                text: Power generator room
+              - roll: { min: 64, max: 70 }
+                text: Armory
+              - roll: { min: 71, max: 76 }
+                text: Mess hall
+              - roll: { min: 77, max: 82 }
+                text: Bunk room
+              - roll: { min: 83, max: 88 }
+                text: Kitchen
+              - roll: { min: 89, max: 94 }
+                text: Class room / meeting room
+              - roll: { min: 95, max: 100 }
+                text: CCTV room
+          feature:
+            <<: *Feature
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: HAZMAT suit storage
+              - roll: { min: 11, max: 20 }
+                text: Control terminal
+              - roll: { min: 21, max: 30 }
+                text: Emergency siren blaring
+              - roll: { min: 31, max: 40 }
+                text: Floor map
+              - roll: { min: 41, max: 50 }
+                text: Phone booths
+              - roll: { min: 51, max: 60 }
+                text: Written logs or logpad
+              - roll: { min: 61, max: 70 }
+                text: Recorded message
+              - roll: { min: 71, max: 80 }
+                text: Archaic tech
+              - roll: { min: 81, max: 90 }
+                text: Sounds of movement
+              - roll: { min: 91, max: 100 }
+                <<: *DescriptorFocus
+          danger:
+            <<: *Danger
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Remote controlled defenses
+              - roll: { min: 11, max: 20 }
+                text: Sounds of heightened security
+              - roll: { min: 21, max: 30 }
+                text: Biological critter defenses
+              - roll: { min: 31, max: 40 }
+                text: Critter infestation
+              - roll: { min: 41, max: 50 }
+                text: Silent alarm triggered
+              - roll: { min: 51, max: 60 }
+                text: Locked or sealed door
+              - roll: { min: 61, max: 70 }
+                text: Unable to stay anonymous
+              - roll: { min: 71, max: 80 }
+                text: Disturbing evidence of exploited labor
+              - roll: { min: 81, max: 90 }
+                text: Puzzling security device
+              - roll: { min: 91, max: 98 }
+                <<: *ActionTheme
+              - roll: { min: 99, max: 100 }
+                <<: *RollTwice
+          opportunity:
+            <<: *Opportunity
+            rows:
+              - roll: { min: 1, max: 17 }
+                text: Keycard or access code
+              - roll: { min: 18, max: 34 }
+                text: Recorded message reveals helpful aspects of this site
+              - roll: { min: 35, max: 51 }
+                text: Cache of weapons or ammo
+              - roll: { min: 52, max: 68 }
+                text: Hidden stash of valuable contraband
+              - roll: { min: 69, max: 85 }
+                text: Encounter an unlikely ally
+              - roll: { min: 86, max: 100 }
+                text: Overheard useful info about the site from a local
+

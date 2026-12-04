@@ -16,6 +16,7 @@ per-package details.
 | Ironsmith | [`@datasworn-community/ironsmith`](https://www.npmjs.com/package/@datasworn-community/ironsmith) | `source_data/ironsmith` |
 | Ancient Wonders | [`@datasworn-community/ancient-wonders`](https://www.npmjs.com/package/@datasworn-community/ancient-wonders) | `source_data/ancient_wonders` |
 | Revenant | [`@datasworn-community/revenant`](https://www.npmjs.com/package/@datasworn-community/revenant) | `source_data/revenant` |
+| Cyberforged | [`@datasworn-community/cyberforged`](https://www.npmjs.com/package/@datasworn-community/cyberforged)) | `source_data/cyberforged` |
 
 ## Author-Maintained Packages
 

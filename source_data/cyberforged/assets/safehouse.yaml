@@ -1,0 +1,101 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  safehouse:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Safehouse Assets
+    type: asset_collection
+    color: &SafehouseAsset.color '#9aa3ad'
+    contents:
+      common:
+        name: Common Safehouse
+        type: asset
+        <<: &SafehouseAsset
+          category: Safehouse
+          shared: true
+          color: *SafehouseAsset.color
+          _source:
+            <<: *Source
+        options:
+          <<: &Safehouse.options
+            name:
+              label: name
+              field_type: text
+            address:
+              label: address
+              field_type: text
+              value: null
+        controls:
+          secrecy:
+            <<: &Safehouse.secrecy
+              label: secrecy
+              field_type: condition_meter
+              min: 0
+              max: 5
+              value: 5
+              moves:
+                suffer:
+                  - move:cyberforged/heat/face_a_leak
+                recover:
+                  - move:cyberforged/recover/hunker_down
+              controls:
+                watched:
+                  label: watched
+                  field_type: checkbox
+                compromised:
+                  label: compromised
+                  field_type: checkbox
+        attachments:
+          <<: &Safehouse.attachments
+            max: 3
+            assets:
+              - 'asset:cyberforged/module/*'
+        abilities:
+          - text: Safehouse module slot \#1
+          - text: Safehouse module slot \#2
+          - text: Safehouse module slot \#3
+      fortress:
+        name: Fortress Safehouse
+        type: asset
+        <<: *SafehouseAsset
+        options:
+          <<: *Safehouse.options
+        controls:
+          secrecy:
+            <<: *Safehouse.secrecy
+            max: 8
+            value: 8
+        attachments:
+          <<: *Safehouse.attachments
+          max: 2
+        abilities:
+          - text: Safehouse module slot \#1
+          - text: Safehouse module slot \#2
+      flexible:
+        name: Flexible Safehouse
+        type: asset
+        <<: *SafehouseAsset
+        options:
+          <<: *Safehouse.options
+        controls:
+          secrecy:
+            <<: *Safehouse.secrecy
+            max: 3
+            value: 3
+        attachments:
+          <<: *Safehouse.attachments
+          max: 4
+        abilities:
+          - text: Safehouse module slot \#1
+          - text: Safehouse module slot \#2
+          - text: Safehouse module slot \#3
+          - text: Safehouse module slot \#4
