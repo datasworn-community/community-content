@@ -1,0 +1,196 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  lifestyle:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Lifestyle Assets
+    type: asset_collection
+    color: &LifestyleAsset.color '#495790'
+    contents:
+      high:
+        name: High Lifestyle
+        type: asset
+        <<: &LifestyleAsset
+          category: Lifestyle
+          color: *LifestyleAsset.color
+          _source:
+            <<: *Source
+        abilities:
+          - text: &GainPropertyText |-
+              You have many homes. Any time you enter a new residential neighborhood, roll +heart. On a hit, envision a property that you own in this neighborhood. Any time you spend significant time in one of your homes, rather than your safe house, gain +3 momentum and increase your Heat by 2.
+            moves:
+              gain_property:
+                type: move
+                name: Gain Property
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - method: player_choice
+                      roll_options:
+                        - using: stat
+                          stat: heart
+                  text: Any time you enter a new residential neighborhood...
+                text: *GainPropertyText
+                outcomes:
+                  strong_hit:
+                    text: On a __strong hit__, envision a property that you own in this neighborhood. Any time you spend significant time in one of your homes, rather than your safe house, gain +3 momentum and increase your Heat by 2.
+                  weak_hit:
+                    text: On a __weak hit__, envision a property that you own in this neighborhood. Any time you spend significant time in one of your homes, rather than your safe house, gain +3 momentum and increase your Heat by 2.
+                  miss:
+                    text: On a __miss__, you don't own any property in this neighborhood.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Any time you spend significant time in one of your homes, rather than your safe house
+          - text: |-
+              You have one or two loyal staff members that will do almost anything for you. Immediately create a new connection, and mark a bond. Any time you utilize this connection, add an additional +1 to the roll. On a weak hit, they will never ask anything of you, so simply ignore this consequence.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Any time you utilize your loyal staff member connection
+          - text: &UseAssetsText |-
+              You may not have liquidated money, but your lifestyle affords you boundless "assets". Any time you must take -supply, you may roll +wits, and envision how you use those assets to avoid the situation. On a strong hit, do not change your supply track. Your assets or ability to get them comes in clutch. On a weak hit, do not change your supply track but raise one Adversary clock by 1. An enemy may have noticed your acquisition. On a miss, take the -supply as usual, but increase its severity by 1 stage (max -3). Your lifestyle did not cover this particular situation, and relying on it left you stranded.
+            moves:
+              use_lifestyle_assets:
+                type: move
+                name: Use Your Lifestyle Assets
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - method: player_choice
+                      roll_options:
+                        - using: stat
+                          stat: wits
+                  text: Any time you must take -supply...
+                text: *UseAssetsText
+                outcomes:
+                  strong_hit:
+                    text: On a __strong hit__, do not change your supply track. Your assets or ability to get them comes in clutch.
+                  weak_hit:
+                    text: On a __weak hit__, do not change your supply track but raise one Adversary clock by 1. An enemy may have noticed your acquisition.
+                  miss:
+                    text: On a __miss__, take the -supply as usual, but increase its severity by 1 stage (max -3). Your lifestyle did not cover this particular situation, and relying on it left you stranded.
+      medium:
+        name: Medium Lifestyle
+        type: asset
+        <<: *LifestyleAsset
+        abilities:
+          - text: |-
+              You have a good home and can rest comfortably within its walls. Any time you spend significant time in your home, rather than your safe house, gain +2 momentum.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Any time you spend significant time in your home, rather than your safe house
+          - text: |-
+              You have a day job (or had one). Envision the consequences of having (had) a job to your narrative. Even when you leave that job, you retain this asset and benefits. When you roll [Use a Contact](datasworn:move:cyberforged/connection/use_a_connection) or [Forge a Contact](datasworn:move:cyberforged/connection/forge_a_contact) with one of your (ex-)coworkers, add +1 to the roll and take +1 spirit OR +1 momentum on a hit. Envision how the interaction lifted your spirits or helped you press on.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/connection/use_a_connection
+                  - move:cyberforged/connection/forge_a_contact
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: With one of your (ex-)coworkers
+          - text: |-
+              You can look as normal as normal can be, when you want to. When you roll +shades to blend into a crowd, or to present yourself to others as a normal civilian, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - roll_type: action_roll
+                enhances: null
+                trigger:
+                  conditions:
+                    - text: When you make a move to blend into a crowd, or to present yourself to others as a normal civilian
+                      roll_options:
+                        - using: stat
+                          stat: shades
+      low:
+        name: Low Lifestyle
+        type: asset
+        <<: *LifestyleAsset
+        abilities:
+          - text: |-
+              You have a home. It may not be glamorous, but its yours, and very hard to find. Any time you spend significant time in your home by making the [Hunker Down](datasworn:move:cyberforged/recover/hunker_down) move there, rather than your safe house, reduce your Heat by 1 and increase your Safehouse secrecy by 1.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/recover/hunker_down
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: There, rather than your safe house
+          - text: |-
+              You home doubles as a place to crash for other vagrants and friends of yours. You may choose a Connection to have stay at your place, and when you do so, immediately [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship) with them. For as long as they stay in your home, take an additional +1 when making any move with this Connection. Once they become a Contact, immediately mark 1 tick on your Network legacy track.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: For as long as they stay in your home
+          - text: &RelocateText |-
+              You have no problem moving when necessary. Any time you want, or need to, you can roll +shades and add +1 to your roll. On a hit, pick a new neighborhood to establish your home, and immediately reduce your heat two (2). On a miss, immediately Endure Heat (2) instead.
+            moves:
+              relocate:
+                type: move
+                name: Relocate
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - method: player_choice
+                      roll_options:
+                        - using: stat
+                          stat: shades
+                  text: Any time you want, or need to...
+                text: *RelocateText
+                outcomes:
+                  strong_hit:
+                    text: On a __strong hit__, pick a new neighborhood to establish your home, and immediately reduce your heat two (2).
+                  weak_hit:
+                    text: On a __weak hit__, pick a new neighborhood to establish your home, and immediately reduce your heat two (2).
+                  miss:
+                    text: On a __miss__, immediately [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (2) instead.
+      street:
+        name: Street Lifestyle
+        type: asset
+        <<: *LifestyleAsset
+        abilities:
+          - text: |-
+              You don't have a permanent home and street-walkers stick together. Any time you want to, in any type of district, you can always find a place to [Hunker Down](datasworn:move:cyberforged/recover/hunker_down) among the street people. When you make the move, any hit is always a strong hit.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/recover/hunker_down
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Any time you want to
+          - text: |-
+              You know how to get things anywhere you are in the urban city-scape, and can get anything running in the field. When you make the [Resupply](datasworn:move:starforged/recover/resupply) move add +1 and take an additional +1 supply. When you make the [Repair](datasworn:move:starforged/recover/repair) move 'In the field', add +1 repair point on
+            enhance_moves:
+              - enhances:
+                  - move:starforged/recover/resupply
+                  - move:starforged/recover/repair
+                roll_type: action_roll
+              - enhances:
+                  - move:starforged/recover/repair
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you make the [Repair](datasworn:move:starforged/recover/repair) move 'In the field'
+          - text: |-
+              You are practically untraceable. Anytime you must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat), reduce its severity by 1 (minimum 1). You know that on
+              the streets, a little heat actually gives you a bit of leverage. Whenever you [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1), endure it and take +1 momentum.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/heat/endure_heat
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Anytime you must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat)

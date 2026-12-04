@@ -1,0 +1,226 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+oracles:
+  miscellaneous:
+    name: Miscellaneous Oracles
+    canonical_name: Miscellaneous
+    type: oracle_collection
+    oracle_type: tables
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    contents:
+      nightclub_names:
+        name: Nightclub Names
+        oracle_type: table_text
+        type: oracle_rollable
+        _source:
+          <<: *Source
+        rows:
+          - roll: { min: 1, max: 1 }
+            text: All Base
+          - roll: { min: 2, max: 2 }
+            text: Alloy
+          - roll: { min: 3, max: 3 }
+            text: Anarchy
+          - roll: { min: 4, max: 4 }
+            text: Aura
+          - roll: { min: 5, max: 5 }
+            text: Avatar
+          - roll: { min: 6, max: 6 }
+            text: Basque
+          - roll: { min: 7, max: 7 }
+            text: Big Shift
+          - roll: { min: 8, max: 8 }
+            text: Blok
+          - roll: { min: 9, max: 9 }
+            text: Bloom Sun
+          - roll: { min: 10, max: 10 }
+            text: Blue Max
+          - roll: { min: 11, max: 11 }
+            text: Blue Ocean
+          - roll: { min: 12, max: 12 }
+            text: Boulevard3
+          - roll: { min: 13, max: 13 }
+            text: Cameo
+          - roll: { min: 14, max: 14 }
+            text: Chameleon
+          - roll: { min: 15, max: 15 }
+            text: Chrome Fire
+          - roll: { min: 16, max: 16 }
+            text: CloudNyN
+          - roll: { min: 17, max: 17 }
+            text: Club Cabana
+          - roll: { min: 18, max: 18 }
+            text: Club Dillema
+          - roll: { min: 19, max: 19 }
+            text: Club Everest
+          - roll: { min: 20, max: 20 }
+            text: Club Fitoor
+          - roll: { min: 21, max: 21 }
+            text: Club Mood
+          - roll: { min: 22, max: 22 }
+            text: Club Nomade
+          - roll: { min: 23, max: 23 }
+            text: Club Ramala
+          - roll: { min: 24, max: 24 }
+            text: Club Reverie
+          - roll: { min: 25, max: 25 }
+            text: Club Riddle
+          - roll: { min: 26, max: 26 }
+            text: Club Rush
+          - roll: { min: 27, max: 27 }
+            text: Code Aurora
+          - roll: { min: 28, max: 28 }
+            text: Code Silver
+          - roll: { min: 29, max: 29 }
+            text: Connections
+          - roll: { min: 30, max: 30 }
+            text: Cosmo
+          - roll: { min: 31, max: 31 }
+            text: Cyberspace
+          - roll: { min: 32, max: 32 }
+            text: Dalton Royal
+          - roll: { min: 33, max: 33 }
+            text: "D\xE9j\xE0 Vu"
+          - roll: { min: 34, max: 34 }
+            text: Delirium
+          - roll: { min: 35, max: 35 }
+            text: Dolso
+          - roll: { min: 36, max: 36 }
+            text: Downloaders
+          - roll: { min: 37, max: 37 }
+            text: Fantasy Shore
+          - roll: { min: 38, max: 38 }
+            text: Fluxo's
+          - roll: { min: 39, max: 39 }
+            text: Ghostbar
+          - roll: { min: 40, max: 40 }
+            text: H4CK3R Zone
+          - roll: { min: 41, max: 41 }
+            text: Hakkasan
+          - roll: { min: 42, max: 42 }
+            text: I-Kandy
+          - roll: { min: 43, max: 43 }
+            text: Karma Lounge
+          - roll: { min: 44, max: 44 }
+            text: Knockout
+          - roll: { min: 45, max: 45 }
+            text: Krazy 9's
+          - roll: { min: 46, max: 46 }
+            text: "La Tranquillit\xE9"
+          - roll: { min: 47, max: 47 }
+            text: L'Adonis
+          - roll: { min: 48, max: 48 }
+            text: Liquid
+          - roll: { min: 49, max: 49 }
+            text: Lisa's
+          - roll: { min: 50, max: 50 }
+            text: Lost Vibe
+          - roll: { min: 51, max: 51 }
+            text: Mambo Liza
+          - roll: { min: 52, max: 52 }
+            text: Matrixxxx
+          - roll: { min: 53, max: 53 }
+            text: Medusa
+          - roll: { min: 54, max: 54 }
+            text: "Mel\u2019s"
+          - roll: { min: 55, max: 55 }
+            text: Monarchy
+          - roll: { min: 56, max: 56 }
+            text: Moon Under Water
+          - roll: { min: 57, max: 57 }
+            text: Mystic Fun
+          - roll: { min: 58, max: 58 }
+            text: Nebula
+          - roll: { min: 59, max: 59 }
+            text: O3night Club
+          - roll: { min: 60, max: 60 }
+            text: Opera
+          - roll: { min: 61, max: 61 }
+            text: Paara
+          - roll: { min: 62, max: 62 }
+            text: Paperrock
+          - roll: { min: 63, max: 63 }
+            text: Prime 8
+          - roll: { min: 64, max: 64 }
+            text: Propaganda
+          - roll: { min: 65, max: 65 }
+            text: Rayz
+          - roll: { min: 66, max: 66 }
+            text: Red dots
+          - roll: { min: 67, max: 67 }
+            text: Sharpshooters
+          - roll: { min: 68, max: 68 }
+            text: Silverstairs
+          - roll: { min: 69, max: 69 }
+            text: Sin-Q
+          - roll: { min: 70, max: 70 }
+            text: Snakes
+          - roll: { min: 71, max: 71 }
+            text: Sonic Room
+          - roll: { min: 72, max: 72 }
+            text: Spike's
+          - roll: { min: 73, max: 73 }
+            text: Starlight
+          - roll: { min: 74, max: 74 }
+            text: Studio 187
+          - roll: { min: 75, max: 75 }
+            text: Studio 420
+          - roll: { min: 76, max: 76 }
+            text: SWAG
+          - roll: { min: 77, max: 77 }
+            text: Tech Noir
+          - roll: { min: 78, max: 78 }
+            text: The Bouncy
+          - roll: { min: 79, max: 79 }
+            text: The Color of Tech
+          - roll: { min: 80, max: 80 }
+            text: The Cyber Room
+          - roll: { min: 81, max: 81 }
+            text: The Echo
+          - roll: { min: 82, max: 82 }
+            text: The Jungle
+          - roll: { min: 83, max: 83 }
+            text: The Mint
+          - roll: { min: 84, max: 84 }
+            text: The Moneyline
+          - roll: { min: 85, max: 85 }
+            text: The Pit
+          - roll: { min: 86, max: 86 }
+            text: The Power Plant
+          - roll: { min: 87, max: 87 }
+            text: The Sandy
+          - roll: { min: 88, max: 88 }
+            text: The Temple
+          - roll: { min: 89, max: 89 }
+            text: The Tube
+          - roll: { min: 90, max: 90 }
+            text: Tito's Night Club
+          - roll: { min: 91, max: 91 }
+            text: Trexx
+          - roll: { min: 92, max: 92 }
+            text: Tunnel
+          - roll: { min: 93, max: 93 }
+            text: Upps
+          - roll: { min: 94, max: 94 }
+            text: Vagabonds
+          - roll: { min: 95, max: 95 }
+            text: Vampire Dreams
+          - roll: { min: 96, max: 96 }
+            text: Velvet Room
+          - roll: { min: 97, max: 97 }
+            text: VIP by Design
+          - roll: { min: 98, max: 98 }
+            text: Waves
+          - roll: { min: 99, max: 99 }
+            text: Wonderland
+          - roll: { min: 100, max: 100 }
+            text: Zerby
