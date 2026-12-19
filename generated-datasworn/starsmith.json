@@ -1955,7 +1955,1772 @@
   "date": "2024-03-22",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by/4.0",
-  "moves": {},
+  "moves": {
+    "exploration": {
+      "_id": "move_category:starsmith/exploration",
+      "_source": {
+        "authors": [
+          {
+            "name": "Eric Bright"
+          }
+        ],
+        "date": "2024-03-22",
+        "license": "https://creativecommons.org/licenses/by/4.0",
+        "page": 288,
+        "title": "Starsmith",
+        "url": "https://playeveryrole.com/starsmith-products/"
+      },
+      "collections": {},
+      "contents": {
+        "confront_chaos": {
+          "_id": "move:starsmith/exploration/confront_chaos",
+          "_source": {
+            "authors": [
+              {
+                "name": "Eric Bright"
+              }
+            ],
+            "date": "2024-03-22",
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "page": 290,
+            "title": "Starsmith",
+            "url": "https://playeveryrole.com/starsmith-products/"
+          },
+          "allow_momentum_burn": false,
+          "name": "Confront Chaos",
+          "oracles": {
+            "confront_chaos": {
+              "_id": "move.oracle_rollable:starsmith/exploration/confront_chaos.confront_chaos",
+              "column_labels": {
+                "roll": "Roll",
+                "text": "Result"
+              },
+              "dice": "1d300",
+              "name": "Confront Chaos",
+              "oracle_type": "table_text",
+              "rows": [
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.0",
+                  "roll": {
+                    "max": 4,
+                    "min": 1
+                  },
+                  "text": "Baneful weapon of mass destruction"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.1",
+                  "roll": {
+                    "max": 9,
+                    "min": 5
+                  },
+                  "text": "Cataclysmic environmental effects"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.2",
+                  "roll": {
+                    "max": 12,
+                    "min": 10
+                  },
+                  "text": "Dead given unnatural life"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.3",
+                  "roll": {
+                    "max": 17,
+                    "min": 13
+                  },
+                  "text": "Destructive lifeform of monstrous proportion"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.4",
+                  "roll": {
+                    "max": 20,
+                    "min": 18
+                  },
+                  "text": "Dread hallucinations or illusions"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.5",
+                  "roll": {
+                    "max": 24,
+                    "min": 21
+                  },
+                  "text": "Harbingers of an imminent invasion"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.6",
+                  "roll": {
+                    "max": 27,
+                    "min": 25
+                  },
+                  "text": "Horde of insatiable hunger or fury"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.7",
+                  "roll": {
+                    "max": 32,
+                    "min": 28
+                  },
+                  "text": "Horrific lifeforms of inscrutable purpose"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.8",
+                  "roll": {
+                    "max": 36,
+                    "min": 33
+                  },
+                  "text": "Impostors in human form"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.9",
+                  "roll": {
+                    "max": 41,
+                    "min": 37
+                  },
+                  "text": "Machines made enemy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.10",
+                  "roll": {
+                    "max": 45,
+                    "min": 42
+                  },
+                  "text": "Malignant contagion or parasite"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.11",
+                  "roll": {
+                    "max": 50,
+                    "min": 46
+                  },
+                  "text": "Messenger or signal with a dire warning"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.12",
+                  "roll": {
+                    "max": 53,
+                    "min": 51
+                  },
+                  "text": "Passage to a grim alternate reality"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.13",
+                  "roll": {
+                    "max": 58,
+                    "min": 54
+                  },
+                  "text": "People corrupted by chaos"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.14",
+                  "roll": {
+                    "max": 63,
+                    "min": 59
+                  },
+                  "text": "Powerful distortions of time or space"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.15",
+                  "roll": {
+                    "max": 68,
+                    "min": 64
+                  },
+                  "text": "Signs of an impending catastrophe"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.16",
+                  "roll": {
+                    "max": 72,
+                    "min": 69
+                  },
+                  "text": "Site of a baffling disappearance"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.17",
+                  "roll": {
+                    "max": 77,
+                    "min": 73
+                  },
+                  "text": "Site of a horrible disaster"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.18",
+                  "roll": {
+                    "max": 82,
+                    "min": 78
+                  },
+                  "text": "Site of terrible carnage"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.19",
+                  "roll": {
+                    "max": 87,
+                    "min": 83
+                  },
+                  "text": "Technology nullified or made unstable"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.20",
+                  "roll": {
+                    "max": 92,
+                    "min": 88
+                  },
+                  "text": "Technology warped for dark purpose"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.21",
+                  "roll": {
+                    "max": 96,
+                    "min": 93
+                  },
+                  "text": "Vault of dread technology or power"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.22",
+                  "roll": {
+                    "max": 100,
+                    "min": 97
+                  },
+                  "text": "Worshipers of great and malevolent powers"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.23",
+                  "roll": {
+                    "max": 104,
+                    "min": 101
+                  },
+                  "text": "Baneful weapon genetically keyed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.24",
+                  "roll": {
+                    "max": 109,
+                    "min": 105
+                  },
+                  "text": "Cataclysmic spatial anomaly"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.25",
+                  "roll": {
+                    "max": 112,
+                    "min": 110
+                  },
+                  "text": "Dead returned to true life driven mad by their experience"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.26",
+                  "roll": {
+                    "max": 117,
+                    "min": 113
+                  },
+                  "text": "Destructive AI making brutal calculations"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.27",
+                  "roll": {
+                    "max": 120,
+                    "min": 118
+                  },
+                  "text": "Ill omens or portents"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.28",
+                  "roll": {
+                    "max": 124,
+                    "min": 121
+                  },
+                  "text": "Caught in the hunters trap"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.29",
+                  "roll": {
+                    "max": 127,
+                    "min": 125
+                  },
+                  "text": "Sudden appearance of insatiable black hole"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.30",
+                  "roll": {
+                    "max": 132,
+                    "min": 128
+                  },
+                  "text": "Horrific lifeform that feeds on terror and fear"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.31",
+                  "roll": {
+                    "max": 136,
+                    "min": 133
+                  },
+                  "text": "Humankind betrayed by their own"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.32",
+                  "roll": {
+                    "max": 141,
+                    "min": 137
+                  },
+                  "text": "Inorganic matter gains life and malevolent purpose"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.33",
+                  "roll": {
+                    "max": 145,
+                    "min": 142
+                  },
+                  "text": "Swarm of deadly nanites"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.34",
+                  "roll": {
+                    "max": 150,
+                    "min": 146
+                  },
+                  "text": "Message or signal reporting a dire loss"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.35",
+                  "roll": {
+                    "max": 153,
+                    "min": 151
+                  },
+                  "text": "Trapped in a time loop"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.36",
+                  "roll": {
+                    "max": 158,
+                    "min": 154
+                  },
+                  "text": "Lifeforms corrupted by chaos"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.37",
+                  "roll": {
+                    "max": 163,
+                    "min": 159
+                  },
+                  "text": "Powerful distortions of reality"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.38",
+                  "roll": {
+                    "max": 168,
+                    "min": 164
+                  },
+                  "text": "Stellar object going nova"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.39",
+                  "roll": {
+                    "max": 172,
+                    "min": 169
+                  },
+                  "text": "Dangerous and deadly hostage situation"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.40",
+                  "roll": {
+                    "max": 177,
+                    "min": 173
+                  },
+                  "text": "Site of disturbing event"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.41",
+                  "roll": {
+                    "max": 182,
+                    "min": 178
+                  },
+                  "text": "Site of horrific exploitation"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.42",
+                  "roll": {
+                    "max": 187,
+                    "min": 183
+                  },
+                  "text": "Technology turns on its owners"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.43",
+                  "roll": {
+                    "max": 192,
+                    "min": 188
+                  },
+                  "text": "People warped for dark purpose"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.44",
+                  "roll": {
+                    "max": 196,
+                    "min": 193
+                  },
+                  "text": "Seemingly innocuous device holds truly dreadful power"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.45",
+                  "roll": {
+                    "max": 200,
+                    "min": 197
+                  },
+                  "text": "Vanguard of oppressive regime"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.46",
+                  "roll": {
+                    "max": 204,
+                    "min": 201
+                  },
+                  "text": "Baneful weapon that destroys time or space"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.47",
+                  "roll": {
+                    "max": 209,
+                    "min": 205
+                  },
+                  "text": "Rogue planet on a collision course"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.48",
+                  "roll": {
+                    "max": 212,
+                    "min": 210
+                  },
+                  "text": "Dead feasting on the living"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.49",
+                  "roll": {
+                    "max": 217,
+                    "min": 213
+                  },
+                  "text": "Colossal lifeform unaware of the damage it causes"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.50",
+                  "roll": {
+                    "max": 220,
+                    "min": 218
+                  },
+                  "text": "Specters of the past come back to haunt"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.51",
+                  "roll": {
+                    "max": 224,
+                    "min": 221
+                  },
+                  "text": "Evidence of hidden invaders already in control"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.52",
+                  "roll": {
+                    "max": 227,
+                    "min": 225
+                  },
+                  "text": "Destructive force of nature unleashed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.53",
+                  "roll": {
+                    "max": 232,
+                    "min": 228
+                  },
+                  "text": "Half of all life lost in a snap"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.54",
+                  "roll": {
+                    "max": 236,
+                    "min": 233
+                  },
+                  "text": "Clones come for their progenitors"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.55",
+                  "roll": {
+                    "max": 241,
+                    "min": 237
+                  },
+                  "text": "Living beings puppeted against their will"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.56",
+                  "roll": {
+                    "max": 245,
+                    "min": 242
+                  },
+                  "text": "Debilitating contagion or parasite"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.57",
+                  "roll": {
+                    "max": 250,
+                    "min": 246
+                  },
+                  "text": "Total communications black out"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.58",
+                  "roll": {
+                    "max": 253,
+                    "min": 251
+                  },
+                  "text": "Transported to a grim future"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.59",
+                  "roll": {
+                    "max": 258,
+                    "min": 254
+                  },
+                  "text": "Location or landscapes corrupted by chaos"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.60",
+                  "roll": {
+                    "max": 263,
+                    "min": 259
+                  },
+                  "text": "Gravitational waves unbalance the universe"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.61",
+                  "roll": {
+                    "max": 268,
+                    "min": 264
+                  },
+                  "text": "Source of incredible power running out of control"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.62",
+                  "roll": {
+                    "max": 272,
+                    "min": 269
+                  },
+                  "text": "Impossible and crippling reappearance"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.63",
+                  "roll": {
+                    "max": 277,
+                    "min": 273
+                  },
+                  "text": "Site of an extinction level event"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.64",
+                  "roll": {
+                    "max": 282,
+                    "min": 278
+                  },
+                  "text": "Site of a dark ritual"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.65",
+                  "roll": {
+                    "max": 287,
+                    "min": 283
+                  },
+                  "text": "Fundamental law of physics breaks"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.66",
+                  "roll": {
+                    "max": 292,
+                    "min": 288
+                  },
+                  "text": "Explosion of mind-altering psychic energy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.67",
+                  "roll": {
+                    "max": 296,
+                    "min": 293
+                  },
+                  "text": "Site of dark mystic power"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/confront_chaos.confront_chaos.68",
+                  "roll": {
+                    "max": 300,
+                    "min": 297
+                  },
+                  "text": "Appearance of a great and malevolent power"
+                }
+              ],
+              "type": "oracle_rollable"
+            }
+          },
+          "outcomes": null,
+          "replaces": [
+            "move:starforged/exploration/confront_chaos"
+          ],
+          "roll_type": "no_roll",
+          "text": "__When your exploration of a waypoint uncovers something dreadful__, decide the number of aspects: one, two, or three. Roll that number of times or choose that number of aspects on the table below. Then, envision how the encounter begins.\n\nFor each result, when you first confront that aspect within the scope of the encounter, you and your allies may mark one tick on your discoveries legacy track.\n\n{{table>move.oracle_rollable:starsmith/exploration/confront_chaos.confront_chaos}}",
+          "trigger": {
+            "conditions": [],
+            "text": "When your exploration of a waypoint uncovers something dreadful..."
+          },
+          "type": "move"
+        },
+        "make_a_discovery": {
+          "_id": "move:starsmith/exploration/make_a_discovery",
+          "_source": {
+            "authors": [
+              {
+                "name": "Eric Bright"
+              }
+            ],
+            "date": "2024-03-22",
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "page": 293,
+            "title": "Starsmith",
+            "url": "https://playeveryrole.com/starsmith-products/"
+          },
+          "allow_momentum_burn": false,
+          "name": "Make a Discovery",
+          "oracles": {
+            "make_a_discovery": {
+              "_id": "move.oracle_rollable:starsmith/exploration/make_a_discovery.make_a_discovery",
+              "column_labels": {
+                "roll": "Roll",
+                "text": "Result"
+              },
+              "dice": "1d300",
+              "name": "Make a Discovery",
+              "oracle_type": "table_text",
+              "rows": [
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.0",
+                  "roll": {
+                    "max": 4,
+                    "min": 1
+                  },
+                  "text": "Advanced technology waiting to be harnessed or salvaged"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.1",
+                  "roll": {
+                    "max": 8,
+                    "min": 5
+                  },
+                  "text": "Ancient archive or message"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.2",
+                  "roll": {
+                    "max": 10,
+                    "min": 9
+                  },
+                  "text": "Artificial consciousness evolved to a higher state"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.3",
+                  "roll": {
+                    "max": 12,
+                    "min": 11
+                  },
+                  "text": "Clues to a crucial resource or uncharted domain"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.4",
+                  "roll": {
+                    "max": 14,
+                    "min": 13
+                  },
+                  "text": "Envoy from another time or reality"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.5",
+                  "roll": {
+                    "max": 22,
+                    "min": 15
+                  },
+                  "text": "Extraordinary natural phenomenon"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.6",
+                  "roll": {
+                    "max": 24,
+                    "min": 23
+                  },
+                  "text": "First contact with intelligent life"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.7",
+                  "roll": {
+                    "max": 26,
+                    "min": 25
+                  },
+                  "text": "Gateway to another time or alternate reality"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.8",
+                  "roll": {
+                    "max": 28,
+                    "min": 27
+                  },
+                  "text": "Key to unlocking a language or method of communication"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.9",
+                  "roll": {
+                    "max": 34,
+                    "min": 29
+                  },
+                  "text": "Lost or hidden people"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.10",
+                  "roll": {
+                    "max": 42,
+                    "min": 35
+                  },
+                  "text": "Majestic or unusual lifeforms"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.11",
+                  "roll": {
+                    "max": 46,
+                    "min": 43
+                  },
+                  "text": "Marvel of ancient engineering"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.12",
+                  "roll": {
+                    "max": 50,
+                    "min": 47
+                  },
+                  "text": "Miraculously preserved artifact or specimen"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.13",
+                  "roll": {
+                    "max": 56,
+                    "min": 51
+                  },
+                  "text": "Monumental architecture or artistry of an ancient civilization"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.14",
+                  "roll": {
+                    "max": 62,
+                    "min": 57
+                  },
+                  "text": "Mysterious device or artifact of potential value"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.15",
+                  "roll": {
+                    "max": 66,
+                    "min": 63
+                  },
+                  "text": "New understanding of an enduring mystery"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.16",
+                  "roll": {
+                    "max": 68,
+                    "min": 67
+                  },
+                  "text": "Pathway or means of travel to a distant location"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.17",
+                  "roll": {
+                    "max": 70,
+                    "min": 69
+                  },
+                  "text": "Person or lifeform with phenomenal abilities"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.18",
+                  "roll": {
+                    "max": 78,
+                    "min": 71
+                  },
+                  "text": "Place of awe-inspiring beauty"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.19",
+                  "roll": {
+                    "max": 86,
+                    "min": 79
+                  },
+                  "text": "Rare and valuable resource"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.20",
+                  "roll": {
+                    "max": 88,
+                    "min": 87
+                  },
+                  "text": "Safeguarded or idyllic location"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.21",
+                  "roll": {
+                    "max": 90,
+                    "min": 89
+                  },
+                  "text": "Visions or prophesies of the future"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.22",
+                  "roll": {
+                    "max": 100,
+                    "min": 91
+                  },
+                  "text": "Roll twice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.23",
+                  "roll": {
+                    "max": 104,
+                    "min": 101
+                  },
+                  "text": "Ancient technology useful because of its low-tech nature"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.24",
+                  "roll": {
+                    "max": 108,
+                    "min": 105
+                  },
+                  "text": "Archive or message from the future"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.25",
+                  "roll": {
+                    "max": 110,
+                    "min": 109
+                  },
+                  "text": "Artificial consciousness hyper-evolved to solve a single problem of epic scope"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.26",
+                  "roll": {
+                    "max": 112,
+                    "min": 111
+                  },
+                  "text": "Clues to a resource thought lost to the universe"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.27",
+                  "roll": {
+                    "max": 114,
+                    "min": 113
+                  },
+                  "text": "Envoy from a distant galaxy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.28",
+                  "roll": {
+                    "max": 122,
+                    "min": 115
+                  },
+                  "text": "Extraordinary supernatural phenomenon"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.29",
+                  "roll": {
+                    "max": 124,
+                    "min": 123
+                  },
+                  "text": "Contact with intelligent life thought to be extinct or mythical"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.30",
+                  "roll": {
+                    "max": 126,
+                    "min": 125
+                  },
+                  "text": "Gateway to a pocket dimension"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.31",
+                  "roll": {
+                    "max": 128,
+                    "min": 127
+                  },
+                  "text": "Key to unlocking a new method of FTL travel"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.32",
+                  "roll": {
+                    "max": 134,
+                    "min": 129
+                  },
+                  "text": "People group who have hidden their level of advancement"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.33",
+                  "roll": {
+                    "max": 142,
+                    "min": 135
+                  },
+                  "text": "Lifeform evolved to a multi-dimensional state"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.34",
+                  "roll": {
+                    "max": 146,
+                    "min": 143
+                  },
+                  "text": "Marvel of ancient bioengineering"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.35",
+                  "roll": {
+                    "max": 150,
+                    "min": 147
+                  },
+                  "text": "Miraculously preserved lifeform ready to re-awaken"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.36",
+                  "roll": {
+                    "max": 156,
+                    "min": 151
+                  },
+                  "text": "Magnificent machine of an ancient civilization"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.37",
+                  "roll": {
+                    "max": 162,
+                    "min": 157
+                  },
+                  "text": "Mysterious lifeform or natural phenomenon of potential value"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.38",
+                  "roll": {
+                    "max": 166,
+                    "min": 163
+                  },
+                  "text": "New understanding of a complex scientific field"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.39",
+                  "roll": {
+                    "max": 168,
+                    "min": 167
+                  },
+                  "text": "Pathway or means of faster travel between nearby locations"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.40",
+                  "roll": {
+                    "max": 170,
+                    "min": 169
+                  },
+                  "text": "Location with phenomenal characteristics"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.41",
+                  "roll": {
+                    "max": 178,
+                    "min": 171
+                  },
+                  "text": "Place of ancient destruction beginning to heal"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.42",
+                  "roll": {
+                    "max": 186,
+                    "min": 179
+                  },
+                  "text": "Rare and valuable data"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.43",
+                  "roll": {
+                    "max": 188,
+                    "min": 187
+                  },
+                  "text": "Fortified and available location"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.44",
+                  "roll": {
+                    "max": 190,
+                    "min": 189
+                  },
+                  "text": "Visions of the past that shed light on the present"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.45",
+                  "roll": {
+                    "max": 200,
+                    "min": 191
+                  },
+                  "text": "Roll twice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.46",
+                  "roll": {
+                    "max": 204,
+                    "min": 201
+                  },
+                  "text": "Advanced starship or module waiting to be harnessed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.47",
+                  "roll": {
+                    "max": 208,
+                    "min": 205
+                  },
+                  "text": "Intact doomsday archive"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.48",
+                  "roll": {
+                    "max": 210,
+                    "min": 209
+                  },
+                  "text": "Artificial consciousness evolved beyond the physical realm"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.49",
+                  "roll": {
+                    "max": 212,
+                    "min": 211
+                  },
+                  "text": "Clues to hidden areas within a known domain"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.50",
+                  "roll": {
+                    "max": 214,
+                    "min": 213
+                  },
+                  "text": "Envoy from subspace or dark matter beings"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.51",
+                  "roll": {
+                    "max": 222,
+                    "min": 215
+                  },
+                  "text": "Extraordinary technology manipulating nature"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.52",
+                  "roll": {
+                    "max": 224,
+                    "min": 223
+                  },
+                  "text": "Final contact from dying life"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.53",
+                  "roll": {
+                    "max": 226,
+                    "min": 225
+                  },
+                  "text": "Gateway to a specific person or being"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.54",
+                  "roll": {
+                    "max": 228,
+                    "min": 227
+                  },
+                  "text": "Key to unlocking the next evolution of life"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.55",
+                  "roll": {
+                    "max": 234,
+                    "min": 229
+                  },
+                  "text": "Lost or hidden lifeforms"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.56",
+                  "roll": {
+                    "max": 242,
+                    "min": 235
+                  },
+                  "text": "Lifeforms exhibiting rare and awe-inspiring behavior"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.57",
+                  "roll": {
+                    "max": 246,
+                    "min": 243
+                  },
+                  "text": "Marvel of ancient energy source or power"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.58",
+                  "roll": {
+                    "max": 250,
+                    "min": 247
+                  },
+                  "text": "Miraculously preserved historical or cultural data"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.59",
+                  "roll": {
+                    "max": 256,
+                    "min": 251
+                  },
+                  "text": "Drones or machine intelligence still attempting to serve a dead civilization"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.60",
+                  "roll": {
+                    "max": 262,
+                    "min": 257
+                  },
+                  "text": "Mysterious data of potential value"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.61",
+                  "roll": {
+                    "max": 266,
+                    "min": 263
+                  },
+                  "text": "New understanding of personal significance"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.62",
+                  "roll": {
+                    "max": 268,
+                    "min": 267
+                  },
+                  "text": "Means to affect events at a distant location"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.63",
+                  "roll": {
+                    "max": 270,
+                    "min": 269
+                  },
+                  "text": "Council of powerful beings sworn to secretly shepherd the galaxy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.64",
+                  "roll": {
+                    "max": 278,
+                    "min": 271
+                  },
+                  "text": "Place of cultural significance rediscovered"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.65",
+                  "roll": {
+                    "max": 286,
+                    "min": 279
+                  },
+                  "text": "Resource never before seen"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.66",
+                  "roll": {
+                    "max": 288,
+                    "min": 287
+                  },
+                  "text": "Serene or rejuvenating location"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.67",
+                  "roll": {
+                    "max": 290,
+                    "min": 289
+                  },
+                  "text": "Vision of critical event happening simultaneously"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/exploration/make_a_discovery.make_a_discovery.68",
+                  "roll": {
+                    "max": 300,
+                    "min": 291
+                  },
+                  "text": "Roll twice"
+                }
+              ],
+              "type": "oracle_rollable"
+            }
+          },
+          "outcomes": null,
+          "replaces": [
+            "move:starforged/exploration/make_a_discovery"
+          ],
+          "roll_type": "no_roll",
+          "text": "__When your exploration of a waypoint uncovers something wondrous__, roll on the table below or choose one. Then, envision the nature of the discovery and how it is revealed. When you first experience or engage with the discovery, you and your allies may mark two ticks on your discoveries legacy track.\n\n{{table>move.oracle_rollable:starsmith/exploration/make_a_discovery.make_a_discovery}}",
+          "trigger": {
+            "conditions": [],
+            "text": "When your exploration of a waypoint uncovers something wondrous..."
+          },
+          "type": "move"
+        }
+      },
+      "enhances": [
+        "move_category:starforged/exploration"
+      ],
+      "name": "Exploration Moves",
+      "type": "move_category"
+    },
+    "fate": {
+      "_id": "move_category:starsmith/fate",
+      "_source": {
+        "authors": [
+          {
+            "name": "Eric Bright"
+          }
+        ],
+        "date": "2024-03-22",
+        "license": "https://creativecommons.org/licenses/by/4.0",
+        "page": 288,
+        "title": "Starsmith",
+        "url": "https://playeveryrole.com/starsmith-products/"
+      },
+      "collections": {},
+      "contents": {
+        "pay_the_price": {
+          "_id": "move:starsmith/fate/pay_the_price",
+          "_source": {
+            "authors": [
+              {
+                "name": "Eric Bright"
+              }
+            ],
+            "date": "2024-03-22",
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "page": 296,
+            "title": "Starsmith",
+            "url": "https://playeveryrole.com/starsmith-products/"
+          },
+          "allow_momentum_burn": false,
+          "name": "Pay the Price",
+          "oracles": {
+            "pay_the_price": {
+              "_id": "move.oracle_rollable:starsmith/fate/pay_the_price.pay_the_price",
+              "column_labels": {
+                "roll": "Roll",
+                "text": "Result"
+              },
+              "dice": "1d300",
+              "name": "Pay the Price",
+              "oracle_type": "table_text",
+              "rows": [
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.0",
+                  "roll": {
+                    "max": 2,
+                    "min": 1
+                  },
+                  "text": "A trusted individual or community acts against you"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.1",
+                  "roll": {
+                    "max": 4,
+                    "min": 3
+                  },
+                  "text": "An individual or community you care about is exposed to danger"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.2",
+                  "roll": {
+                    "max": 7,
+                    "min": 5
+                  },
+                  "text": "You encounter signs of a looming threat"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.3",
+                  "roll": {
+                    "max": 10,
+                    "min": 8
+                  },
+                  "text": "You create an opportunity for an enemy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.4",
+                  "roll": {
+                    "max": 14,
+                    "min": 11
+                  },
+                  "text": "You face a tough choice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.5",
+                  "roll": {
+                    "max": 18,
+                    "min": 15
+                  },
+                  "text": "You face the consequences of an earlier choice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.6",
+                  "roll": {
+                    "max": 22,
+                    "min": 19
+                  },
+                  "text": "A surprising development complicates your quest"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.7",
+                  "roll": {
+                    "max": 26,
+                    "min": 23
+                  },
+                  "text": "You are separated from something or someone"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.8",
+                  "roll": {
+                    "max": 32,
+                    "min": 27
+                  },
+                  "text": "Your action causes collateral damage or has an unintended effect"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.9",
+                  "roll": {
+                    "max": 38,
+                    "min": 33
+                  },
+                  "text": "Something of value is lost or destroyed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.10",
+                  "roll": {
+                    "max": 44,
+                    "min": 39
+                  },
+                  "text": "The environment or terrain introduces a new hazard"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.11",
+                  "roll": {
+                    "max": 50,
+                    "min": 45
+                  },
+                  "text": "A new enemy is revealed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.12",
+                  "roll": {
+                    "max": 56,
+                    "min": 51
+                  },
+                  "text": "A friend, companion, or ally is in harm’s way (or you are, if alone)"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.13",
+                  "roll": {
+                    "max": 62,
+                    "min": 57
+                  },
+                  "text": "Your equipment or vehicle malfunctions"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.14",
+                  "roll": {
+                    "max": 68,
+                    "min": 63
+                  },
+                  "text": "Your vehicle suffers damage"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.15",
+                  "roll": {
+                    "max": 74,
+                    "min": 69
+                  },
+                  "text": "You waste resources"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.16",
+                  "roll": {
+                    "max": 81,
+                    "min": 75
+                  },
+                  "text": "You are harmed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.17",
+                  "roll": {
+                    "max": 88,
+                    "min": 82
+                  },
+                  "text": "You are stressed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.18",
+                  "roll": {
+                    "max": 95,
+                    "min": 89
+                  },
+                  "text": "You are delayed or put at a disadvantage"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.19",
+                  "roll": {
+                    "max": 100,
+                    "min": 96
+                  },
+                  "text": "Roll twice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.20",
+                  "roll": {
+                    "max": 102,
+                    "min": 101
+                  },
+                  "text": "An individual or community you care about unintentionally hinders you"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.21",
+                  "roll": {
+                    "max": 104,
+                    "min": 103
+                  },
+                  "text": "The wrong person shows up at the wrong time"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.22",
+                  "roll": {
+                    "max": 107,
+                    "min": 105
+                  },
+                  "text": "An ill omen appears repeatedly"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.23",
+                  "roll": {
+                    "max": 110,
+                    "min": 108
+                  },
+                  "text": "The enemy exploits your weakness"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.24",
+                  "roll": {
+                    "max": 114,
+                    "min": 111
+                  },
+                  "text": "You are tempted to abandon a vow"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.25",
+                  "roll": {
+                    "max": 118,
+                    "min": 115
+                  },
+                  "text": "You are falsely accused of a crime"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.26",
+                  "roll": {
+                    "max": 122,
+                    "min": 119
+                  },
+                  "text": "An unexpected guardian impedes your progress"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.27",
+                  "roll": {
+                    "max": 126,
+                    "min": 123
+                  },
+                  "text": "You lose communication with someone"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.28",
+                  "roll": {
+                    "max": 132,
+                    "min": 127
+                  },
+                  "text": "Rumors spread to ruin your reputation"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.29",
+                  "roll": {
+                    "max": 138,
+                    "min": 133
+                  },
+                  "text": "Something of value is stolen"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.30",
+                  "roll": {
+                    "max": 144,
+                    "min": 139
+                  },
+                  "text": "A trap or environmental circumstance forces you to work with the enemy"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.31",
+                  "roll": {
+                    "max": 150,
+                    "min": 145
+                  },
+                  "text": "A foe thought defeated returns"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.32",
+                  "roll": {
+                    "max": 156,
+                    "min": 151
+                  },
+                  "text": "A friend, companion, or ally is captured"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.33",
+                  "roll": {
+                    "max": 162,
+                    "min": 157
+                  },
+                  "text": "A reliable ability is suddenly unreliable"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.34",
+                  "roll": {
+                    "max": 168,
+                    "min": 163
+                  },
+                  "text": "A module suffers damage"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.35",
+                  "roll": {
+                    "max": 174,
+                    "min": 169
+                  },
+                  "text": "You cross paths with someone or something best avoided"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.36",
+                  "roll": {
+                    "max": 181,
+                    "min": 175
+                  },
+                  "text": "You draw attention to yourself in an unwanted way"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.37",
+                  "roll": {
+                    "max": 188,
+                    "min": 182
+                  },
+                  "text": "A tactical advantage is lost"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.38",
+                  "roll": {
+                    "max": 195,
+                    "min": 189
+                  },
+                  "text": "Critical information is lost or withheld"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.39",
+                  "roll": {
+                    "max": 200,
+                    "min": 196
+                  },
+                  "text": "Roll twice"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.40",
+                  "roll": {
+                    "max": 202,
+                    "min": 201
+                  },
+                  "text": "A friend, companion, or ally abandons the quest"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.41",
+                  "roll": {
+                    "max": 204,
+                    "min": 203
+                  },
+                  "text": "A fracture forms in a previously solid alliance"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.42",
+                  "roll": {
+                    "max": 207,
+                    "min": 205
+                  },
+                  "text": "Things are worse than they seem"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.43",
+                  "roll": {
+                    "max": 210,
+                    "min": 208
+                  },
+                  "text": "The enemy knows of your plans"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.44",
+                  "roll": {
+                    "max": 214,
+                    "min": 211
+                  },
+                  "text": "You face the choice of the lesser of two evils"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.45",
+                  "roll": {
+                    "max": 218,
+                    "min": 215
+                  },
+                  "text": "A bounty has been put out for you or a friend, companion, or ally."
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.46",
+                  "roll": {
+                    "max": 222,
+                    "min": 219
+                  },
+                  "text": "Something you thought false is revealed to be true"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.47",
+                  "roll": {
+                    "max": 226,
+                    "min": 223
+                  },
+                  "text": "An albatross hangs about your neck"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.48",
+                  "roll": {
+                    "max": 232,
+                    "min": 227
+                  },
+                  "text": "Your action was more effective than you thought which complicates things"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.49",
+                  "roll": {
+                    "max": 238,
+                    "min": 233
+                  },
+                  "text": "The location of something of value has changed"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.50",
+                  "roll": {
+                    "max": 244,
+                    "min": 239
+                  },
+                  "text": "An objective is complicated through a cultural taboo"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.51",
+                  "roll": {
+                    "max": 250,
+                    "min": 245
+                  },
+                  "text": "A trusted authority is shown to be corrupt"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.52",
+                  "roll": {
+                    "max": 256,
+                    "min": 251
+                  },
+                  "text": "Innocent lives are endangered by your actions"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.53",
+                  "roll": {
+                    "max": 262,
+                    "min": 257
+                  },
+                  "text": "Your actions were interpreted in a detrimental way"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.54",
+                  "roll": {
+                    "max": 268,
+                    "min": 263
+                  },
+                  "text": "A friend, companion, or ally does more harm than good"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.55",
+                  "roll": {
+                    "max": 274,
+                    "min": 269
+                  },
+                  "text": "You are made to look the fool"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.56",
+                  "roll": {
+                    "max": 281,
+                    "min": 275
+                  },
+                  "text": "You lose support for your cause"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.57",
+                  "roll": {
+                    "max": 288,
+                    "min": 282
+                  },
+                  "text": "You suffer an impact"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.58",
+                  "roll": {
+                    "max": 295,
+                    "min": 289
+                  },
+                  "text": "Your progress is undone"
+                },
+                {
+                  "_id": "move.oracle_rollable.row:starsmith/fate/pay_the_price.pay_the_price.59",
+                  "roll": {
+                    "max": 300,
+                    "min": 296
+                  },
+                  "text": "Roll twice"
+                }
+              ],
+              "type": "oracle_rollable"
+            }
+          },
+          "outcomes": null,
+          "replaces": [
+            "move:starforged/fate/pay_the_price"
+          ],
+          "roll_type": "no_roll",
+          "suggestions": [
+            "oracle_rollable:starforged/misc/story_complication",
+            "oracle_rollable:*/**/peril",
+            "oracle_rollable:*/**/peril/**"
+          ],
+          "text": "__When you suffer the outcome of an action__, choose one.\n\n  * Make the most obvious negative outcome happen.\n  * [Ask the Oracle](datasworn:move:starforged/fate/ask_the_oracle) for inspiration. Interpret the answer as a hardship or complication appropriate to the situation.\n  * Roll on the table below. If the result doesn’t fit the situation, roll again.\n\n{{table>move.oracle_rollable:starsmith/fate/pay_the_price.pay_the_price}}",
+          "trigger": {
+            "conditions": [],
+            "text": "When you suffer the outcome of an action..."
+          },
+          "type": "move"
+        }
+      },
+      "enhances": [
+        "move_category:starforged/fate"
+      ],
+      "name": "Fate Moves",
+      "type": "move_category"
+    }
+  },
   "npcs": {},
   "oracles": {
     "additional": {
@@ -65795,1740 +67560,6 @@
         "oracle_collection:starforged/misc"
       ],
       "name": "Miscellaneous",
-      "oracle_type": "tables",
-      "type": "oracle_collection"
-    },
-    "move": {
-      "_id": "oracle_collection:starsmith/move",
-      "_source": {
-        "authors": [
-          {
-            "name": "Eric Bright"
-          }
-        ],
-        "date": "2024-03-22",
-        "license": "https://creativecommons.org/licenses/by/4.0",
-        "page": 288,
-        "title": "Starsmith",
-        "url": "https://playeveryrole.com/starsmith-products/"
-      },
-      "collections": {},
-      "contents": {
-        "confront_chaos": {
-          "_id": "oracle_rollable:starsmith/move/confront_chaos",
-          "_source": {
-            "authors": [
-              {
-                "name": "Eric Bright"
-              }
-            ],
-            "date": "2024-03-22",
-            "license": "https://creativecommons.org/licenses/by/4.0",
-            "page": 288,
-            "title": "Starsmith",
-            "url": "https://playeveryrole.com/starsmith-products/"
-          },
-          "column_labels": {
-            "roll": "Roll",
-            "text": "Result"
-          },
-          "dice": "1d300",
-          "name": "Confront Chaos",
-          "oracle_type": "table_text",
-          "rows": [
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.0",
-              "roll": {
-                "max": 4,
-                "min": 1
-              },
-              "text": "Baneful weapon of mass destruction"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.1",
-              "roll": {
-                "max": 9,
-                "min": 5
-              },
-              "text": "Cataclysmic environmental effects"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.2",
-              "roll": {
-                "max": 12,
-                "min": 10
-              },
-              "text": "Dead given unnatural life"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.3",
-              "roll": {
-                "max": 17,
-                "min": 13
-              },
-              "text": "Destructive lifeform of monstrous proportion"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.4",
-              "roll": {
-                "max": 20,
-                "min": 18
-              },
-              "text": "Dread hallucinations or illusions"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.5",
-              "roll": {
-                "max": 24,
-                "min": 21
-              },
-              "text": "Harbingers of an imminent invasion"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.6",
-              "roll": {
-                "max": 27,
-                "min": 25
-              },
-              "text": "Horde of insatiable hunger or fury"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.7",
-              "roll": {
-                "max": 32,
-                "min": 28
-              },
-              "text": "Horrific lifeforms of inscrutable purpose"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.8",
-              "roll": {
-                "max": 36,
-                "min": 33
-              },
-              "text": "Impostors in human form"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.9",
-              "roll": {
-                "max": 41,
-                "min": 37
-              },
-              "text": "Machines made enemy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.10",
-              "roll": {
-                "max": 45,
-                "min": 42
-              },
-              "text": "Malignant contagion or parasite"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.11",
-              "roll": {
-                "max": 50,
-                "min": 46
-              },
-              "text": "Messenger or signal with a dire warning"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.12",
-              "roll": {
-                "max": 53,
-                "min": 51
-              },
-              "text": "Passage to a grim alternate reality"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.13",
-              "roll": {
-                "max": 58,
-                "min": 54
-              },
-              "text": "People corrupted by chaos"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.14",
-              "roll": {
-                "max": 63,
-                "min": 59
-              },
-              "text": "Powerful distortions of time or space"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.15",
-              "roll": {
-                "max": 68,
-                "min": 64
-              },
-              "text": "Signs of an impending catastrophe"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.16",
-              "roll": {
-                "max": 72,
-                "min": 69
-              },
-              "text": "Site of a baffling disappearance"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.17",
-              "roll": {
-                "max": 77,
-                "min": 73
-              },
-              "text": "Site of a horrible disaster"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.18",
-              "roll": {
-                "max": 82,
-                "min": 78
-              },
-              "text": "Site of terrible carnage"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.19",
-              "roll": {
-                "max": 87,
-                "min": 83
-              },
-              "text": "Technology nullified or made unstable"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.20",
-              "roll": {
-                "max": 92,
-                "min": 88
-              },
-              "text": "Technology warped for dark purpose"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.21",
-              "roll": {
-                "max": 96,
-                "min": 93
-              },
-              "text": "Vault of dread technology or power"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.22",
-              "roll": {
-                "max": 100,
-                "min": 97
-              },
-              "text": "Worshipers of great and malevolent powers"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.23",
-              "roll": {
-                "max": 104,
-                "min": 101
-              },
-              "text": "Baneful weapon genetically keyed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.24",
-              "roll": {
-                "max": 109,
-                "min": 105
-              },
-              "text": "Cataclysmic spatial anomaly"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.25",
-              "roll": {
-                "max": 112,
-                "min": 110
-              },
-              "text": "Dead returned to true life driven mad by their experience"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.26",
-              "roll": {
-                "max": 117,
-                "min": 113
-              },
-              "text": "Destructive AI making brutal calculations"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.27",
-              "roll": {
-                "max": 120,
-                "min": 118
-              },
-              "text": "Ill omens or portents"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.28",
-              "roll": {
-                "max": 124,
-                "min": 121
-              },
-              "text": "Caught in the hunters trap"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.29",
-              "roll": {
-                "max": 127,
-                "min": 125
-              },
-              "text": "Sudden appearance of insatiable black hole"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.30",
-              "roll": {
-                "max": 132,
-                "min": 128
-              },
-              "text": "Horrific lifeform that feeds on terror and fear"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.31",
-              "roll": {
-                "max": 136,
-                "min": 133
-              },
-              "text": "Humankind betrayed by their own"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.32",
-              "roll": {
-                "max": 141,
-                "min": 137
-              },
-              "text": "Inorganic matter gains life and malevolent purpose"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.33",
-              "roll": {
-                "max": 145,
-                "min": 142
-              },
-              "text": "Swarm of deadly nanites"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.34",
-              "roll": {
-                "max": 150,
-                "min": 146
-              },
-              "text": "Message or signal reporting a dire loss"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.35",
-              "roll": {
-                "max": 153,
-                "min": 151
-              },
-              "text": "Trapped in a time loop"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.36",
-              "roll": {
-                "max": 158,
-                "min": 154
-              },
-              "text": "Lifeforms corrupted by chaos"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.37",
-              "roll": {
-                "max": 163,
-                "min": 159
-              },
-              "text": "Powerful distortions of reality"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.38",
-              "roll": {
-                "max": 168,
-                "min": 164
-              },
-              "text": "Stellar object going nova"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.39",
-              "roll": {
-                "max": 172,
-                "min": 169
-              },
-              "text": "Dangerous and deadly hostage situation"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.40",
-              "roll": {
-                "max": 177,
-                "min": 173
-              },
-              "text": "Site of disturbing event"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.41",
-              "roll": {
-                "max": 182,
-                "min": 178
-              },
-              "text": "Site of horrific exploitation"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.42",
-              "roll": {
-                "max": 187,
-                "min": 183
-              },
-              "text": "Technology turns on its owners"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.43",
-              "roll": {
-                "max": 192,
-                "min": 188
-              },
-              "text": "People warped for dark purpose"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.44",
-              "roll": {
-                "max": 196,
-                "min": 193
-              },
-              "text": "Seemingly innocuous device holds truly dreadful power"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.45",
-              "roll": {
-                "max": 200,
-                "min": 197
-              },
-              "text": "Vanguard of oppressive regime"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.46",
-              "roll": {
-                "max": 204,
-                "min": 201
-              },
-              "text": "Baneful weapon that destroys time or space"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.47",
-              "roll": {
-                "max": 209,
-                "min": 205
-              },
-              "text": "Rogue planet on a collision course"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.48",
-              "roll": {
-                "max": 212,
-                "min": 210
-              },
-              "text": "Dead feasting on the living"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.49",
-              "roll": {
-                "max": 217,
-                "min": 213
-              },
-              "text": "Colossal lifeform unaware of the damage it causes"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.50",
-              "roll": {
-                "max": 220,
-                "min": 218
-              },
-              "text": "Specters of the past come back to haunt"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.51",
-              "roll": {
-                "max": 224,
-                "min": 221
-              },
-              "text": "Evidence of hidden invaders already in control"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.52",
-              "roll": {
-                "max": 227,
-                "min": 225
-              },
-              "text": "Destructive force of nature unleashed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.53",
-              "roll": {
-                "max": 232,
-                "min": 228
-              },
-              "text": "Half of all life lost in a snap"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.54",
-              "roll": {
-                "max": 236,
-                "min": 233
-              },
-              "text": "Clones come for their progenitors"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.55",
-              "roll": {
-                "max": 241,
-                "min": 237
-              },
-              "text": "Living beings puppeted against their will"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.56",
-              "roll": {
-                "max": 245,
-                "min": 242
-              },
-              "text": "Debilitating contagion or parasite"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.57",
-              "roll": {
-                "max": 250,
-                "min": 246
-              },
-              "text": "Total communications black out"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.58",
-              "roll": {
-                "max": 253,
-                "min": 251
-              },
-              "text": "Transported to a grim future"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.59",
-              "roll": {
-                "max": 258,
-                "min": 254
-              },
-              "text": "Location or landscapes corrupted by chaos"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.60",
-              "roll": {
-                "max": 263,
-                "min": 259
-              },
-              "text": "Gravitational waves unbalance the universe"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.61",
-              "roll": {
-                "max": 268,
-                "min": 264
-              },
-              "text": "Source of incredible power running out of control"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.62",
-              "roll": {
-                "max": 272,
-                "min": 269
-              },
-              "text": "Impossible and crippling reappearance"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.63",
-              "roll": {
-                "max": 277,
-                "min": 273
-              },
-              "text": "Site of an extinction level event"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.64",
-              "roll": {
-                "max": 282,
-                "min": 278
-              },
-              "text": "Site of a dark ritual"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.65",
-              "roll": {
-                "max": 287,
-                "min": 283
-              },
-              "text": "Fundamental law of physics breaks"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.66",
-              "roll": {
-                "max": 292,
-                "min": 288
-              },
-              "text": "Explosion of mind-altering psychic energy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.67",
-              "roll": {
-                "max": 296,
-                "min": 293
-              },
-              "text": "Site of dark mystic power"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/confront_chaos.68",
-              "roll": {
-                "max": 300,
-                "min": 297
-              },
-              "text": "Appearance of a great and malevolent power"
-            }
-          ],
-          "type": "oracle_rollable"
-        },
-        "make_a_discovery": {
-          "_id": "oracle_rollable:starsmith/move/make_a_discovery",
-          "_source": {
-            "authors": [
-              {
-                "name": "Eric Bright"
-              }
-            ],
-            "date": "2024-03-22",
-            "license": "https://creativecommons.org/licenses/by/4.0",
-            "page": 288,
-            "title": "Starsmith",
-            "url": "https://playeveryrole.com/starsmith-products/"
-          },
-          "column_labels": {
-            "roll": "Roll",
-            "text": "Result"
-          },
-          "dice": "1d300",
-          "name": "Make a Discovery",
-          "oracle_type": "table_text",
-          "rows": [
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.0",
-              "roll": {
-                "max": 4,
-                "min": 1
-              },
-              "text": "Advanced technology waiting to be harnessed or salvaged"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.1",
-              "roll": {
-                "max": 8,
-                "min": 5
-              },
-              "text": "Ancient archive or message"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.2",
-              "roll": {
-                "max": 10,
-                "min": 9
-              },
-              "text": "Artificial consciousness evolved to a higher state"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.3",
-              "roll": {
-                "max": 12,
-                "min": 11
-              },
-              "text": "Clues to a crucial resource or uncharted domain"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.4",
-              "roll": {
-                "max": 14,
-                "min": 13
-              },
-              "text": "Envoy from another time or reality"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.5",
-              "roll": {
-                "max": 22,
-                "min": 15
-              },
-              "text": "Extraordinary natural phenomenon"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.6",
-              "roll": {
-                "max": 24,
-                "min": 23
-              },
-              "text": "First contact with intelligent life"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.7",
-              "roll": {
-                "max": 26,
-                "min": 25
-              },
-              "text": "Gateway to another time or alternate reality"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.8",
-              "roll": {
-                "max": 28,
-                "min": 27
-              },
-              "text": "Key to unlocking a language or method of communication"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.9",
-              "roll": {
-                "max": 34,
-                "min": 29
-              },
-              "text": "Lost or hidden people"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.10",
-              "roll": {
-                "max": 42,
-                "min": 35
-              },
-              "text": "Majestic or unusual lifeforms"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.11",
-              "roll": {
-                "max": 46,
-                "min": 43
-              },
-              "text": "Marvel of ancient engineering"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.12",
-              "roll": {
-                "max": 50,
-                "min": 47
-              },
-              "text": "Miraculously preserved artifact or specimen"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.13",
-              "roll": {
-                "max": 56,
-                "min": 51
-              },
-              "text": "Monumental architecture or artistry of an ancient civilization"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.14",
-              "roll": {
-                "max": 62,
-                "min": 57
-              },
-              "text": "Mysterious device or artifact of potential value"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.15",
-              "roll": {
-                "max": 66,
-                "min": 63
-              },
-              "text": "New understanding of an enduring mystery"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.16",
-              "roll": {
-                "max": 68,
-                "min": 67
-              },
-              "text": "Pathway or means of travel to a distant location"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.17",
-              "roll": {
-                "max": 70,
-                "min": 69
-              },
-              "text": "Person or lifeform with phenomenal abilities"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.18",
-              "roll": {
-                "max": 78,
-                "min": 71
-              },
-              "text": "Place of awe-inspiring beauty"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.19",
-              "roll": {
-                "max": 86,
-                "min": 79
-              },
-              "text": "Rare and valuable resource"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.20",
-              "roll": {
-                "max": 88,
-                "min": 87
-              },
-              "text": "Safeguarded or idyllic location"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.21",
-              "roll": {
-                "max": 90,
-                "min": 89
-              },
-              "text": "Visions or prophesies of the future"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.22",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 100,
-                "min": 91
-              },
-              "text": "Roll twice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.23",
-              "roll": {
-                "max": 104,
-                "min": 101
-              },
-              "text": "Ancient technology useful because of its low-tech nature"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.24",
-              "roll": {
-                "max": 108,
-                "min": 105
-              },
-              "text": "Archive or message from the future"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.25",
-              "roll": {
-                "max": 110,
-                "min": 109
-              },
-              "text": "Artificial consciousness hyper-evolved to solve a single problem of epic scope"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.26",
-              "roll": {
-                "max": 112,
-                "min": 111
-              },
-              "text": "Clues to a resource thought lost to the universe"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.27",
-              "roll": {
-                "max": 114,
-                "min": 113
-              },
-              "text": "Envoy from a distant galaxy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.28",
-              "roll": {
-                "max": 122,
-                "min": 115
-              },
-              "text": "Extraordinary supernatural phenomenon"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.29",
-              "roll": {
-                "max": 124,
-                "min": 123
-              },
-              "text": "Contact with intelligent life thought to be extinct or mythical"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.30",
-              "roll": {
-                "max": 126,
-                "min": 125
-              },
-              "text": "Gateway to a pocket dimension"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.31",
-              "roll": {
-                "max": 128,
-                "min": 127
-              },
-              "text": "Key to unlocking a new method of FTL travel"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.32",
-              "roll": {
-                "max": 134,
-                "min": 129
-              },
-              "text": "People group who have hidden their level of advancement"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.33",
-              "roll": {
-                "max": 142,
-                "min": 135
-              },
-              "text": "Lifeform evolved to a multi-dimensional state"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.34",
-              "roll": {
-                "max": 146,
-                "min": 143
-              },
-              "text": "Marvel of ancient bioengineering"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.35",
-              "roll": {
-                "max": 150,
-                "min": 147
-              },
-              "text": "Miraculously preserved lifeform ready to re-awaken"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.36",
-              "roll": {
-                "max": 156,
-                "min": 151
-              },
-              "text": "Magnificent machine of an ancient civilization"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.37",
-              "roll": {
-                "max": 162,
-                "min": 157
-              },
-              "text": "Mysterious lifeform or natural phenomenon of potential value"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.38",
-              "roll": {
-                "max": 166,
-                "min": 163
-              },
-              "text": "New understanding of a complex scientific field"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.39",
-              "roll": {
-                "max": 168,
-                "min": 167
-              },
-              "text": "Pathway or means of faster travel between nearby locations"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.40",
-              "roll": {
-                "max": 170,
-                "min": 169
-              },
-              "text": "Location with phenomenal characteristics"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.41",
-              "roll": {
-                "max": 178,
-                "min": 171
-              },
-              "text": "Place of ancient destruction beginning to heal"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.42",
-              "roll": {
-                "max": 186,
-                "min": 179
-              },
-              "text": "Rare and valuable data"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.43",
-              "roll": {
-                "max": 188,
-                "min": 187
-              },
-              "text": "Fortified and available location"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.44",
-              "roll": {
-                "max": 190,
-                "min": 189
-              },
-              "text": "Visions of the past that shed light on the present"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.45",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 200,
-                "min": 191
-              },
-              "text": "Roll twice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.46",
-              "roll": {
-                "max": 204,
-                "min": 201
-              },
-              "text": "Advanced starship or module waiting to be harnessed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.47",
-              "roll": {
-                "max": 208,
-                "min": 205
-              },
-              "text": "Intact doomsday archive"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.48",
-              "roll": {
-                "max": 210,
-                "min": 209
-              },
-              "text": "Artificial consciousness evolved beyond the physical realm"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.49",
-              "roll": {
-                "max": 212,
-                "min": 211
-              },
-              "text": "Clues to hidden areas within a known domain"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.50",
-              "roll": {
-                "max": 214,
-                "min": 213
-              },
-              "text": "Envoy from subspace or dark matter beings"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.51",
-              "roll": {
-                "max": 222,
-                "min": 215
-              },
-              "text": "Extraordinary technology manipulating nature"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.52",
-              "roll": {
-                "max": 224,
-                "min": 223
-              },
-              "text": "Final contact from dying life"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.53",
-              "roll": {
-                "max": 226,
-                "min": 225
-              },
-              "text": "Gateway to a specific person or being"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.54",
-              "roll": {
-                "max": 228,
-                "min": 227
-              },
-              "text": "Key to unlocking the next evolution of life"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.55",
-              "roll": {
-                "max": 234,
-                "min": 229
-              },
-              "text": "Lost or hidden lifeforms"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.56",
-              "roll": {
-                "max": 242,
-                "min": 235
-              },
-              "text": "Lifeforms exhibiting rare and awe-inspiring behavior"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.57",
-              "roll": {
-                "max": 246,
-                "min": 243
-              },
-              "text": "Marvel of ancient energy source or power"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.58",
-              "roll": {
-                "max": 250,
-                "min": 247
-              },
-              "text": "Miraculously preserved historical or cultural data"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.59",
-              "roll": {
-                "max": 256,
-                "min": 251
-              },
-              "text": "Drones or machine intelligence still attempting to serve a dead civilization"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.60",
-              "roll": {
-                "max": 262,
-                "min": 257
-              },
-              "text": "Mysterious data of potential value"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.61",
-              "roll": {
-                "max": 266,
-                "min": 263
-              },
-              "text": "New understanding of personal significance"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.62",
-              "roll": {
-                "max": 268,
-                "min": 267
-              },
-              "text": "Means to affect events at a distant location"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.63",
-              "roll": {
-                "max": 270,
-                "min": 269
-              },
-              "text": "Council of powerful beings sworn to secretly shepherd the galaxy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.64",
-              "roll": {
-                "max": 278,
-                "min": 271
-              },
-              "text": "Place of cultural significance rediscovered"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.65",
-              "roll": {
-                "max": 286,
-                "min": 279
-              },
-              "text": "Resource never before seen"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.66",
-              "roll": {
-                "max": 288,
-                "min": 287
-              },
-              "text": "Serene or rejuvenating location"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.67",
-              "roll": {
-                "max": 290,
-                "min": 289
-              },
-              "text": "Vision of critical event happening simultaneously"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.68",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 300,
-                "min": 291
-              },
-              "text": "Roll twice"
-            }
-          ],
-          "type": "oracle_rollable"
-        },
-        "pay_the_price": {
-          "_id": "oracle_rollable:starsmith/move/pay_the_price",
-          "_source": {
-            "authors": [
-              {
-                "name": "Eric Bright"
-              }
-            ],
-            "date": "2024-03-22",
-            "license": "https://creativecommons.org/licenses/by/4.0",
-            "page": 288,
-            "title": "Starsmith",
-            "url": "https://playeveryrole.com/starsmith-products/"
-          },
-          "column_labels": {
-            "roll": "Roll",
-            "text": "Result"
-          },
-          "dice": "1d300",
-          "name": "Pay the Price",
-          "oracle_type": "table_text",
-          "rows": [
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.0",
-              "roll": {
-                "max": 2,
-                "min": 1
-              },
-              "text": "A trusted individual or community acts against you"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.1",
-              "roll": {
-                "max": 4,
-                "min": 3
-              },
-              "text": "An individual or community you care about is exposed to danger"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.2",
-              "roll": {
-                "max": 7,
-                "min": 5
-              },
-              "text": "You encounter signs of a looming threat"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.3",
-              "roll": {
-                "max": 10,
-                "min": 8
-              },
-              "text": "You create an opportunity for an enemy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.4",
-              "roll": {
-                "max": 14,
-                "min": 11
-              },
-              "text": "You face a tough choice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.5",
-              "roll": {
-                "max": 18,
-                "min": 15
-              },
-              "text": "You face the consequences of an earlier choice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.6",
-              "roll": {
-                "max": 22,
-                "min": 19
-              },
-              "text": "A surprising development complicates your quest"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.7",
-              "roll": {
-                "max": 26,
-                "min": 23
-              },
-              "text": "You are separated from something or someone"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.8",
-              "roll": {
-                "max": 32,
-                "min": 27
-              },
-              "text": "Your action causes collateral damage or has an unintended effect"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.9",
-              "roll": {
-                "max": 38,
-                "min": 33
-              },
-              "text": "Something of value is lost or destroyed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.10",
-              "roll": {
-                "max": 44,
-                "min": 39
-              },
-              "text": "The environment or terrain introduces a new hazard"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.11",
-              "roll": {
-                "max": 50,
-                "min": 45
-              },
-              "text": "A new enemy is revealed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.12",
-              "roll": {
-                "max": 56,
-                "min": 51
-              },
-              "text": "A friend, companion, or ally is in harm’s way (or you are, if alone)"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.13",
-              "roll": {
-                "max": 62,
-                "min": 57
-              },
-              "text": "Your equipment or vehicle malfunctions"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.14",
-              "roll": {
-                "max": 68,
-                "min": 63
-              },
-              "text": "Your vehicle suffers damage"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.15",
-              "roll": {
-                "max": 74,
-                "min": 69
-              },
-              "text": "You waste resources"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.16",
-              "roll": {
-                "max": 81,
-                "min": 75
-              },
-              "text": "You are harmed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.17",
-              "roll": {
-                "max": 88,
-                "min": 82
-              },
-              "text": "You are stressed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.18",
-              "roll": {
-                "max": 95,
-                "min": 89
-              },
-              "text": "You are delayed or put at a disadvantage"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.19",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 100,
-                "min": 96
-              },
-              "text": "Roll twice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.20",
-              "roll": {
-                "max": 102,
-                "min": 101
-              },
-              "text": "An individual or community you care about unintentionally hinders you"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.21",
-              "roll": {
-                "max": 104,
-                "min": 103
-              },
-              "text": "The wrong person shows up at the wrong time"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.22",
-              "roll": {
-                "max": 107,
-                "min": 105
-              },
-              "text": "An ill omen appears repeatedly"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.23",
-              "roll": {
-                "max": 110,
-                "min": 108
-              },
-              "text": "The enemy exploits your weakness"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.24",
-              "roll": {
-                "max": 114,
-                "min": 111
-              },
-              "text": "You are tempted to abandon a vow"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.25",
-              "roll": {
-                "max": 118,
-                "min": 115
-              },
-              "text": "You are falsely accused of a crime"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.26",
-              "roll": {
-                "max": 122,
-                "min": 119
-              },
-              "text": "An unexpected guardian impedes your progress"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.27",
-              "roll": {
-                "max": 126,
-                "min": 123
-              },
-              "text": "You lose communication with someone"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.28",
-              "roll": {
-                "max": 132,
-                "min": 127
-              },
-              "text": "Rumors spread to ruin your reputation"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.29",
-              "roll": {
-                "max": 138,
-                "min": 133
-              },
-              "text": "Something of value is stolen"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.30",
-              "roll": {
-                "max": 144,
-                "min": 139
-              },
-              "text": "A trap or environmental circumstance forces you to work with the enemy"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.31",
-              "roll": {
-                "max": 150,
-                "min": 145
-              },
-              "text": "A foe thought defeated returns"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.32",
-              "roll": {
-                "max": 156,
-                "min": 151
-              },
-              "text": "A friend, companion, or ally is captured"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.33",
-              "roll": {
-                "max": 162,
-                "min": 157
-              },
-              "text": "A reliable ability is suddenly unreliable"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.34",
-              "roll": {
-                "max": 168,
-                "min": 163
-              },
-              "text": "A module suffers damage"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.35",
-              "roll": {
-                "max": 174,
-                "min": 169
-              },
-              "text": "You cross paths with someone or something best avoided"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.36",
-              "roll": {
-                "max": 181,
-                "min": 175
-              },
-              "text": "You draw attention to yourself in an unwanted way"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.37",
-              "roll": {
-                "max": 188,
-                "min": 182
-              },
-              "text": "A tactical advantage is lost"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.38",
-              "roll": {
-                "max": 195,
-                "min": 189
-              },
-              "text": "Critical information is lost or withheld"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.39",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 200,
-                "min": 196
-              },
-              "text": "Roll twice"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.40",
-              "roll": {
-                "max": 202,
-                "min": 201
-              },
-              "text": "A friend, companion, or ally abandons the quest"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.41",
-              "roll": {
-                "max": 204,
-                "min": 203
-              },
-              "text": "A fracture forms in a previously solid alliance"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.42",
-              "roll": {
-                "max": 207,
-                "min": 205
-              },
-              "text": "Things are worse than they seem"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.43",
-              "roll": {
-                "max": 210,
-                "min": 208
-              },
-              "text": "The enemy knows of your plans"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.44",
-              "roll": {
-                "max": 214,
-                "min": 211
-              },
-              "text": "You face the choice of the lesser of two evils"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.45",
-              "roll": {
-                "max": 218,
-                "min": 215
-              },
-              "text": "A bounty has been put out for you or a friend, companion, or ally."
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.46",
-              "roll": {
-                "max": 222,
-                "min": 219
-              },
-              "text": "Something you thought false is revealed to be true"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.47",
-              "roll": {
-                "max": 226,
-                "min": 223
-              },
-              "text": "An albatross hangs about your neck"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.48",
-              "roll": {
-                "max": 232,
-                "min": 227
-              },
-              "text": "Your action was more effective than you thought which complicates things"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.49",
-              "roll": {
-                "max": 238,
-                "min": 233
-              },
-              "text": "The location of something of value has changed"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.50",
-              "roll": {
-                "max": 244,
-                "min": 239
-              },
-              "text": "An objective is complicated through a cultural taboo"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.51",
-              "roll": {
-                "max": 250,
-                "min": 245
-              },
-              "text": "A trusted authority is shown to be corrupt"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.52",
-              "roll": {
-                "max": 256,
-                "min": 251
-              },
-              "text": "Innocent lives are endangered by your actions"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.53",
-              "roll": {
-                "max": 262,
-                "min": 257
-              },
-              "text": "Your actions were interpreted in a detrimental way"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.54",
-              "roll": {
-                "max": 268,
-                "min": 263
-              },
-              "text": "A friend, companion, or ally does more harm than good"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.55",
-              "roll": {
-                "max": 274,
-                "min": 269
-              },
-              "text": "You are made to look the fool"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.56",
-              "roll": {
-                "max": 281,
-                "min": 275
-              },
-              "text": "You lose support for your cause"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.57",
-              "roll": {
-                "max": 288,
-                "min": 282
-              },
-              "text": "You suffer an impact"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.58",
-              "roll": {
-                "max": 295,
-                "min": 289
-              },
-              "text": "Your progress is undone"
-            },
-            {
-              "_id": "oracle_rollable.row:starsmith/move/pay_the_price.59",
-              "oracle_rolls": [
-                {
-                  "auto": true,
-                  "dice": null,
-                  "duplicates": "reroll",
-                  "number_of_rolls": 2,
-                  "oracle": null
-                }
-              ],
-              "roll": {
-                "max": 300,
-                "min": 296
-              },
-              "text": "Roll twice"
-            }
-          ],
-          "type": "oracle_rollable"
-        }
-      },
-      "name": "Moves",
       "oracle_type": "tables",
       "type": "oracle_collection"
     },
