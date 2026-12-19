@@ -13,6 +13,8 @@ oracles:
   settlement:
     name: Settlements
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/settlement
     _comment: Extension of the oracle table
     # description: Extension of the oracle table
     _source: &Source
@@ -333,7 +335,7 @@ oracles:
             roll:
               min: 281
               max: 283
-          - text: Stertile or pristine habitat
+          - text: Sterile or pristine habitat
             roll:
               min: 284
               max: 287
@@ -350,6 +352,8 @@ oracles:
         name: Initial Contact
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/settlement/initial_contact
         _comment: Extension of the oracle table
         _source: *Source
         rows:

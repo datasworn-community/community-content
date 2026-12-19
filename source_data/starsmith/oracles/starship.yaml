@@ -13,6 +13,8 @@ oracles:
   starship:
     name: Starships
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/starship
     _comment: Extension of the oracle table
     _source: &Source
       title: Starsmith
@@ -956,6 +958,8 @@ oracles:
         name: Name
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/starship/name
         _comment: Extension of the oracle table
         _source: *Source
         rows:
@@ -2163,6 +2167,8 @@ oracles:
     collections:
       mission:
         name: Mission
+        enhances:
+          - oracle_collection:starforged/starship/mission
         oracle_type: table_shared_text
         _source:
           <<: *Source

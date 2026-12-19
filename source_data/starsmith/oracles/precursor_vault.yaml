@@ -13,6 +13,8 @@ oracles:
   precursor_vault:
     name: Vaults
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/precursor_vault
     _comment: Extension of the oracle collection
     _source: &Source
       title: Starsmith
@@ -853,6 +855,8 @@ oracles:
     collections:
       interior:
         name: Interior
+        enhances:
+          - oracle_collection:starforged/precursor_vault/interior
         oracle_type: tables
         _source:
           <<: *Source
@@ -1259,6 +1263,8 @@ oracles:
             _source: *Source
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/feature
             rows:
               # end copied rows
               - text: Ascending or descending path
@@ -1689,6 +1695,8 @@ oracles:
             name: Interior Peril
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/peril
             _source:
               <<: *Source
             rows:
@@ -1957,6 +1965,8 @@ oracles:
             name: Interior Opportunity
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/opportunity
             _source: *Source
             rows:
               # begin copied rows
@@ -2085,6 +2095,8 @@ oracles:
         type: oracle_collection
       sanctum:
         name: Sanctum
+        enhances:
+          - oracle_collection:starforged/precursor_vault/sanctum
         oracle_type: tables
         _source:
           <<: *Source

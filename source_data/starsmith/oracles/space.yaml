@@ -13,6 +13,8 @@ oracles:
   space:
     name: Space Encounters
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/space
     # _comment: Extension of the oracle table
     # description: Extension of the oracle table
     _source: &Source
@@ -26,6 +28,8 @@ oracles:
     collections:
       sighting:
         name: Space Sighting
+        enhances:
+          - oracle_collection:starforged/space/sighting
         oracle_type: table_shared_text
         _source:
           <<: *Source
@@ -860,6 +864,8 @@ oracles:
         type: oracle_collection
       sector_name:
         name: Sector Name
+        enhances:
+          - oracle_collection:starforged/space/sector_name
         oracle_type: table_shared_rolls
         _source:
           <<: *Source
@@ -2154,6 +2160,8 @@ oracles:
         name: Stellar Object
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/space/stellar_object
         _comment: Extension of the oracle table
         _source: *Source
         rows:

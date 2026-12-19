@@ -645,6 +645,8 @@ oracles:
         name: Encountered Behavior
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/creature/encountered_behavior
         # summary: Extension of the oracle table
         _source: *Source
         rows:

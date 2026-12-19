@@ -1353,7 +1353,7 @@ oracles:
             roll:
               min: 221
               max: 222
-          - text: Cultural Liason
+          - text: Cultural Liaison
             _i18n: *CommonNoun
             roll:
               min: 223
@@ -2645,7 +2645,7 @@ oracles:
             roll:
               min: 126
               max: 126
-          - text: Disclipined
+          - text: Disciplined
             roll:
               min: 127
               max: 127
@@ -4566,6 +4566,8 @@ oracles:
             name: Family Name
             oracle_type: column_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/character/name/family_name
             _comment: Extension of the oracle table
             rows:
               # begin copied rows

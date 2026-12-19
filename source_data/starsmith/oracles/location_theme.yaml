@@ -547,7 +547,7 @@ oracles:
               - <<: *Opportunity.3
                 text: Landscape allows access to significant location
               - <<: *Opportunity.4
-                text: Three-dimensional battlefied hampers your foes
+                text: Three-dimensional battlefield hampers your foes
             type: oracle_rollable
         type: oracle_collection
       flooded:
@@ -833,7 +833,7 @@ oracles:
               - <<: *Peril.7
                 text: Technological interfaces only respond to magic
               - <<: *Peril.8
-                text: Temptations to unlease a darker force
+                text: Temptations to unleash a darker force
               - <<: *Peril.9
                 text: Trapped by mystic energies
               - *Peril.10
@@ -866,7 +866,7 @@ oracles:
               - <<: *Feature.0
                 text: Cacophony of calls and shrieks
               - <<: *Feature.1
-                text: Caracass picked clean
+                text: Carcass picked clean
               - <<: *Feature.2
                 text: Colonies of insects or tiny lifeforms
               - <<: *Feature.3
