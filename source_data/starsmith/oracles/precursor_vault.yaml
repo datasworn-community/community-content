@@ -13,6 +13,8 @@ oracles:
   precursor_vault:
     name: Vaults
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/precursor_vault
     _comment: Extension of the oracle collection
     _source: &Source
       title: Starsmith
@@ -853,6 +855,8 @@ oracles:
     collections:
       interior:
         name: Interior
+        enhances:
+          - oracle_collection:starforged/precursor_vault/interior
         oracle_type: tables
         _source:
           <<: *Source
@@ -2085,6 +2089,8 @@ oracles:
         type: oracle_collection
       sanctum:
         name: Sanctum
+        enhances:
+          - oracle_collection:starforged/precursor_vault/sanctum
         oracle_type: tables
         _source:
           <<: *Source

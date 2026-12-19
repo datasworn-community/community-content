@@ -6,6 +6,8 @@ assets:
   module:
     name: "Module Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:starforged/module
     _source:
       title: "Starsmith: Assets"
       date: "2023-03-09"
@@ -163,6 +165,8 @@ assets:
   support_vehicle:
     name: "Support Vehicle Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:starforged/support_vehicle
     _source:
       title: "Starsmith: Assets"
       date: "2023-03-09"
@@ -206,6 +210,8 @@ assets:
   path:
     name: "Path Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:starforged/path
     _source:
       title: "Starsmith: Assets"
       date: "2023-03-09"
@@ -471,6 +477,8 @@ assets:
   companion:
     name: "Companion Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:starforged/companion
     _source:
       title: "Starsmith: Assets"
       date: "2023-03-09"
@@ -642,6 +650,8 @@ assets:
   deed:
     name: "Deed Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:starforged/deed
     _source:
       title: "Starsmith: Assets"
       date: "2023-03-09"

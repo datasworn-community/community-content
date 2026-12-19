@@ -13,6 +13,8 @@ oracles:
   settlement:
     name: Settlements
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/settlement
     _comment: Extension of the oracle table
     # description: Extension of the oracle table
     _source: &Source

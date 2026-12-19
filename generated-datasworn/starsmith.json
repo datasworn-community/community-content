@@ -383,6 +383,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:starforged/companion"
+      ],
       "name": "Companion Assets",
       "type": "asset_collection"
     },
@@ -620,6 +623,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:starforged/deed"
+      ],
       "name": "Deed Assets",
       "type": "asset_collection"
     },
@@ -1031,6 +1037,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:starforged/module"
+      ],
       "name": "Module Assets",
       "type": "asset_collection"
     },
@@ -1833,6 +1842,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:starforged/path"
+      ],
       "name": "Path Assets",
       "type": "asset_collection"
     },
@@ -1926,6 +1938,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:starforged/support_vehicle"
+      ],
       "name": "Support Vehicle Assets",
       "type": "asset_collection"
     }
@@ -54584,6 +54599,9 @@
           "type": "oracle_rollable"
         }
       },
+      "enhances": [
+        "oracle_collection:starforged/faction"
+      ],
       "name": "Factions",
       "oracle_type": "tables",
       "type": "oracle_collection"
@@ -94132,6 +94150,9 @@
               "type": "oracle_rollable"
             }
           },
+          "enhances": [
+            "oracle_collection:starforged/precursor_vault/interior"
+          ],
           "name": "Interior",
           "oracle_type": "tables",
           "type": "oracle_collection"
@@ -96765,6 +96786,9 @@
               "type": "oracle_rollable"
             }
           },
+          "enhances": [
+            "oracle_collection:starforged/precursor_vault/sanctum"
+          ],
           "name": "Sanctum",
           "oracle_type": "tables",
           "type": "oracle_collection"
@@ -98604,6 +98628,9 @@
           "type": "oracle_rollable"
         }
       },
+      "enhances": [
+        "oracle_collection:starforged/precursor_vault"
+      ],
       "name": "Vaults",
       "oracle_type": "tables",
       "type": "oracle_collection"
@@ -106029,6 +106056,9 @@
           "type": "oracle_rollable"
         }
       },
+      "enhances": [
+        "oracle_collection:starforged/settlement"
+      ],
       "name": "Settlements",
       "oracle_type": "tables",
       "type": "oracle_collection"
@@ -109478,6 +109508,9 @@
               "type": "oracle_rollable"
             }
           },
+          "enhances": [
+            "oracle_collection:starforged/space/sector_name"
+          ],
           "name": "Sector Name",
           "oracle_type": "table_shared_rolls",
           "type": "oracle_collection"
@@ -111436,6 +111469,9 @@
               "type": "oracle_rollable"
             }
           },
+          "enhances": [
+            "oracle_collection:starforged/space/sighting"
+          ],
           "name": "Space Sighting",
           "oracle_type": "table_shared_text",
           "type": "oracle_collection"
@@ -113329,6 +113365,9 @@
           "type": "oracle_rollable"
         }
       },
+      "enhances": [
+        "oracle_collection:starforged/space"
+      ],
       "name": "Space Encounters",
       "oracle_type": "tables",
       "type": "oracle_collection"
@@ -115951,6 +115990,9 @@
               "type": "oracle_rollable"
             }
           },
+          "enhances": [
+            "oracle_collection:starforged/starship/mission"
+          ],
           "name": "Mission",
           "oracle_type": "table_shared_text",
           "type": "oracle_collection"
@@ -120361,6 +120403,9 @@
           "type": "oracle_rollable"
         }
       },
+      "enhances": [
+        "oracle_collection:starforged/starship"
+      ],
       "name": "Starships",
       "oracle_type": "tables",
       "type": "oracle_collection"

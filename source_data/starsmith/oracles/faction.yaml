@@ -13,6 +13,8 @@ oracles:
   faction:
     name: Factions
     oracle_type: tables
+    enhances:
+      - oracle_collection:starforged/faction
     _comment: Extension of the oracle table
     _source: &Source
       title: Starsmith
