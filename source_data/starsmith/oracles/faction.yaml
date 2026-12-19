@@ -589,6 +589,8 @@ oracles:
         name: Leadership
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/faction/dominion_leadership
         _comment: Extension of the oracle table
         _source: *Source
         rows:
@@ -1054,6 +1056,8 @@ oracles:
         name: Fringe Group
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/faction/fringe_group
         _comment: Extension of the oracle table
         _source: *Source
         rows:

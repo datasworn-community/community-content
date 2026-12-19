@@ -4882,8 +4882,6 @@ oracles:
             _source: *Source
             contents:
               type:
-                replaces:
-                  - oracle_rollable:starforged/planet/vital/diversity
                 name: Plant Type
                 oracle_type: table_text
                 _source: *Source
@@ -4930,8 +4928,6 @@ oracles:
                       max: 100
                 type: oracle_rollable
               characteristic:
-                replaces:
-                  - oracle_rollable:starforged/planet/vital/feature
                 name: Characteristic
                 oracle_type: table_text
                 _source: *Source
@@ -4978,8 +4974,6 @@ oracles:
                       max: 100
                 type: oracle_rollable
               first_look:
-                replaces:
-                  - oracle_rollable:starforged/planet/vital/observed_from_space
                 name: First Look
                 oracle_type: table_text
                 _source: *Source
