@@ -5646,7 +5646,7 @@ oracles:
             roll:
               min: 58
               max: 60
-          - text: Overdependence on a failing or vulnerable technology
+          - text: Over-dependence on a failing or vulnerable technology
             roll:
               min: 61
               max: 63

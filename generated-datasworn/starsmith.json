@@ -2996,7 +2996,7 @@
                 "max": 45,
                 "min": 41
               },
-              "text": "Navigation logs contain coordinates to locations that do not-- or should not--exist"
+              "text": "Navigation logs contain coordinates to locations that do not—or should not—exist"
             },
             {
               "_id": "oracle_rollable.row:starsmith/additional/starship_quirks.9",
@@ -15676,7 +15676,7 @@
                 "max": 127,
                 "min": 127
               },
-              "text": "Disclipined"
+              "text": "Disciplined"
             },
             {
               "_id": "oracle_rollable.row:starsmith/character/revealed_aspect.127",
@@ -18523,7 +18523,7 @@
                 "max": 224,
                 "min": 223
               },
-              "text": "Cultural Liason"
+              "text": "Cultural Liaison"
             },
             {
               "_i18n": {
@@ -53729,7 +53729,7 @@
                 "max": 63,
                 "min": 61
               },
-              "text": "Overdependence on a failing or vulnerable technology"
+              "text": "Over-dependence on a failing or vulnerable technology"
             },
             {
               "_id": "oracle_rollable.row:starsmith/faction/rumors.21",
@@ -57847,7 +57847,7 @@
                     "max": 100,
                     "min": 81
                   },
-                  "text": "Three-dimensional battlefied hampers your foes"
+                  "text": "Three-dimensional battlefield hampers your foes"
                 }
               ],
               "type": "oracle_rollable"
@@ -59834,7 +59834,7 @@
                     "max": 81,
                     "min": 73
                   },
-                  "text": "Temptations to unlease a darker force"
+                  "text": "Temptations to unleash a darker force"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/location_theme/mystical/peril.9",
@@ -59946,7 +59946,7 @@
                     "max": 16,
                     "min": 9
                   },
-                  "text": "Caracass picked clean"
+                  "text": "Carcass picked clean"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/location_theme/overgrown/feature.2",
@@ -61258,7 +61258,7 @@
                 "max": 136,
                 "min": 134
               },
-              "text": "Fight a battle of atrition"
+              "text": "Fight a battle of attrition"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/action.45",
@@ -62451,7 +62451,7 @@
                 "max": 263,
                 "min": 261
               },
-              "text": "Hybridizes or cojoins that which should not be"
+              "text": "Hybridizes or conjoins that which should not be"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/anomaly_effect.87",
@@ -63237,7 +63237,7 @@
                 "max": 260,
                 "min": 258
               },
-              "text": "Reveals a change in power or authority involving a tool used neferiously"
+              "text": "Reveals a change in power or authority involving a tool used nefariously"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/clue.82",
@@ -63269,7 +63269,7 @@
                 "max": 272,
                 "min": 270
               },
-              "text": "Reveals an emotional or material loss involving a tool used neferiously"
+              "text": "Reveals an emotional or material loss involving a tool used nefariously"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/clue.86",
@@ -63723,7 +63723,7 @@
                 "max": 136,
                 "min": 134
               },
-              "text": "Fight a battle of atrition"
+              "text": "Fight a battle of attrition"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/combat_action.45",
@@ -65660,7 +65660,7 @@
                 "max": 263,
                 "min": 261
               },
-              "text": "Hybridizes or cojoins that which should not be"
+              "text": "Hybridizes or conjoins that which should not be"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/effect.87",
@@ -71332,7 +71332,7 @@
                 "max": 260,
                 "min": 258
               },
-              "text": "Reveals a change in power or authority involving a tool used neferiously"
+              "text": "Reveals a change in power or authority involving a tool used nefariously"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/story_clue.82",
@@ -71364,7 +71364,7 @@
                 "max": 272,
                 "min": 270
               },
-              "text": "Reveals an emotional or material loss involving a tool used neferiously"
+              "text": "Reveals an emotional or material loss involving a tool used nefariously"
             },
             {
               "_id": "oracle_rollable.row:starsmith/misc/story_clue.86",
@@ -76379,7 +76379,7 @@
                     "max": 188,
                     "min": 178
                   },
-                  "text": "Smooth, flat plains dotted by sporatic volcannoes"
+                  "text": "Smooth, flat plains dotted by sporadic volcanoes"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/furnace/observed_from_space.18",
@@ -79296,7 +79296,7 @@
                     "max": 135,
                     "min": 129
                   },
-                  "text": "Irresistable air currents"
+                  "text": "Irresistible air currents"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/jovian/feature.20",
@@ -81890,7 +81890,7 @@
                     "max": 163,
                     "min": 157
                   },
-                  "text": "Raging whirpools"
+                  "text": "Raging whirlpools"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/ocean/feature.24",
@@ -81986,7 +81986,7 @@
                     "max": 228,
                     "min": 222
                   },
-                  "text": "Freezing icespouts from large temperature variations"
+                  "text": "Freezing ice spouts from large temperature variations"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/ocean/feature.34",
@@ -82744,7 +82744,7 @@
                     "max": 133,
                     "min": 123
                   },
-                  "text": "Hemisphere-spanning whirpool"
+                  "text": "Hemisphere-spanning whirlpool"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/ocean/observed_from_space.13",
@@ -82864,7 +82864,7 @@
                     "max": 266,
                     "min": 256
                   },
-                  "text": "Floatings sections of congealing mud and sand"
+                  "text": "Floating sections of congealing mud and sand"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/ocean/observed_from_space.26",
@@ -88834,7 +88834,7 @@
                     "max": 263,
                     "min": 257
                   },
-                  "text": "Remains uncannily perserved under a layer of slime"
+                  "text": "Remains uncannily preserved under a layer of slime"
                 },
                 {
                   "_id": "oracle_rollable.row:starsmith/planet/tainted/feature.39",
@@ -99778,7 +99778,7 @@
                 "max": 287,
                 "min": 284
               },
-              "text": "Stertile or pristine habitat"
+              "text": "Sterile or pristine habitat"
             },
             {
               "_id": "oracle_rollable.row:starsmith/settlement/first_look.61",

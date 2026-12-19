@@ -337,7 +337,7 @@ oracles:
           - roll:
               min: 41
               max: 45
-            text: "Navigation logs contain coordinates to locations that do not-- or should not--exist"
+            text: "Navigation logs contain coordinates to locations that do not—or should not—exist"
           - roll:
               min: 46
               max: 50

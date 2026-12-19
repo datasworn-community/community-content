@@ -734,7 +734,7 @@ oracles:
           roll:
             min: 255
             max: 257
-        - text: Reveals a change in power or authority involving a tool used neferiously
+        - text: Reveals a change in power or authority involving a tool used nefariously
           roll:
             min: 258
             max: 260
@@ -751,7 +751,7 @@ oracles:
           roll:
             min: 267
             max: 269
-        - text: Reveals an emotional or material loss involving a tool used neferiously
+        - text: Reveals an emotional or material loss involving a tool used nefariously
           roll:
             min: 270
             max: 272
@@ -974,7 +974,7 @@ oracles:
           roll:
             min: 131
             max: 133
-        - text: Fight a battle of atrition
+        - text: Fight a battle of attrition
           roll:
             min: 134
             max: 136
@@ -1570,7 +1570,7 @@ oracles:
           roll:
             min: 258
             max: 260
-        - text: Hybridizes or cojoins that which should not be
+        - text: Hybridizes or conjoins that which should not be
           roll:
             min: 261
             max: 263

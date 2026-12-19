@@ -335,7 +335,7 @@ oracles:
             roll:
               min: 281
               max: 283
-          - text: Stertile or pristine habitat
+          - text: Sterile or pristine habitat
             roll:
               min: 284
               max: 287
