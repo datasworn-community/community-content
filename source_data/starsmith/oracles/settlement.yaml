@@ -352,6 +352,8 @@ oracles:
         name: Initial Contact
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/settlement/initial_contact
         _comment: Extension of the oracle table
         _source: *Source
         rows:

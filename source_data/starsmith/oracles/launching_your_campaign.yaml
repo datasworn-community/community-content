@@ -916,6 +916,8 @@ oracles:
         name: Inciting Incident
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/launching_your_campaign/adventure/inciting_incident
         # summary: Extension of the oracle table
         _source: *Source
         rows:

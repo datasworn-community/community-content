@@ -4566,6 +4566,8 @@ oracles:
             name: Family Name
             oracle_type: column_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/character/name/family_name
             _comment: Extension of the oracle table
             rows:
               # begin copied rows

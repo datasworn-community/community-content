@@ -2160,6 +2160,8 @@ oracles:
         name: Stellar Object
         oracle_type: table_text
         dice: 1d300
+        replaces:
+          - oracle_rollable:starforged/space/stellar_object
         _comment: Extension of the oracle table
         _source: *Source
         rows:

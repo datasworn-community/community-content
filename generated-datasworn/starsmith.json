@@ -5868,6 +5868,9 @@
               "dice": "1d300",
               "name": "Family Name",
               "oracle_type": "column_text",
+              "replaces": [
+                "oracle_rollable:starforged/character/name/family_name"
+              ],
               "rows": [
                 {
                   "_id": "oracle_rollable.row:starsmith/character/name/family_name.0",
@@ -34796,6 +34799,9 @@
           "dice": "1d300",
           "name": "Encountered Behavior",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/creature/encountered_behavior"
+          ],
           "rows": [
             {
               "_i18n": {
@@ -45862,6 +45868,9 @@
           "dice": "1d300",
           "name": "Fringe Group",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/faction/fringe_group"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/faction/group.0",
@@ -48814,6 +48823,9 @@
           "dice": "1d300",
           "name": "Leadership",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/faction/dominion_leadership"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/faction/leadership.0",
@@ -55347,6 +55359,9 @@
           "dice": "1d300",
           "name": "Inciting Incident",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/launching_your_campaign/adventure/inciting_incident"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/launching_your_campaign/inciting_incident.0",
@@ -72238,9 +72253,6 @@
           "dice": "1d300",
           "name": "Confront Chaos",
           "oracle_type": "table_text",
-          "replaces": [
-            "oracle_rollable:starforged/misc/story_complication"
-          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/move/confront_chaos.0",
@@ -72818,9 +72830,6 @@
           "dice": "1d300",
           "name": "Make a Discovery",
           "oracle_type": "table_text",
-          "replaces": [
-            "oracle_rollable:starforged/misc/story_clue"
-          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/move/make_a_discovery.0",
@@ -73425,9 +73434,6 @@
           "dice": "1d300",
           "name": "Pay the Price",
           "oracle_type": "table_text",
-          "replaces": [
-            "oracle_rollable:starforged/misc/story_complication"
-          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/move/pay_the_price.0",
@@ -89783,9 +89789,6 @@
                   "dice": "1d100",
                   "name": "Characteristic",
                   "oracle_type": "table_text",
-                  "replaces": [
-                    "oracle_rollable:starforged/planet/vital/feature"
-                  ],
                   "rows": [
                     {
                       "_id": "oracle_rollable.row:starsmith/planet/vital/plant/characteristic.0",
@@ -89890,9 +89893,6 @@
                   "dice": "1d6",
                   "name": "First Look",
                   "oracle_type": "table_text",
-                  "replaces": [
-                    "oracle_rollable:starforged/planet/vital/observed_from_space"
-                  ],
                   "rows": [
                     {
                       "_id": "oracle_rollable.row:starsmith/planet/vital/plant/first_look.0",
@@ -89965,9 +89965,6 @@
                   "dice": "1d100",
                   "name": "Plant Type",
                   "oracle_type": "table_text",
-                  "replaces": [
-                    "oracle_rollable:starforged/planet/vital/diversity"
-                  ],
                   "rows": [
                     {
                       "_id": "oracle_rollable.row:starsmith/planet/vital/plant/type.0",
@@ -91516,6 +91513,9 @@
               "dice": "1d300",
               "name": "Interior Feature",
               "oracle_type": "table_text",
+              "replaces": [
+                "oracle_rollable:starforged/precursor_vault/interior/feature"
+              ],
               "rows": [
                 {
                   "_id": "oracle_rollable.row:starsmith/precursor_vault/interior/feature.0",
@@ -93301,6 +93301,9 @@
               "dice": "1d300",
               "name": "Interior Opportunity",
               "oracle_type": "table_text",
+              "replaces": [
+                "oracle_rollable:starforged/precursor_vault/interior/opportunity"
+              ],
               "rows": [
                 {
                   "_id": "oracle_rollable.row:starsmith/precursor_vault/interior/opportunity.0",
@@ -93566,6 +93569,9 @@
               "dice": "1d300",
               "name": "Interior Peril",
               "oracle_type": "table_text",
+              "replaces": [
+                "oracle_rollable:starforged/precursor_vault/interior/peril"
+              ],
               "rows": [
                 {
                   "_id": "oracle_rollable.row:starsmith/precursor_vault/interior/peril.0",
@@ -98966,6 +98972,9 @@
           "dice": "1d300",
           "name": "Initial Contact",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/settlement/initial_contact"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/settlement/contact.0",
@@ -111500,6 +111509,9 @@
           "dice": "1d300",
           "name": "Stellar Object",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/space/stellar_object"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/space/object.0",
@@ -117199,6 +117211,9 @@
           "dice": "1d300",
           "name": "Name",
           "oracle_type": "table_text",
+          "replaces": [
+            "oracle_rollable:starforged/starship/name"
+          ],
           "rows": [
             {
               "_id": "oracle_rollable.row:starsmith/starship/name.0",

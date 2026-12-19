@@ -1263,6 +1263,8 @@ oracles:
             _source: *Source
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/feature
             rows:
               # end copied rows
               - text: Ascending or descending path
@@ -1693,6 +1695,8 @@ oracles:
             name: Interior Peril
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/peril
             _source:
               <<: *Source
             rows:
@@ -1961,6 +1965,8 @@ oracles:
             name: Interior Opportunity
             oracle_type: table_text
             dice: 1d300
+            replaces:
+              - oracle_rollable:starforged/precursor_vault/interior/opportunity
             _source: *Source
             rows:
               # begin copied rows

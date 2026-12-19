@@ -27,8 +27,6 @@ oracles:
         name: Make a Discovery
         oracle_type: table_text
         _source: *Source
-        replaces:
-          - oracle_rollable:starforged/misc/story_clue
         dice: 1d300
         rows:
           # begin rows copied from original
@@ -320,8 +318,6 @@ oracles:
         name: Confront Chaos
         oracle_type: table_text
         _source: *Source
-        replaces:
-          - oracle_rollable:starforged/misc/story_complication
         dice: 1d300
         rows:
           # begin rows copied from original
@@ -608,8 +604,6 @@ oracles:
         name: Pay the Price
         oracle_type: table_text
         _source: *Source
-        replaces:
-          - oracle_rollable:starforged/misc/story_complication
         dice: 1d300
         rows:
           # begin rows
