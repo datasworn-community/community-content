@@ -1,0 +1,54 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+<<: &Source
+  title: 'Cyberforged'
+  authors:
+    - name: Tim Tuinstra
+  license: https://creativecommons.org/licenses/by/4.0
+  url: https://the-homebrewster.itch.io/cyberforged
+  date: 2023-11-27
+rules:
+  condition_meters:
+    health:
+      label: health
+      max: 5
+      value: 5
+      description: Health represents your current physical condition and stamina.
+    spirit:
+      label: spirit
+      max: 5
+      value: 5
+      description: Spirit is your current morale and mental state.
+    supply:
+      label: supply
+      max: 5
+      value: 5
+      shared: true
+      description: Supply represents your preparedness, including food, water, fuel, weapons, ammo, equipment, cargo, money, and general upkeep.
+  impacts:
+    heat:
+      label: heat
+      description: ""
+      contents:
+        blackmailed:
+          label: blackmailed
+          description: ""
+  special_tracks:
+    quests_legacy:
+      label: missions
+      description: Take on missions and do what you must to see them fulfilled.
+    bonds_legacy:
+      label: network
+      description: Create connections and build relationships.
+    discoveries_legacy:
+      label: pay data
+      description: ""
+  stats:
+    iron:
+      label: chrome
+      description: Physical strength, endurance, aggressiveness, and prowess when fighting at close quarters.
+    shadow:
+      label: shades
+      description: Sneakiness, deceptiveness, and cunning.

@@ -1,0 +1,213 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  job_spec:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Job Spec Assets
+    type: asset_collection
+    color: &JobSpecAsset.color '#3f7faa'
+    contents:
+      discharged_milspec:
+        name: Discharged Milspec
+        type: asset
+        <<: &JobSpecAsset
+          category: Job Spec
+          color: *JobSpecAsset.color
+          _source:
+            <<: *Source
+        abilities:
+          - text: |-
+              When you agree to resolve an armed conflict in exchange for payment or promises, you may [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to see the job done. If you do, reroll any dice. When you [Complete the Contract](datasworn:move:cyberforged/contract/complete_the_contract), make the legacy reward one rank higher (1 extra box if already epic).
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/contract/accept_a_contract
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you agree to resolve an armed conflict in exchange for payment or promises
+              - enhances:
+                  - move:cyberforged/contract/complete_the_contract
+                roll_type: progress_roll
+                trigger:
+                  conditions:
+                    - text: To resolve the armed conflict
+          - text: |-
+              When you [Make a Connection](datasworn:move:starforged/connection/make_a_connection) by searching out or making contact with someone from your service days, add +1 and take +1 momentum on a hit. On a strong hit with a match, this contact advises you about an unresolved aspect of your past or a hated foe; reduce up to three (3) Adversary Clocks by one (1) box.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/connection/make_a_connection
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By searching out or making contact with someone from your service days
+          - text: |-
+              When you [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) in the midst of a fight, or [Resupply](datasworn:move:starforged/recover/resupply) by looting the field of battle in the aftermath of a fight, add +2.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/check_your_gear
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: In the midst of a fight
+              - enhances:
+                  - move:starforged/recover/resupply
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By looting the field of battle in the aftermath of a fight
+      infiltrator:
+        name: Infiltrator
+        type: asset
+        <<: *JobSpecAsset
+        abilities:
+          - text: |-
+              When you make an [Infiltrate the Site](datasworn:move:cyberforged/infiltration/infiltrate_the_site) move, add +1 and take +1 momentum on a hit. On a strong hit with a match, you become aware of a vital detail of the site which will help you along the way. Envision what that is, and take another +1 momentum.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/infiltration/infiltrate_the_site
+                roll_type: action_roll
+          - text: |-
+              When you [Face Danger](datasworn:move:starforged/adventure/face_danger) or [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) to establish a false identity, add +1. On a hit, you may add +1 when using that identity to deceive or influence others. If you score a miss with a match when using that identity, your deception is completely and dramatically undone.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                  - 'move:starforged/*/secure_an_advantage'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To establish a false identity
+          - text: |-
+              When you [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) for a device with a specific function to aid in the Infiltration progress, add +1. On a hit, reroll any dice the first time you make a move aided by the device.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/check_your_gear
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: For a device with a specific function to aid in the Infiltration progress
+      naturalist:
+        name: Naturalist
+        type: asset
+        <<: *JobSpecAsset
+        abilities:
+          - text: |-
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Gather Information](datasworn:move:starforged/adventure/gather_information) using your knowledge of zoology, biology, or geology, add +1 and take +1 momentum on a hit. On a strong hit with a match, you also confirm an obscure theory or reveal a surprising aspect of the encounter; mark 1 tick on your discoveries legacy track.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/secure_an_advantage'
+                  - move:starforged/adventure/gather_information
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Using your knowledge of zoology, biology, or geology
+          - text: |-
+              When you make a move by taking a risky action to pacify, avoid, or outwit a creature (decide before rolling), you may reroll any dice, but must Lose Momentum (-2).
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By taking a risky action to pacify, avoid, or outwit a creature
+          - text: |-
+              You are skilled at urban survival. When you [Resupply](datasworn:move:starforged/recover/resupply) to scavenge resources in any natural and urban setting, take +1 supply on a hit. When you [Face Danger](datasworn:move:starforged/adventure/face_danger) against an environmental or animalistic threat, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/recover/resupply
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To scavenge resources in any natural and urban setting
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Against an environmental or animalistic threat
+      navigator:
+        name: Navigator
+        type: asset
+        <<: *JobSpecAsset
+        abilities:
+          - text: |-
+              When you move between city districts with urgency, choose one.
+              
+                * Follow the fastest path: Take +2 momentum on a strong hit
+                * Follow the safest path: Add +1
+              
+              On a strong hit with a match, you discovered a new escape route during the journey; mark 1 tick on your discoveries legacy track.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you move between city districts with urgency
+          - text: |-
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) by charting the way forward, [Face Danger](datasworn:move:starforged/adventure/face_danger) to find a path around a hazard, or [Gather Information](datasworn:move:starforged/adventure/gather_information) about a location by studying your charts, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/secure_an_advantage'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By charting the way forward
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To find a path around a hazard
+              - enhances:
+                  - move:starforged/adventure/gather_information
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: About a location by studying your charts
+          - text: |-
+              Once per expedition, when you or an ally [Undertake an Expedition](datasworn:move:starforged/exploration/undertake_an_expedition) and score a weak hit or miss, you may ignore that result, plot an alternate path, and make it an automatic strong hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/exploration/undertake_an_expedition
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - roll_options: null
+                      method: null
+                      by:
+                        player: true
+                        ally: true
+      vestige:
+        name: Vestige
+        type: asset
+        <<: *JobSpecAsset
+        abilities:
+          - text: |-
+              You are all that remains of a people, culture, or tradition. When you [Face Death](datasworn:move:starforged/threshold/face_death) or [Face Desolation](datasworn:move:starforged/threshold/face_desolation), visions of your heritage give you the strength to carry on Envision how this manifests, and reroll any dice. On a strong hit with a match, a surprising new aspect of your heritage is revealed; take +2 momentum and mark 2 ticks on your bonds legacy track.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/threshold/face_death
+                  - move:starforged/threshold/face_desolation
+                roll_type: action_roll
+          - text: |-
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Compel](datasworn:move:starforged/adventure/compel) through a tale, performance, or ceremony, envision what you reveal of your heritage. Then, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/secure_an_advantage'
+                  - move:starforged/adventure/compel
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Through a tale, performance, or ceremony
+          - text: |-
+              You carry a physical relic of your heritage. Envision its powers or nature. When you make a move in a dire situation and take strength from the relic in your presence, on a miss you may reroll your action die.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you make a move in a dire situation and take strength from the relic in your presence

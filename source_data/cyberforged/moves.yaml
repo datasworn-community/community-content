@@ -1,0 +1,735 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+<<: &Source
+  title: 'Cyberforged'
+  authors:
+    - name: Tim Tuinstra
+  license: https://creativecommons.org/licenses/by/4.0
+  url: https://the-homebrewster.itch.io/cyberforged
+  date: 2023-11-27
+moves:
+  heat:
+    name: Heat Moves
+    type: move_category
+    _source:
+      <<: *Source
+    summary: ""
+    description: ""
+    contents:
+      endure_heat:
+        name: Endure Heat
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: Whenever you go against someone powerful and determined, or commit a heinous crime...
+        text: |-
+          __Whenever you go against someone powerful and determined, or commit a heinous crime__, you suffer +1 heat for a minor incident, +2 heat for a serious incident, and +3 for a major incident.
+          
+          When your Heat reaches the limit as based on your Heat Intensity, stop the narrative and advance all other Adversary clocks. Alternatively, you may advance 1d10 Adversary clocks and create a new Adversary clock. Envision their nature, or leave it blank. Any remaining heat is ignored.
+        _source:
+          <<: *Source
+      face_retribution:
+        name: Face Retribution
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When an enemy from behind the scenes catches up to you...
+          conditions:
+            - method: player_choice
+              text: Stay undetected
+              roll_options:
+                - using: stat
+                  stat: shades
+            - method: player_choice
+              roll_options:
+                - using: stat
+                  stat: wits
+        text: |-
+          __When an enemy from behind the scenes catches up to you__, roll +shades or +wits and envision who it is if unknown. Also, envision how they present themselves to you.
+
+          On a __strong hit__, you prove your innocence (or make a solid excuse, or lie your way out, or simply prove you're not worth killing, or simply escape) and get away scot-free for now. Reduce the Adversary track by 2 boxes. On a __strong hit with a match__, reduce the track to 0 as you cause them to completely lose track of you after the confrontation.
+          
+          On a __weak hit__, choose one:
+
+            * You stand your ground, accepting the consequences of your actions and going down in a blaze of glory so that your associates (and allies) hopefully won't be at risk any longer. Envision your final moments. Allies may clear 1d6 boxes off of the Heat track and the Adversary track.
+            * A "request" is made which you cannot refuse. Envision what this request might be and mark the Blackmailed debility. Then, [Accept The Contract](datasworn:move:cyberforged/contract/accept_a_contract) as an extreme contract. When you complete this contract, clear the impact and clear all boxes on the Adversary track.
+            * The next time you enter your safe house, you must immediately Overcome Forceful Eviction as the Adversary is waiting for you to get back home.
+          
+          On a __miss__, you are never heard of again. Allies you have must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (3).
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you prove your innocence (or make a solid excuse, or lie your way out, or simply prove you're not worth killing, or simply escape) and get away scot-free for now. Reduce the Adversary track by 2 boxes. On a __strong hit with a match__, reduce the track to 0 as you cause them to completely lose track of you after the confrontation.
+          weak_hit:
+            text: |-
+              On a __weak hit__, choose one:
+
+                * You stand your ground, accepting the consequences of your actions and going down in a blaze of glory so that your associates (and allies) hopefully won't be at risk any longer. Envision your final moments. Allies may clear 1d6 boxes off of the Heat track and the Adversary track.
+                * A "request" is made which you cannot refuse. Envision what this request might be and mark the Blackmailed debility. Then, [Accept the Contract](datasworn:move:cyberforged/contract/accept_a_contract) as an extreme contract. When you complete this contract, clear the impact and clear all boxes on the Adversary track.
+                * The next time you enter your safe house, you must immediately Overcome Forceful Eviction as the Adversary is waiting for you to get back home.
+          miss:
+            text: On a __miss__, you are never heard of again. Allies you have must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (3).
+        _source:
+          <<: *Source
+      face_a_leak:
+        name: Face a Leak
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When your safehouse faces a risk to its secrecy...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: asset_control
+                  assets:
+                    - 'asset:cyberforged/safehouse/*'
+                  control: secrecy
+        text: |-
+          __When your safehouse faces a risk to its secrecy__, suffer -1 secrecy for a minor leak, -2 for a serious leak, or -3 for a major leak. If your secrecy is 0, Lose Momentum equal to any remaining leak damage.
+          
+          Then, if your secrecy is 0 or you choose to deal with the leak, roll +secrecy.
+          
+          On a __strong hit__, choose one. Then, if your safehouse is Watched, clear the Trouble.
+          
+            * Cull the source: If your Safehouse isn't Compromised, add +1 secrecy. If it is, clear the Trouble.
+            * Temporary fix: Take +1 momentum
+          
+          On a __weak hit__, if your safehouse is not Watched, you may [Lose Momentum](datasworn:move:starforged/suffer/lose_momentum) (-1) in exchange for +1 secrecy. Otherwise, press on.
+          
+          On a __miss__, it's worse than you thought. Suffer an additional -1 secrecy (if secrecy is higher than 0) or [Lose Momentum](datasworn:move:starforged/suffer/lose_momentum) (-2). If your secrecy is 0, also mark the safehouse as Watched (or if already Watched, mark Compromised), mark a module as broken or destroy a broken module by discarding it. If you decide that the Safehouse's secrecy is compromised beyond repair, or both Watched and Compromised were already marked, immediately [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction].
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, choose one. Then, if your safehouse is Watched, clear the Trouble.
+              
+                * Cull the source: If your Safehouse isn't Compromised, add +1 secrecy. If it is, clear the Trouble.
+                * Temporary fix: Take +1 momentum
+          weak_hit:
+            text: On a __weak hit__, if your safehouse is not Watched, you may [Lose Momentum](datasworn:move:starforged/suffer/lose_momentum) (-1) in exchange for +1 secrecy. Otherwise, press on.
+          miss:
+            text: On a __miss__, it's worse than you thought. Suffer an additional -1 secrecy (if secrecy is higher than 0) or [Lose Momentum](datasworn:move:starforged/suffer/lose_momentum) (-2). If your secrecy is 0, also mark the safehouse as Watched (or if already Watched, mark Compromised), mark a module as broken or destroy a broken module by discarding it. If you decide that the Safehouse's secrecy is compromised beyond repair, or both Watched and Compromised were already marked, immediately [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction].
+        _source:
+          <<: *Source
+      overcome_forceful_eviction:
+        name: Overcome Forceful Eviction
+        roll_type: special_track
+        type: move
+        trigger:
+          text: When your Safehouse's secrecy is destroyed, abandoned, or replaced...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: bonds_legacy
+        text: |-
+          __When your Safehouse's secrecy is destroyed, abandoned, or replaced__, you must discard the asset, along with any modules and parked vehicles.
+    
+          Envision the consequences and sequence of events. If you survive, you may use your network to replace some of what was lost. To learn the cost, roll the challenge dice and compare to the progress on your Network legacy track. Momentum is ignored on this roll.
+    
+          On a __strong hit__, you may call in a few favors to regain what was lost. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction. This comes without conditions.
+    
+          On a __weak hit__, you owe someone. As above, but you must [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) at formidable level and complete it first.
+    
+          On a __miss__, as with the weak hit result, but this contract is against your nature, forces you to Break your Contract on another contract, or is in the service of an enemy. Unlike on a weak hit, you do not regain any of the modules or assets lost during the eviction.
+    
+          For every marked element (after the first) on each module or vehicle asset lost during the Eviction (including the safehouse itself), regain 1 rep. Your new safehouse starts with maximum Secrecy but only the main safehouse effect starts marked.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you may call in a few favors to regain what was lost. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction. This comes without conditions.
+          weak_hit:
+            text: On a __weak hit__, you may call in a few favors to regain what was lost, but you owe someone. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction, but you must [Accept The Contract](datasworn:move:cyberforged/contract/accept_a_contract) at formidable level and complete it first.
+          miss:
+            text: On a __miss__, you may call in a few favors to regain what was lost, but you owe someone. Envision a new safehouse and how you come by it, but you must [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) at formidable level that is against your nature, forces you to Break your Contract on another contract, or is in the service of an enemy, and complete it first.
+        _source:
+          <<: *Source
+  infiltration:
+    name: Infiltration Moves
+    type: move_category
+    replaces:
+      - move_category:starforged/exploration
+    _source:
+      <<: *Source
+    summary: |-
+      Make __infiltration moves__ as you explore physical or virtual places you shouldn't be.
+    description: |-
+      Infiltration is key to many good pieces of cyberpunk fiction. Whether it is a matter of breaking and entering into a grime-covered corporate research facility, hacking into a secured network, or putting on a suit and tie before mingling with the elite? Every good game of Cyberforged will involve you going places where someone doesn't want you to go.
+    contents:
+      infiltrate_the_site:
+        name: Infiltrate the Site
+        replaces:
+          - move:starforged/exploration/undertake_an_expedition
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you move to infiltrate a site...
+          conditions:
+            - method: player_choice
+              text: Move at speed
+              roll_options:
+                - using: stat
+                  stat: edge
+            - method: player_choice
+              text: Stay undetected
+              roll_options:
+                - using: stat
+                  stat: shades
+            - method: player_choice
+              text: Improvise on the spot
+              roll_options:
+                - using: stat
+                  stat: wits
+        text: |-
+          __When you move to infiltrate a site__, of any kind and size, give the infiltration plan a name and rank.
+
+          Then, for each segment of the infiltration (including the first), envision your approach. If you...
+
+            * Move at speed: Roll +edge.
+            * Stay undetected: Roll +shades.
+            * Improvise on the spot: Roll +wits
+
+          On a __strong hit__, you make progress with the plan. Envision the situation and mark progress as per the rank of the infiltration.
+          
+          On a __weak hit__, as above, but this progress costs you. Choose one.
+          
+            * Suffer a delay: Make one suffer move at a serious cost (-2) or two suffer moves at a minor cost (-1).
+            * Face an unexpected snafu: Introduce a danger that poses a threat to the infiltration's success, but does not inflict an immediate cost. Envision what you encounter.
+
+          On a __miss__, this phase in your plan has gone wrong somehow. Do not mark progress and [Pay the Price](datasworn:move:starforged/fate/pay_the_price). Envision the consequences.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you make progress with the plan. Envision the situation and mark progress as per the rank of the infiltration.
+          weak_hit:
+            text: |-
+              On a __weak hit__, you make progress with the plan, but this progress costs you. Envision the situation and mark progress as per the rank of the infiltration, then choose one.
+            
+                * Suffer a delay: Make one suffer move at a serious cost (-2) or two suffer moves at a minor cost (-1).
+                * Face an unexpected snafu: Introduce a danger that poses a threat to the infiltration's success, but does not inflict an immediate cost. Envision what you encounter.
+          miss:
+            text: On a __miss__, this phase in your plan has gone wrong somehow. Do not mark progress and [Pay the Price](datasworn:move:starforged/fate/pay_the_price). Envision the consequences.
+        _source:
+          <<: *Source
+      take_a_detour:
+        name: Take a Detour
+        replaces:
+          - move:starforged/exploration/explore_a_waypoint
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you take some time to explore a notable location or event while infiltrating a Site...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: stat
+                  stat: wits
+        text: |-
+          __When you take some time to explore a notable location or event while infiltrating a Site__, roll +wits.
+          
+          On a __strong hit__, choose one. On a strong hit with a match, you may take both.
+
+            * [Discover an Opportunity](datasworn:move:cyberforged/infiltration/discover_an_opportunity)
+            * Gain Progress: Mark progress on your infiltration, per its rank.
+          
+          On a __weak hit__, you encounter something curious or helpful, but also face an immediate danger, draw some heat, or learn something that foreshadows a future threat. Envision what you encounter and what you do next. You may make the [Reveal a Danger](datasworn:move:cyberforged/infiltration/reveal_a_danger) move for inspiration.
+          
+          On a __miss__, your detour took too long or uncovered an unexpected threat to achieving your objective. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, choose one. On a strong hit with a match, you may take both.
+
+                * [Discover an Opportunity](datasworn:move:cyberforged/infiltration/discover_an_opportunity)
+                * Gain Progress: Mark progress on your infiltration, per its rank.
+          weak_hit:
+            text: On a __weak hit__, you encounter something curious or helpful, but also face an immediate danger, draw some heat, or learn something that foreshadows a future threat. Envision what you encounter and what you do next. You may make the [Reveal a Danger](datasworn:move:cyberforged/infiltration/reveal_a_danger) move for inspiration.
+          miss:
+            text: On a __miss__, your detour took too long or uncovered an unexpected threat to achieving your objective. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        _source:
+          <<: *Source
+      discover_an_opportunity:
+        name: Discover an Opportunity
+        replaces:
+          - move:starforged/exploration/make_a_discovery
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: When you uncover something that will help you complete your infiltration objective faster, or discover a way to improve your chances of survival during or after the infiltration...
+        text: __When you uncover something that will help you complete your infiltration objective faster, or discover a way to improve your chances of survival during or after the infiltration__, roll on the Infiltration - Opportunity table or choose one. Then envision the nature of the opportunity and how it is revealed. When you or your allies first engage with the opportunity, mark two ticks on your Pay Data legacy track.
+        _source:
+          <<: *Source
+      reveal_a_danger:
+        name: Reveal a Danger
+        replaces:
+          - move:starforged/exploration/confront_chaos
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: When a phase in your plan uncovers an unexpected danger, or your actions cause greater danger to yourself or others...
+        text: __When a phase in your plan uncovers an unexpected danger, or your actions cause greater danger to yourself or others.__ Choose the number of aspects (one or two), then pick or roll that number of times on the Site - Dangers table. Then envision how the threat manifests and how the encounter begins. When you first confront each aspect of the Danger, mark one tick on the Pay Data legacy track.
+        _source:
+          <<: *Source
+      locate_your_objective:
+        name: Locate Your Objective
+        replaces:
+          - move:starforged/exploration/finish_an_expedition
+        roll_type: progress_roll
+        type: move
+        tracks:
+          category: Infiltration
+        trigger:
+          text: When you have marked progress on an infiltration's progress track and are ready to complete the infiltration...
+          conditions:
+            - roll_options:
+                - using: progress_track
+        text: |-
+          __When you have marked progress on an infiltration's progress track and are ready to complete the infiltration__, roll the challenge dice against the infiltration track.
+          
+          On a __strong hit__, you locate or achieve the objective of the infiltration. Mark progress on your pay data legacy track per the rank of the infiltration. Then, consider the impact of your actions.
+          
+          On a __weak hit__, the objective was found or achieved, but something complicates the situation. Things are not what you expected, or a new danger reveals itself. Envision what you encounter, and make the legacy reward one rank lower. Then, play to see what happens.
+          
+          On a __miss__, something has gone wrong. You realize you relied on bad information, weren't prepared enough to achieve the objective, faced a negative turn of events, or discovered that achieving the objective would cost too much. Clear 3 boxes on your Infiltration track. Immediately make the [Bug Out](datasworn:move:cyberforged/infiltration/bug_out) move now.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you locate or achieve the objective of the infiltration. Mark progress on your pay data legacy track per the rank of the infiltration. Then, consider the impact of your actions.
+          weak_hit:
+            text: On a __weak hit__, the objective was found or achieved, but something complicates the situation. Things are not what you expected, or a new danger reveals itself. Envision what you encounter, and make the legacy reward one rank lower. Then, play to see what happens.
+          miss:
+            text: On a __miss__, something has gone wrong. You realize you relied on bad information, weren't prepared enough to achieve the objective, faced a negative turn of events, or discovered that achieving the objective would cost too much. Clear 3 boxes on your Infiltration track. Immediately make the [Bug Out](datasworn:move:cyberforged/infiltration/bug_out) move now.
+        _source:
+          <<: *Source
+      bug_out:
+        name: Bug Out
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you've achieved your objective, or realize your objective is out of reach, and you want to exfiltrate from the Site...
+          conditions:
+            - method: player_choice
+              text: Move with speed
+              roll_options:
+                - using: stat
+                  stat: edge
+            - method: player_choice
+              text: Stay undetected
+              roll_options:
+                - using: stat
+                  stat: shades
+            - method: player_choice
+              text: Improvise your way out
+              roll_options:
+                - using: stat
+                  stat: wits
+        text: |-
+          __When you've achieved your objective, or realize your objective is out of reach, and you want to exfiltrate from the Site__, envision your approach...
+
+            * Move with speed: Roll +edge.
+            * Stay undetected: Roll +shades.
+            * Improvise your way out: Roll +wits
+
+          On a __strong hit__, you manage to leave the site without extra cost. Envision the consequences of your approach.
+          
+          On a __weak hit__, you manage to leave the site, but not without extra cost. Envision the consequences and [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (2).
+
+          On a __miss__, your escape is interrupted. Envision how you find yourself stuck at the Site, and determine the consequences. Regardless of what you must do to finally escape, [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (4).
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you manage to leave the site without extra cost. Envision the consequences of your approach.
+          weak_hit:
+            text: On a __weak hit__, you manage to leave the site, but not without extra cost. Envision the consequences and [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (2).
+          miss:
+            text: On a __miss__, your escape is interrupted. Envision how you find yourself stuck at the Site, and determine the consequences. Regardless of what you must do to finally escape, [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (4).
+        _source:
+          <<: *Source
+      move_a_payload:
+        name: Move a Payload
+        roll_type: special_track
+        type: move
+        trigger:
+          text: Once the Infiltration is complete, and you have discovered payloads over the course of your infiltration...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: bonds_legacy
+        text: |-
+          __Once the Infiltration is complete, and you have discovered payloads over the course of your infiltration__, roll for each payload discovered against your Network legacy track. If you roll Move a Payload for a payload secured through a miss and a match, [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1) now.
+          
+          On a __strong hit__, you manage to find a buyer for the payload. Mark two ticks on your Pay Data legacy track.
+  
+          On a __weak hit__, you manage to find a buyer, but there is a complication with the sale. Envision the nature of the complication, while the buyer takes the data from you, and [Pay the Price](datasworn:move:starforged/fate/pay_the_price). Mark one tick on your Pay Data legacy track.
+  
+          On a __miss__, you do not manage to sell the payload safely, because it is too 'hot' to sell. You may choose to sell the payload anyway, but must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (3). Or you may scrap the data and pretend it was never found. [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1) and gain no reward.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you manage to find a buyer for the payload. Mark two ticks on your Pay Data legacy track.
+          weak_hit:
+            text: On a __weak hit__, you manage to find a buyer, but there is a complication with the sale. Envision the nature of the complication, while the buyer takes the data from you, and [Pay the Price](datasworn:move:starforged/fate/pay_the_price). Mark one tick on your Pay Data legacy track.
+          miss:
+            text: On a __miss__, you do not manage to sell the payload safely, because it is too 'hot' to sell. You may choose to sell the payload anyway, but must [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (3). Or you may scrap the data and pretend it was never found. [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1) and gain no reward.
+        _source:
+          <<: *Source
+  connection:
+    name: Connection Moves
+    type: move_category
+    color: '#4A5791'
+    _source:
+      <<: *Source
+    contents:
+      use_a_connection:
+        name: Use a Connection / Contact
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: When you utilize the expertise or experience from a Connection...
+        text: |-
+          __When you utilize the expertise or experience from a Connection__, add +1 and take +1 momentum on a hit. If they are a Contact and you chose the Bolster their Influence option, add +2 to the roll instead. In addition, do the following based on the roll result:
+          
+          On a __strong hit__, [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship). Envision how their support strengthens your bond. If you're already Contacts, mark 1 tick on your Network legacy track.
+
+          On a __weak hit__, do nothing. A simple transaction.
+
+          On a __miss__, they are unable to help you or provide incorrect aid. If they are not a Contact, immediate [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) or [Face a Leak](datasworn:move:cyberforged/heat/face_a_leak) (2). If they are a Contact, [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) or [Face a Leak](datasworn:move:cyberforged/heat/face_a_leak) (1). Envision how this impacts your relationship, if it is known to you that this occurred.
+        _source:
+          <<: *Source
+      test_your_relationship:
+        name: Test Your Relationship
+        replaces:
+          - move:starforged/connection/test_your_relationship
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When your relationship with a connection is tested through conflict, betrayal, or circumstance...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: stat
+                  stat: heart
+        text: |-
+          __When your relationship with a connection is tested through conflict, betrayal, or circumstance__, roll +heart. If they are a Contact, add +1.
+
+          On a __strong hit__, [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship).
+
+          On a __weak hit__, [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship), but also envision a demand or complication as a fallout of this test.
+
+          On a __miss__, or if you have no interest in maintaining this relationship, choose one.
+
+            * Lose the connection: Envision how this impacts you and [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+            * Prove your loyalty: Envision what you offer or what they demand, and [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) (formidable or greater) to see it done. Until you complete the quest, take no benefit for the connection. If you refuse or fail the quest, the connection is permanently undone.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship).
+          weak_hit:
+            text: |-
+              On a __weak hit__, [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship), but also envision a demand or complication as a fallout of this test.
+          miss:
+            text: |-
+              On a __miss__, choose one.
+
+                * Lose the connection: Envision how this impacts you and [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+                * Prove your loyalty: Envision what you offer or what they demand, and [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) (formidable or greater) to see it done. Until you complete the quest, take no benefit for the connection. If you refuse or fail the quest, the connection is permanently undone.
+        _source:
+          <<: *Source
+      forge_a_contact:
+        name: Forge a Contact
+        replaces:
+          - move:starforged/connection/forge_a_bond
+        roll_type: progress_roll
+        type: move
+        tracks:
+          category: Contact
+        trigger:
+          text: When your relationship with a connection is ready to evolve...
+          conditions:
+            - roll_options:
+                - using: progress_track
+        text: |-
+          __When your relationship with a connection is ready to evolve__, roll the challenge dice and compare to your progress.
+
+          On a __strong hit__, you now can consider them a Contact. Mark a reward on your Network legacy track per the connection?s rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward. Then, choose one.
+
+            * Bolster their influence: When they aid you on a move closely associated with their role, add +2 instead of +1.
+            * Expand their influence: Give them a second role. When they aid you on a move closely associated with either role, add +1 and take +1 momentum on a hit.
+
+          On a __weak hit__, as above, but they ask something more of you first. To gain the Contact and the legacy reward, envision the nature of the request, and do it (or [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to see it done).
+
+          On a __miss__, they reveal a motivation or background that puts you at odds. If you recommit to this relationship, roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the connection's rank by one (if not already epic).
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, you now can consider them a Contact. Mark a reward on your Network legacy track per the connection?s rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward. Then, choose one.
+
+                * Bolster their influence: When they aid you on a move closely associated with their role, add +2 instead of +1.
+                * Expand their influence: Give them a second role. When they aid you on a move closely associated with either role, add +1 and take +1 momentum on a hit.
+          weak_hit:
+            text: |-
+              On a __weak hit__, they ask something more of you first. To gain the Contact and the legacy reward, envision the nature of the request, and do it (or [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to see it done).
+
+              If you do, you now can consider them a Contact. Mark a reward on your Network legacy track per the connection?s rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward. Then, choose one.
+
+                * Bolster their influence: When they aid you on a move closely associated with their role, add +2 instead of +1.
+                * Expand their influence: Give them a second role. When they aid you on a move closely associated with either role, add +1 and take +1 momentum on a hit.
+          miss:
+            text: On a __miss__, they reveal a motivation or background that puts you at odds. If you recommit to this relationship, roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the connection's rank by one (if not already epic).
+        _source:
+          <<: *Source
+      develop_your_relationship:
+        name: Develop Your Relationship
+        replaces:
+          - move:starforged/connection/develop_your_relationship
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you reinforce your relationship with a connection...
+          conditions:
+            - method: player_choice
+              text: If you already share a bond with the connection
+              roll_options:
+                - label: troublesome
+                  using: custom
+                  value: 1
+                - label: dangerous
+                  using: custom
+                  value: 2
+                - label: formidable
+                  using: custom
+                  value: 3
+                - label: extreme
+                  using: custom
+                  value: 4
+                - label: epic
+                  using: custom
+                  value: 5
+        text: |-
+          __When you reinforce your relationship with a connection__ by doing any of the following...
+
+            * Accepting a Contract in their service
+            * Completing the Contract to their benef
+            * Leveraging their help in desperate circumstances
+            * Giving them something of worth
+            * Sharing a profound moment
+            * Standing with them against hardship
+            * Overcoming a test of your relationship
+
+          ...you may mark progress per the rank of the connection. If they are already considered a Contact, do not mark progress. Instead, roll +their rank to learn the impact on your legacy (troublesome=+1; dangerous=+2; formidable=+3; extreme=+4; epic=+5).
+          
+          On a __strong hit__, mark 2 ticks on your Network legacy track. On a __strong hit with a match__, you may also envision how recent events bolstered your Contact’s standing and raise their rank by one (if not already epic). On a __weak hit__, take +2 momentum. On a __miss__, take no lasting benefit.
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, mark 2 ticks on your Network legacy track.
+
+              On a __strong hit with a match__, you may also envision how recent events bolstered your Contact’s standing and raise their rank by one (if not already epic).
+          weak_hit:
+            text: On a __weak hit__, take +2 momentum.
+          miss:
+            text: On a __miss__, take no lasting benefit.
+        _source:
+          <<: *Source
+  contract:
+    name: Contract Moves
+    type: move_category
+    replaces:
+      - move_category:starforged/quest
+    color: '#4A5791'
+    _source:
+      <<: *Source
+    contents:
+      accept_a_contract:
+        name: Accept a Contract
+        replaces:
+          - move:starforged/quest/swear_an_iron_vow
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you take on a job or sign your name (or honor) to a promise...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: stat
+                  stat: heart
+        text: |-
+          __When you take on a job or sign your name (or honor) to a promise__, write your Contract and give it a rank. Then, roll +heart. If you accept this Contract for a Connection, add +1; if you share a bond, add +2.
+          
+          On a __strong hit__, you are emboldened and it is clear what you must do next. Take +2 momentum.
+
+          On a __weak hit__, you are determined but begin the job with more questions than answers. Take +1 momentum, and envision what you do to find a path forward.
+
+          On a __miss__, ou must overcome a significant obstacle before you even begin your Contract. Envision what stands in your way.
+        outcomes:
+          strong_hit:
+            text: On a __strong hit__, you are emboldened and it is clear what you must do next. Take +2 momentum.
+          weak_hit:
+            text: On a __weak hit__, you are determined but begin the job with more questions than answers. Take +1 momentum, and envision what you do to find a path forward.
+          miss:
+            text: On a __miss__, ou must overcome a significant obstacle before you even begin your Contract. Envision what stands in your way.
+        _source:
+          <<: *Source
+      fulfill_a_clause:
+        name: Fulfill a clause
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: When you make significant progress on your contract...
+        text: |-
+          __When you make significant progress on your contract__ by doing any of the following...
+
+            * overcoming a critical obstacle
+            * gaining meaningful insight
+            * facing a perilous expedition
+            * acquiring a crucial piece of gear
+            * gaining vital support or resources
+
+          ...you may mark progress per the rank of the contract.
+        _source:
+          <<: *Source
+      complete_the_contract:
+        name: Complete the Contract
+        replaces:
+          - move:starforged/quest/fulfill_your_vow
+        roll_type: progress_roll
+        type: move
+        tracks:
+          category: Contract
+        trigger:
+          text: When you are ready to claim a Contract as complete...
+          conditions:
+            - roll_options:
+                - using: progress_track
+        text: |-
+          __When you are ready to claim a Contract as complete__, roll the challenge dice and compare to your progress.
+
+          On a __strong hit__, your Contract is fulfilled. Mark a reward on your Missions legacy track per the Contract's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this Contract also mark the reward.
+
+          On a __weak hit__, as above, but there is more to be done or you realize the truth of your quest. If you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to set things right, take your full legacy reward. Otherwise, make the reward one rank lower (none for a troublesome contract). Also [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1).
+
+          On a __miss__, your success is undone through an unexpected complication or realization. Envision what happens and choose one.
+
+            * Recommit: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the Contract's rank by one (if not already epic).
+            * Give up: Make the [Break the Contract](datasworn:move:cyberforged/contract/break_the_contract) move immediately.
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, your Contract is fulfilled. Mark a reward on your Missions legacy track per the Contract's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this Contract also mark the reward.
+          weak_hit:
+            text: |-
+              On a __weak hit__, your Contract is fulfilled, but there is more to be done or you realize the truth of your quest. If you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to set things right, take your full legacy reward per the Contract's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Otherwise, make the reward one rank lower (none for a troublesome contract). Also [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) (1). Any allies who shared this Contract also mark the reward.
+          miss:
+            text: |-
+              On a __miss__, your success is undone through an unexpected complication or realization. Envision what happens and choose one.
+
+                * Recommit: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the Contract's rank by one (if not already epic).
+                * Give up: Make the [Break the Contract](datasworn:move:cyberforged/contract/break_the_contract) move immediately.
+        _source:
+          <<: *Source
+      break_the_contract:
+        name: Break the Contract
+        replaces:
+          - move:starforged/quest/forsake_your_vow
+        roll_type: no_roll
+        type: move
+        trigger:
+          text: When you cannot complete the contract, betray your promise, or choose to walk away from the job...
+        text: |-
+          __When you cannot complete the contract, betray your promise, or choose to walk away from the job__, clear the Contract.
+
+          Then, envision the impact of this failure and choose one or more as appropriate to the nature of the Contract. Any allies who shared this Contract may also envision a cost.
+
+            * You are demoralized or dispirited: [Endure Stress](datasworn:move:starforged/suffer/endure_stress).
+            * A connection loses faith: [Test Your Relationship](datasworn:move:cyberforged/connection/test_your_relationship) when you next interact.
+            * You must abandon a path or resource: Discard an asset.
+            * Someone else pays a price: Envision how a person, being, or community bears the cost of the failure. [Face a Leak](datasworn:move:cyberforged/heat/face_a_leak).
+            * Someone else takes advantage: Envision how an enemy gains power. Advance one or more Adversary tracks by 1.
+            * Your reputation suffers: [Endure Heat](datasworn:move:cyberforged/heat/endure_heat) and envision how this failure marks you.
+        _source:
+          <<: *Source
+  recover:
+    name: Recover Moves
+    type: move_category
+    color: '#488B44'
+    summary: Make these __recover moves__ when you attempt to rest, recover, or refit.
+    description: |-
+      Life as an Ironsworn is not easy or comfortable. When your resources are strained, your health and spirit ebbing, your equipment and vehicles in disrepair, you'll need to find relief from the perils of the Forge and the burdens of your sworn oaths.
+
+      Make these __recover moves__ when you attempt to rest, recover, or refit.
+    _source:
+      <<: *Source
+    contents:
+      hunker_down:
+        name: Hunker Down
+        replaces:
+          - move:starforged/recover/sojourn
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you spend time recovering within a community...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: stat
+                  stat: heart
+        text: |-
+          __When you spend time recovering within a community__, roll +heart.
+
+          On a __strong hit__, your are safe here. You and your allies may each choose two recover contents: [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+
+          On a __weak hit__, as above, but time is short or resources are strained. You and your allies each make one recover move instead of two, with no more than three moves total among the group.
+
+          On a __miss__, choose one.
+
+            * The community needs your help, or makes a costly demand in exchange for safe harbor. Envision what they ask of you. If you do it, or [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to see it done, resolve this move as a strong hit.
+            * You find no relief, and the situation grows worse. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, your are safe here. You and your allies may each choose two recover contents: [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+          weak_hit:
+            text: |-
+              On a __weak hit__, your are safe here, but time is short or resources are strained. You and your allies may each make one recover move (with no more than three moves total among the group): [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+          miss:
+            text: |-
+              On a __miss__, choose one.
+
+                * The community needs your help, or makes a costly demand in exchange for safe harbor. Envision what they ask of you. If you do it, or [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to see it done, resolve this move as a strong hit.
+                * You find no relief, and the situation grows worse. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        _source:
+          <<: *Source
+      hunker_down_safehouse:
+        name: Hunker Down (Safehouse)
+        roll_type: action_roll
+        type: move
+        trigger:
+          text: When you spend time recovering within your safehouse...
+          conditions:
+            - method: player_choice
+              roll_options:
+                - using: asset_control
+                  assets:
+                    - 'asset:cyberforged/safehouse/*'
+                  control: secrecy
+        text: |-
+          __When you spend time recovering within your safehouse__, roll +secrecy.
+
+          On a __strong hit__, your are safe here. You and your allies may each choose two recover contents: [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+
+          On a __weak hit__, as above, but time is short or resources are strained. You and your allies each make one recover move instead of two, with no more than three moves total among the group.
+
+          On a __miss__, you weren?t as unseen as you had thought coming into the safehouse, and you now must choose one.
+
+            * [Face a Leak](datasworn:move:cyberforged/heat/face_a_leak) (2).
+            * [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) with whomever took notice of your safehouse, to ensure its secrecy is maintained.
+            * You dp nothing, and the situation grows worse. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        outcomes:
+          strong_hit:
+            text: |-
+              On a __strong hit__, your are safe here. You and your allies may each choose two recover contents: [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+          weak_hit:
+            text: |-
+              On a __weak hit__, your are safe here, but time is short or resources are strained. You and your allies may each make one recover move (with no more than three moves total among the group): [Heal](datasworn:move:starforged/recover/heal), [Hearten](datasworn:move:starforged/recover/hearten), [Repair](datasworn:move:starforged/recover/repair), or [Resupply (Hustle?)](datasworn:move:starforged/recover/resupply). Instead of rolling, assume an automatic strong hit for each. An individual move can be taken more than once.
+          miss:
+            text: |-
+              On a __miss__, you weren?t as unseen as you had thought coming into the safehouse, and you now must choose one.
+
+                * [Face a Leak](datasworn:move:cyberforged/heat/face_a_leak) (2).
+                * [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) with whomever took notice of your safehouse, to ensure its secrecy is maintained.
+                * You do nothing, and the situation grows worse. [Pay the Price](datasworn:move:starforged/fate/pay_the_price).
+        _source:
+          <<: *Source

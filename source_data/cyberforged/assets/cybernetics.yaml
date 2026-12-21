@@ -1,0 +1,131 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  cybernetics:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Cybernetics Assets
+    type: asset_collection
+    color: &CyberneticsAsset.color '#3d8b8a'
+    contents:
+      bioware_one:
+        name: Bioware I
+        <<: &BiowareAsset
+          type: asset
+          <<: &CyberneticsAsset
+            category: Cybernetics
+            color: *CyberneticsAsset.color
+            _source:
+              <<: *Source
+            options:
+              part:
+                label: Part
+                field_type: text
+            controls:
+              malfunctioned:
+                label: Malfunctioned
+                field_type: checkbox
+                disables_asset: false
+              broken:
+                label: broken
+                field_type: checkbox
+                disables_asset: true
+          abilities:
+            - text: |-
+                When you make a move directly aided by the bioware, envision how it gives you exceptional capabilities and add +2. On a strong hit with a match, your cyberware exceeds expectations; take +2 momentum. On a miss with a match, the cybernetic is marked Broken; you must [Repair](datasworn:move:starforged/recover/repair) and spend 5 repair points to bring it back to working condition.
+              enhance_moves:
+                - roll_type: action_roll
+                  trigger:
+                    conditions:
+                      - text: When you make a move directly aided by the bioware
+            - text: |-
+                Whenever you [Face Death](datasworn:move:starforged/threshold/face_death), you may add +2. When you must [Endure Harm](datasworn:move:starforged/suffer/endure_harm), reduce its severity by 1 (minimum 1). If you roll a miss on [Endure Harm](datasworn:move:starforged/suffer/endure_harm), you may choose to mark your Bioware as Broken instead.
+              enhance_moves:
+                - enhances:
+                    - move:starforged/threshold/face_death
+                    - move:starforged/suffer/endure_harm
+                  roll_type: action_roll
+            - text: |-
+                Your well concealed latest edition Bioware is state of the art. Any time you make a move where the fact that you have concealed Bioware would give you an edge, and this fact is unknown, take an additional +2 momentum on a hit.
+              enhance_moves:
+                - roll_type: action_roll
+                  trigger:
+                    conditions:
+                      - text: Any time you make a move where the fact that you have concealed Bioware would give you an edge
+      bioware_two:
+        name: Bioware II
+        <<: *BiowareAsset
+      bioware_three:
+        name: Bioware III
+        <<: *BiowareAsset
+      cyberware_one:
+        name: Cyberware I
+        <<: &CyberwareAsset
+          type: asset
+          <<: *CyberneticsAsset
+          abilities:
+            - text: |-
+                When you make a move directly aided by the cyberware, envision how it gives you exceptional capabilities and add +1. On a strong hit with a match, your cyberware exceeds expectations; take +2 momentum. On a miss with a match, the augment is broken; you must [Repair](datasworn:move:starforged/recover/repair) and spend 3 repair points to bring it back to working condition.
+              enhance_moves:
+                - roll_type: action_roll
+                  trigger:
+                    conditions:
+                      - text: When you make a move directly aided by the cyberware
+            - text: |-
+                When you must [Endure Harm](datasworn:move:starforged/suffer/endure_harm) or [Face Death](datasworn:move:starforged/threshold/face_death), you may instead mark your cyberware as broken. [Repair](datasworn:move:starforged/recover/repair) it as detailed above.
+              enhance_moves:
+                - enhances:
+                    - move:starforged/suffer/endure_harm
+                    - move:starforged/threshold/face_death
+                  roll_type: action_roll
+            - text: |-
+                You improve your interface with the cyberware, causing it to function in a less invasive manner. Immediately mark two ticks on your Network legacy track. Any time you must [Face Danger](datasworn:move:starforged/adventure/face_danger) for your cyberware against being hacked, roll +1 and take +1 momentum on a hit.
+              enhance_moves:
+                - enhances:
+                    - 'move:starforged/*/face_danger'
+                  roll_type: action_roll
+      cyberware_two:
+        name: Cyberware II
+        <<: *CyberwareAsset
+      cyberware_three:
+        name: Cyberware III
+        <<: *CyberwareAsset
+      scrapware_one:
+        name: Scrapware I
+        <<: &ScrapwareAsset
+          type: asset
+          <<: *CyberneticsAsset
+          abilities:
+            - text: |-
+                Any time you make use of your Scrapware, envision how it mechanically and noisily powers you up beyond the normal human limits, and add +1 to the roll. On a strong hit, add +1 to your Momentum. On a miss, your Scrapware is Broken; you must [Repair](datasworn:move:starforged/recover/repair) and spend 3 repair points to bring it back to working condition.
+              enhance_moves:
+                - roll_type: action_roll
+                  trigger:
+                    conditions:
+                      - text: Any time you make use of your Scrapware
+            - text: |-
+                Your scrapware contains simple storage functionality Envision how this works. Any time you make the [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) move, add +1.
+              enhance_moves:
+                - enhances:
+                    - move:starforged/adventure/check_your_gear
+                  roll_type: action_roll
+            - text: |-
+                Scrapware is easy to break and easy to fix. Any time you mark your Scrapware as Broken, immediately make a [Repair](datasworn:move:starforged/recover/repair) move +wits. On a hit, repair the Scrapware immediately. This should take no additional time in the narrative. On a miss, your Scrapware is more broken than you expected, and you must try to [Repair](datasworn:move:starforged/recover/repair) again as usual as part of the narrative.
+              enhance_moves:
+                - enhances:
+                    - move:starforged/recover/repair
+                  roll_type: action_roll
+      scrapware_two:
+        name: Scrapware II
+        <<: *ScrapwareAsset
+      scrapware_three:
+        name: Scrapware III
+        <<: *ScrapwareAsset

@@ -1,0 +1,1741 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+oracles:
+  faction:
+    name: Faction Oracles
+    canonical_name: Factions
+    type: oracle_collection
+    oracle_type: tables
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    contents:
+      influence:
+        name: Faction Influence
+        _source:
+          <<: *Source
+        oracle_type: table_text2
+        type: oracle_rollable
+        column_labels:
+          roll: Roll
+          text: Result
+          text2: Summary
+        rows:
+          - roll: { min: 1, max: 10 }
+            text: Forsaken
+            text2: Influence over a single Premises.
+          - roll: { min: 11, max: 30 }
+            text: Isolated
+            text2: Influence with multiple Premises in a single Neighborhood.
+          - roll: { min: 31, max: 50 }
+            text: Localized
+            text2: Strong influence in a single Neighborhood.
+          - roll: { min: 51, max: 70 }
+            text: Established
+            text2: Moderate influence across multiple neighborhoods in a single district.
+          - roll: { min: 71, max: 85 }
+            text: Notable
+            text2: Strong influence over an entire district.
+          - roll: { min: 86, max: 95 }
+            text: Dominant
+            text2: Moderate influence across multiple districts.
+          - roll: { min: 96, max: 100 }
+            text: Inescapable
+            text2: Strong influence throughout the city.
+    collections:
+      type:
+        name: Faction Type
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        contents:
+          aaa:
+            name: AAA
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+            - roll: { min: 1, max: 16 }
+              <<: &FactionType.Gang
+                text: '[Gang](datasworn:oracle_rollable:starforged/faction/dominion)'
+                tags: {starforged: {faction_type: dominion}}
+                oracle_rolls:
+                  - oracle: oracle_rollable:starforged/faction/dominion
+                  - oracle: oracle_rollable:starforged/faction/dominion_leadership
+            - roll: { min: 17, max: 36 }
+              <<: &FactionType.Political
+                text: '[Political](datasworn:oracle_rollable:starforged/faction/dominion)'
+                tags: {starforged: {faction_type: dominion}}
+                oracle_rolls:
+                  - oracle: oracle_rollable:starforged/faction/dominion
+                  - oracle: oracle_rollable:starforged/faction/dominion_leadership
+            - roll: { min: 37, max: 100 }
+              <<: &FactionType.Corporation
+                text: '[Corporation](datasworn:oracle_rollable:starforged/faction/guild)'
+                tags: {starforged: {faction_type: guild}}
+                oracle_rolls:
+                  - oracle: oracle_rollable:starforged/faction/guild
+          aa:
+            name: AA
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 16 }
+                <<: *FactionType.Gang
+              - roll: { min: 17, max: 41 }
+                <<: *FactionType.Political
+              - roll: { min: 42, max: 91 }
+                <<: *FactionType.Corporation
+              - roll: { min: 92, max: 100 }
+                <<: &FactionType.Religious
+                  text: '[Religious](datasworn:oracle_rollable:starforged/faction/fringe_group)'
+                  tags: {starforged: {faction_type: fringe_group}}
+                  oracle_rolls:
+                    - oracle: oracle_rollable:starforged/faction/fringe_group
+          a:
+            name: A
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 16 }
+                <<: *FactionType.Gang
+              - roll: { min: 17, max: 56 }
+                <<: *FactionType.Political
+              - roll: { min: 57, max: 86 }
+                <<: *FactionType.Corporation
+              - roll: { min: 87, max: 100 }
+                <<: *FactionType.Religious
+          b:
+            name: B
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 16 }
+                <<: *FactionType.Gang
+              - roll: { min: 17, max: 36 }
+                <<: *FactionType.Political
+              - roll: { min: 37, max: 66 }
+                <<: *FactionType.Corporation
+              - roll: { min: 67, max: 100 }
+                <<: *FactionType.Religious
+          c:
+            name: C
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 31 }
+                <<: *FactionType.Gang
+              - roll: { min: 32, max: 46 }
+                <<: *FactionType.Political
+              - roll: { min: 47, max: 76 }
+                <<: *FactionType.Corporation
+              - roll: { min: 77, max: 100 }
+                <<: *FactionType.Religious
+          d:
+            name: D
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 41 }
+                <<: *FactionType.Gang
+              - roll: { min: 42, max: 51 }
+                <<: *FactionType.Political
+              - roll: { min: 52, max: 61 }
+                <<: *FactionType.Corporation
+              - roll: { min: 62, max: 100 }
+                <<: *FactionType.Religious
+          e:
+            name: E
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 71 }
+                <<: *FactionType.Gang
+              - roll: { min: 72, max: 76 }
+                <<: *FactionType.Political
+              - roll: { min: 77, max: 81 }
+                <<: *FactionType.Corporation
+              - roll: { min: 82, max: 100 }
+                <<: *FactionType.Religious
+          f:
+            name: F
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 76 }
+                <<: *FactionType.Gang
+              - roll: { min: 77, max: 81 }
+                <<: *FactionType.Corporation
+              - roll: { min: 82, max: 100 }
+                <<: *FactionType.Religious
+      gang:
+        name: Gang
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        collections:
+          name:
+            name: Faction Name
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              template:
+                name: Faction Name Template
+                oracle_type: table_text
+                type: oracle_rollable
+                _source: *Source
+                rows:
+                  - roll: { min: 1, max: 40 }
+                    text: '[Legacy](datasworn:oracle_rollable:cyberforged/faction/gang/name/legacy) [Identity](datasworn:oracle_rollable:cyberforged/faction/gang/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/gang/name/legacy}} {{text>oracle_rollable:cyberforged/faction/gang/name/identity}}'
+                  - roll: { min: 41, max: 70 }
+                    text: 'The [Legacy](datasworn:oracle_rollable:cyberforged/faction/gang/name/legacy)s'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/gang/name/legacy}}s'
+                  - roll: { min: 71, max: 85 }
+                    text: '[Identity](datasworn:oracle_rollable:cyberforged/faction/gang/name/identity) of the [Legacy](datasworn:oracle_rollable:cyberforged/faction/gang/name/legacy) [Affiliation](datasworn:oracle_rollable:cyberforged/faction/gang/name/affiliation)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/gang/name/identity}} of the {{text>oracle_rollable:cyberforged/faction/gang/name/legacy}} {{text>oracle_rollable:cyberforged/faction/gang/name/affiliation}}'
+                  - roll: { min: 86, max: 100 }
+                    text: '[Affiliation](datasworn:oracle_rollable:cyberforged/faction/gang/name/affiliation) of the [Legacy](datasworn:oracle_rollable:cyberforged/faction/gang/name/legacy) [Identity](datasworn:oracle_rollable:cyberforged/faction/gang/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/gang/name/affiliation}} of the {{text>oracle_rollable:cyberforged/faction/gang/name/legacy}} {{text>oracle_rollable:cyberforged/faction/gang/name/identity}}'
+              affiliation:
+                name: Affiliation
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 20 }
+                    text: Syndicate
+                  - roll: { min: 21, max: 40 }
+                    text: Family
+                  - roll: { min: 41, max: 60 }
+                    text: Clan
+                  - roll: { min: 61, max: 80 }
+                    text: Society
+                  - roll: { min: 81, max: 100 }
+                    text: Mafia
+              legacy:
+                name: Legacy
+                _source: *Source
+                oracle_type: table_text
+                type: oracle_rollable
+                rows:
+                  - roll: { min: 1, max: 2 }
+                    text: AK
+                  - roll: { min: 3, max: 4 }
+                    text: Ancient
+                  - roll: { min: 5, max: 6 }
+                    text: Ashen
+                  - roll: { min: 7, max: 8 }
+                    text: Azure
+                  - roll: { min: 9, max: 10 }
+                    text: Binary
+                  - roll: { min: 11, max: 11 }
+                    text: Biological
+                  - roll: { min: 12, max: 13 }
+                    text: Bloody
+                  - roll: { min: 14, max: 15 }
+                    text: Brain
+                  - roll: { min: 16, max: 17 }
+                    text: Bubblegum
+                  - roll: { min: 18, max: 19 }
+                    text: Cannibal
+                  - roll: { min: 20, max: 21 }
+                    text: Chemical
+                  - roll: { min: 22, max: 23 }
+                    text: Chosen
+                  - roll: { min: 24, max: 25 }
+                    text: Chrome
+                  - roll: { min: 26, max: 27 }
+                    text: Cortical
+                  - roll: { min: 28, max: 28 }
+                    text: Crimson
+                  - roll: { min: 29, max: 30 }
+                    text: Crosstown
+                  - roll: { min: 31, max: 32 }
+                    text: Disposable
+                  - roll: { min: 33, max: 34 }
+                    text: Ebon
+                  - roll: { min: 35, max: 36 }
+                    text: Electric
+                  - roll: { min: 37, max: 38 }
+                    text: Endgame
+                  - roll: { min: 39, max: 40 }
+                    text: Faceless
+                  - roll: { min: 41, max: 42 }
+                    text: First
+                  - roll: { min: 43, max: 44 }
+                    text: Fractal
+                  - roll: { min: 45, max: 46 }
+                    text: Fragile
+                  - roll: { min: 47, max: 48 }
+                    text: Gun
+                  - roll: { min: 49, max: 49 }
+                    text: Happy
+                  - roll: { min: 50, max: 51 }
+                    text: Hate
+                  - roll: { min: 52, max: 53 }
+                    text: Hydraulic
+                  - roll: { min: 54, max: 55 }
+                    text: Instant
+                  - roll: { min: 56, max: 57 }
+                    text: Iron
+                  - roll: { min: 58, max: 59 }
+                    text: Junky
+                  - roll: { min: 60, max: 61 }
+                    text: Liquid
+                  - roll: { min: 62, max: 63 }
+                    text: Lucid
+                  - roll: { min: 64, max: 65 }
+                    text: Mobile
+                  - roll: { min: 66, max: 67 }
+                    text: Napalm
+                  - roll: { min: 68, max: 69 }
+                    text: Nomad
+                  - roll: { min: 70, max: 70 }
+                    text: Panzer
+                  - roll: { min: 71, max: 72 }
+                    text: Polymer
+                  - roll: { min: 73, max: 74 }
+                    text: Radical
+                  - roll: { min: 75, max: 75 }
+                    text: Remodeled
+                  - roll: { min: 76, max: 77 }
+                    text: Scarlet
+                  - roll: { min: 78, max: 79 }
+                    text: Screaming
+                  - roll: { min: 80, max: 81 }
+                    text: Shadow
+                  - roll: { min: 82, max: 83 }
+                    text: Silent
+                  - roll: { min: 84, max: 85 }
+                    text: Silver
+                  - roll: { min: 86, max: 87 }
+                    text: Speedball
+                  - roll: { min: 88, max: 89 }
+                    text: Spirit
+                  - roll: { min: 90, max: 91 }
+                    text: Steel
+                  - roll: { min: 92, max: 92 }
+                    text: Subsonic
+                  - roll: { min: 93, max: 94 }
+                    text: Subway
+                  - roll: { min: 95, max: 96 }
+                    text: Sushi
+                  - roll: { min: 97, max: 98 }
+                    text: Terminal
+                  - roll: { min: 99, max: 100 }
+                    text: Toxic
+              identity:
+                name: Identity
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 3 }
+                    text: Apocalypse
+                  - roll: { min: 4, max: 6 }
+                    text: Army
+                  - roll: { min: 7, max: 9 }
+                    text: Assassins
+                  - roll: { min: 10, max: 12 }
+                    text: Bosses
+                  - roll: { min: 13, max: 15 }
+                    text: Boys
+                  - roll: { min: 16, max: 18 }
+                    text: Bullets
+                  - roll: { min: 19, max: 21 }
+                    text: Chaos
+                  - roll: { min: 22, max: 22 }
+                    text: Circle
+                  - roll: { min: 23, max: 23 }
+                    text: Clowns
+                  - roll: { min: 24, max: 26 }
+                    text: Devils
+                  - roll: { min: 27, max: 29 }
+                    text: Dragons
+                  - roll: { min: 30, max: 32 }
+                    text: Eagles
+                  - roll: { min: 33, max: 35 }
+                    text: Fanatics
+                  - roll: { min: 36, max: 38 }
+                    text: Fists
+                  - roll: { min: 39, max: 41 }
+                    text: Freaks
+                  - roll: { min: 42, max: 44 }
+                    text: Ghosts
+                  - roll: { min: 45, max: 47 }
+                    text: Girls
+                  - roll: { min: 48, max: 50 }
+                    text: Hammers
+                  - roll: { min: 51, max: 53 }
+                    text: Impulse
+                  - roll: { min: 54, max: 56 }
+                    text: Kidz
+                  - roll: { min: 57, max: 59 }
+                    text: Killaz
+                  - roll: { min: 60, max: 60 }
+                    text: Legends
+                  - roll: { min: 61, max: 61 }
+                    text: Machine
+                  - roll: { min: 62, max: 64 }
+                    text: Maniacs
+                  - roll: { min: 65, max: 67 }
+                    text: Prophets
+                  - roll: { min: 68, max: 70 }
+                    text: Revolvers
+                  - roll: { min: 71, max: 73 }
+                    text: Riot
+                  - roll: { min: 74, max: 76 }
+                    text: Rippers
+                  - roll: { min: 77, max: 79 }
+                    text: Savages
+                  - roll: { min: 80, max: 82 }
+                    text: Shards
+                  - roll: { min: 83, max: 85 }
+                    text: Sharks
+                  - roll: { min: 86, max: 88 }
+                    text: Soldiers
+                  - roll: { min: 89, max: 89 }
+                    text: State
+                  - roll: { min: 90, max: 92 }
+                    text: Storm
+                  - roll: { min: 93, max: 95 }
+                    text: Terror
+                  - roll: { min: 96, max: 98 }
+                    text: Thugs
+                  - roll: { min: 99, max: 100 }
+                    text: Wasters
+        contents:
+          projects:
+            name: Public Projects
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Developing a new type of narcotic
+              - roll: { min: 6, max: 10 }
+                text: Selling narcotics in ___ neighborhood
+              - roll: { min: 11, max: 14 }
+                text: Lending money with extortionate interest.
+              - roll: { min: 15, max: 19 }
+                text: Collection protection money
+              - roll: { min: 20, max: 21 }
+                text: Assassination jobs
+              - roll: { min: 22, max: 26 }
+                text: Developing new illegal tech
+              - roll: { min: 27, max: 28 }
+                text: Kidnapping for ransom
+              - roll: { min: 29, max: 33 }
+                text: Operate an underground fightclub
+              - roll: { min: 34, max: 38 }
+                text: Highway robberies of cargo trucks
+              - roll: { min: 39, max: 43 }
+                text: Smuggling weapons cross borders
+              - roll: { min: 44, max: 48 }
+                text: Car jacking and resale
+              - roll: { min: 49, max: 53 }
+                text: Operating stash houses
+              - roll: { min: 54, max: 58 }
+                text: Counterfeiting clothes
+              - roll: { min: 59, max: 63 }
+                text: Money laundring
+              - roll: { min: 64, max: 66 }
+                text: AR coding and hacking
+              - roll: { min: 67, max: 71 }
+                text: Standard B&E
+              - roll: { min: 72, max: 75 }
+                text: Operate an underground nightclub
+              - roll: { min: 76, max: 79 }
+                text: Smuggling drugs cross borders
+              - roll: { min: 80, max: 84 }
+                text: Counterfeiting tech
+              - roll: { min: 85, max: 87 }
+                text: Counterfeiting currency
+              - roll: { min: 88, max: 92 }
+                text: Blackmailing and illegal surveillance
+              - roll: { min: 93, max: 97 }
+                text: Hired guns
+              - roll: { min: 98, max: 100 }
+                <<: &ActionTheme
+                  text: '[Action](datasworn:oracle_rollable:starforged/core/action) + [Theme](datasworn:oracle_rollable:starforged/core/theme)'
+                  oracle_rolls:
+                    - oracle: oracle_rollable:starforged/core/action
+                      auto: true
+                    - oracle: oracle_rollable:starforged/core/theme
+                      auto: true
+          archetype:
+            name: Archetype
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 20 }
+                text: Street gang
+              - roll: { min: 21, max: 35 }
+                text: Go-gang
+              - roll: { min: 36, max: 50 }
+                text: Thrill gang
+              - roll: { min: 51, max: 60 }
+                text: Wiz gang
+              - roll: { min: 61, max: 75 }
+                text: Matrix gang
+              - roll: { min: 76, max: 90 }
+                text: Booster gang
+              - roll: { min: 91, max: 100 }
+                text: Guardian gang
+          structure:
+            name: Social Structure
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 25 }
+                text: Familial
+              - roll: { min: 26, max: 50 }
+                text: Organizational
+              - roll: { min: 51, max: 75 }
+                text: Common Interest
+              - roll: { min: 76, max: 100 }
+                text: Common Cause
+          rumors:
+            name: Rumors
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Running out of ammo and man power in the middle of a turf-war.
+              - roll: { min: 6, max: 10 }
+                text: Heavily in debt.
+              - roll: { min: 11, max: 15 }
+                text: Hoarding something valuable.
+              - roll: { min: 16, max: 20 }
+                text: Weakened by a recent attack.
+              - roll: { min: 21, max: 25 }
+                text: Under investigation by the local cops.
+              - roll: { min: 26, max: 30 }
+                text: Pulling the strings behind another faction.
+              - roll: { min: 31, max: 35 }
+                text: Likely facing a coup internally.
+              - roll: { min: 36, max: 40 }
+                text: Members are leaving or disappearing.
+              - roll: { min: 41, max: 45 }
+                text: Acquired a new and amazing vehicle.
+              - roll: { min: 46, max: 50 }
+                text: Leaders are incompetent.
+              - roll: { min: 51, max: 55 }
+                text: Faction acting as a puppet to another faction.
+              - roll: { min: 56, max: 60 }
+                text: Looking to expand their territory.
+              - roll: { min: 61, max: 65 }
+                text: Colluding with government officials.
+              - roll: { min: 66, max: 70 }
+                text: Heavily fortified their territory.
+              - roll: { min: 71, max: 75 }
+                text: Recently recruited a rising star from the streets.
+              - roll: { min: 76, max: 80 }
+                text: Has dealings with a megacorp.
+              - roll: { min: 81, max: 85 }
+                text: Secret branch of another gang.
+              - roll: { min: 86, max: 90 }
+                text: Taken a high-paying job recently.
+              - roll: { min: 91, max: 95 }
+                text: Has unusual cybernetics and enhancers.
+              - roll: { min: 96, max: 100 }
+                text: May be harboring a fugitive or wealthy individual.
+          connections:
+            name: Connections
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            dice: 1d10
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: Turf war with
+              - roll: { min: 2, max: 2 }
+                text: Steal from
+              - roll: { min: 3, max: 3 }
+                text: Merger with
+              - roll: { min: 4, max: 4 }
+                text: Rivalry with
+              - roll: { min: 5, max: 5 }
+                text: Employed by
+              - roll: { min: 6, max: 6 }
+                text: Preys on
+              - roll: { min: 7, max: 7 }
+                text: Despises
+              - roll: { min: 8, max: 8 }
+                text: Trades with
+              - roll: { min: 9, max: 9 }
+                text: Actively targets
+              - roll: { min: 10, max: 10 }
+                text: Protected by
+      religion:
+        name: Religion
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        collections:
+          name:
+            name: Faction Name
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              template:
+                name: Faction Name Template
+                oracle_type: table_text
+                type: oracle_rollable
+                _source: *Source
+                rows:
+                  - roll: { min: 1, max: 40 }
+                    text: 'The [Identity](datasworn:oracle_rollable:cyberforged/faction/religion/name/identity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/religion/name/identity}}'
+                  - roll: { min: 41, max: 70 }
+                    text: 'The [Identity](datasworn:oracle_rollable:cyberforged/faction/religion/name/identity) of (the) [Deity](datasworn:oracle_rollable:cyberforged/faction/religion/name/deity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/religion/name/identity}} of (the) {{text>oracle_rollable:cyberforged/faction/religion/name/deity}}'
+                  - roll: { min: 71, max: 85 }
+                    text: 'The [Identity](datasworn:oracle_rollable:cyberforged/faction/religion/name/identity) of the [Deity](datasworn:oracle_rollable:cyberforged/faction/religion/name/deity) [Affiliation](datasworn:oracle_rollable:cyberforged/faction/religion/name/affiliation)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/religion/name/identity}} of the {{text>oracle_rollable:cyberforged/faction/religion/name/deity}} {{text>oracle_rollable:cyberforged/faction/religion/name/affiliation}}'
+                  - roll: { min: 86, max: 100 }
+                    text: 'The [Affiliation](datasworn:oracle_rollable:cyberforged/faction/religion/name/affiliation) of the [Deity](datasworn:oracle_rollable:cyberforged/faction/religion/name/deity) [Identity](datasworn:oracle_rollable:cyberforged/faction/religion/name/identity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/religion/name/affiliation}} of the {{text>oracle_rollable:cyberforged/faction/religion/name/deity}} {{text>oracle_rollable:cyberforged/faction/religion/name/identity}}'
+              affiliation:
+                name: Affiliation
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 20 }
+                    text: Church
+                  - roll: { min: 21, max: 40 }
+                    text: Faith
+                  - roll: { min: 41, max: 60 }
+                    text: Congregation
+                  - roll: { min: 61, max: 80 }
+                    text: Communion
+                  - roll: { min: 81, max: 100 }
+                    text: Gathering
+              identity:
+                name: Identity
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: Blades
+                  - roll: { min: 6, max: 10 }
+                    text: Disciples
+                  - roll: { min: 11, max: 15 }
+                    text: Defenders
+                  - roll: { min: 16, max: 20 }
+                    text: Flames
+                  - roll: { min: 21, max: 25 }
+                    text: Guardians
+                  - roll: { min: 26, max: 30 }
+                    text: Harbingers
+                  - roll: { min: 31, max: 35 }
+                    text: Heralds
+                  - roll: { min: 36, max: 40 }
+                    text: Keepers
+                  - roll: { min: 41, max: 42 }
+                    text: Menders
+                  - roll: { min: 43, max: 45 }
+                    text: Phantoms
+                  - roll: { min: 46, max: 50 }
+                    text: Seekers
+                  - roll: { min: 51, max: 55 }
+                    text: Sentinels
+                  - roll: { min: 56, max: 60 }
+                    text: Servants
+                  - roll: { min: 61, max: 65 }
+                    text: Stars
+                  - roll: { min: 66, max: 70 }
+                    text: Suns
+                  - roll: { min: 71, max: 75 }
+                    text: Wardens
+                  - roll: { min: 76, max: 80 }
+                    text: Followers
+                  - roll: { min: 81, max: 85 }
+                    text: Chosen
+                  - roll: { min: 86, max: 90 }
+                    text: Sisters
+                  - roll: { min: 91, max: 95 }
+                    text: Brothers
+                  - roll: { min: 96, max: 99 }
+                    text: Children
+                  - roll: { min: 100, max: 100 }
+                    text: Brotherhood
+              deity:
+                name: Deity
+                _source: *Source
+                oracle_type: table_text
+                type: oracle_rollable
+                rows:
+                  - roll: { min: 1, max: 3 }
+                    text: Buhari
+                  - roll: { min: 4, max: 6 }
+                    text: Glilishi
+                  - roll: { min: 7, max: 9 }
+                    text: Savela
+                  - roll: { min: 10, max: 12 }
+                    text: Helion
+                  - roll: { min: 13, max: 15 }
+                    text: Huveni
+                  - roll: { min: 16, max: 18 }
+                    text: Robety
+                  - roll: { min: 19, max: 21 }
+                    text: Elements
+                  - roll: { min: 22, max: 22 }
+                    text: Holy Light
+                  - roll: { min: 23, max: 23 }
+                    text: Iron
+                  - roll: { min: 24, max: 26 }
+                    text: Dog
+                  - roll: { min: 27, max: 29 }
+                    text: Prophecy
+                  - roll: { min: 30, max: 32 }
+                    text: Kramocism
+                  - roll: { min: 33, max: 35 }
+                    text: Reborn
+                  - roll: { min: 36, max: 38 }
+                    text: Eagle
+                  - roll: { min: 39, max: 41 }
+                    text: Returned
+                  - roll: { min: 42, max: 44 }
+                    text: Order
+                  - roll: { min: 45, max: 47 }
+                    text: Prophet
+                  - roll: { min: 48, max: 50 }
+                    text: Dragon
+                  - roll: { min: 51, max: 53 }
+                    text: Undying
+                  - roll: { min: 54, max: 56 }
+                    text: Silence
+                  - roll: { min: 57, max: 59 }
+                    text: Aisem
+                  - roll: { min: 60, max: 60 }
+                    text: Dalgido
+                  - roll: { min: 61, max: 61 }
+                    text: Wiahin
+                  - roll: { min: 62, max: 64 }
+                    text: Visions
+                  - roll: { min: 65, max: 67 }
+                    text: Humanity
+                  - roll: { min: 68, max: 70 }
+                    text: Arcane
+                  - roll: { min: 71, max: 73 }
+                    text: Twilight
+                  - roll: { min: 74, max: 76 }
+                    text: World Balance
+                  - roll: { min: 77, max: 79 }
+                    text: Poklosm
+                  - roll: { min: 80, max: 82 }
+                    text: Innocent
+                  - roll: { min: 83, max: 85 }
+                    text: Moon
+                  - roll: { min: 86, max: 88 }
+                    text: Soyism
+                  - roll: { min: 89, max: 89 }
+                    text: Sympathy
+                  - roll: { min: 90, max: 92 }
+                    text: Free
+                  - roll: { min: 93, max: 95 }
+                    text: Bit
+                  - roll: { min: 96, max: 98 }
+                    text: New Order
+                  - roll: { min: 99, max: 100 }
+                    text: True Prophet
+        contents:
+          projects:
+            name: Public Projects
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Operating numerous soup kitchens.
+              - roll: { min: 6, max: 10 }
+                text: Officiating youth sport events in the area.
+              - roll: { min: 11, max: 14 }
+                text: Morning mass open to anyone, no judgement.
+              - roll: { min: 15, max: 19 }
+                text: Creating elder-care events.
+              - roll: { min: 20, max: 21 }
+                text: Running an orphanage.
+              - roll: { min: 22, max: 26 }
+                text: Pastors are volunteer fire fighters.
+              - roll: { min: 27, max: 28 }
+                text: Provide safe haven from cops and gangs alike.
+              - roll: { min: 29, max: 33 }
+                text: Offer Child daycare for office workers.
+              - roll: { min: 34, max: 38 }
+                text: Operate the only digital library in the neighborhood.
+              - roll: { min: 39, max: 43 }
+                text: Provide hostel services to non parishioners.
+              - roll: { min: 44, max: 48 }
+                text: Spiritual guidance for local businesses.
+              - roll: { min: 49, max: 53 }
+                text: Exorcisms.
+              - roll: { min: 54, max: 58 }
+                text: Operate a community College.
+              - roll: { min: 59, max: 63 }
+                text: Pastors are volunteer EMS.
+              - roll: { min: 64, max: 66 }
+                text: Provides services to the local jail.
+              - roll: { min: 67, max: 71 }
+                text: Organizing daily protests against gun violence.
+              - roll: { min: 72, max: 75 }
+                text: Door-to-door blessings.
+              - roll: { min: 76, max: 79 }
+                text: Door-to-door collection.
+              - roll: { min: 80, max: 84 }
+                text: Volunteer IT support to local infrastructure.
+              - roll: { min: 85, max: 87 }
+                text: Producing fine liquors.
+              - roll: { min: 88, max: 92 }
+                text: Conduct foreign exchange programs with another international organization.
+              - roll: { min: 93, max: 97 }
+                text: Produce fine mead thanks to their apiary.
+              - roll: { min: 98, max: 100 }
+                <<: *ActionTheme
+          believes:
+            name: Stated Believes
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 20 }
+                text: Monotheism
+              - roll: { min: 21, max: 40 }
+                text: Polytheism
+              - roll: { min: 41, max: 60 }
+                text: Henotheism
+              - roll: { min: 61, max: 75 }
+                text: Non-theism
+              - roll: { min: 76, max: 90 }
+                text: Animism
+              - roll: { min: 91, max: 100 }
+                text: Totemism
+          rumors:
+            name: Rumors
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Secretly an offshoot of a larger or more prominent religious organization.
+              - roll: { min: 6, max: 10 }
+                text: Heavily in debt.
+              - roll: { min: 11, max: 15 }
+                text: Hoarding something valuable.
+              - roll: { min: 16, max: 20 }
+                text: Quietly constructing numerous non-religious facilities.
+              - roll: { min: 21, max: 25 }
+                text: Under investigation by the local cops.
+              - roll: { min: 26, max: 30 }
+                text: Pulling the strings behind another faction.
+              - roll: { min: 31, max: 35 }
+                text: Recent reconstruction efforts funded by more than just donations.
+              - roll: { min: 36, max: 40 }
+                text: Parishioners are leaving or disappearing.
+              - roll: { min: 41, max: 45 }
+                text: Aggressively recruiting new members.
+              - roll: { min: 46, max: 50 }
+                text: Leaders are incompetent.
+              - roll: { min: 51, max: 55 }
+                text: Faction acting as a puppet to another faction.
+              - roll: { min: 56, max: 60 }
+                text: Looking to expand their territory.
+              - roll: { min: 61, max: 65 }
+                text: Colluding with government officials.
+              - roll: { min: 66, max: 70 }
+                text: Collecting 'donations' through violent acts.
+              - roll: { min: 71, max: 75 }
+                text: Are capable of true miracles.
+              - roll: { min: 76, max: 80 }
+                text: Has dealings with a megacorp.
+              - roll: { min: 81, max: 85 }
+                text: Suddenly organising lots of shelters and soup-kitchens.
+              - roll: { min: 86, max: 90 }
+                text: Head of the faction has never been seen in person.
+              - roll: { min: 91, max: 95 }
+                text: Have begun perpetrating nightly 'cleansings'.
+              - roll: { min: 96, max: 100 }
+                <<: *ActionTheme
+          connections:
+            name: Connections
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 7 }
+                text: Antagonistic towards
+              - roll: { min: 8, max: 14 }
+                text: Does business with
+              - roll: { min: 15, max: 18 }
+                text: Extorted by
+              - roll: { min: 19, max: 25 }
+                text: Holds contempt for
+              - roll: { min: 26, max: 32 }
+                text: In control of
+              - roll: { min: 33, max: 39 }
+                text: Negotiating with.
+              - roll: { min: 40, max: 44 }
+                text: Open alliance with
+              - roll: { min: 45, max: 47 }
+                text: Owes a debt to
+              - roll: { min: 48, max: 54 }
+                text: Shares a rivalry with
+              - roll: { min: 55, max: 61 }
+                text: Splintered from
+              - roll: { min: 62, max: 68 }
+                text: Subordinate to
+              - roll: { min: 69, max: 72 }
+                text: Temporary alliance with
+              - roll: { min: 73, max: 79 }
+                text: Tolerates
+              - roll: { min: 80, max: 86 }
+                text: Trades favors with
+              - roll: { min: 87, max: 93 }
+                text: Warring with
+              - roll: { min: 94, max: 100 }
+                text: Roll twice
+                oracle_rolls:
+                  - number_of_rolls: 2
+                    auto: true
+      corporation:
+        name: Corporation
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        collections:
+          name:
+            name: Faction Name
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              template:
+                name: Faction Name Template
+                oracle_type: table_text
+                type: oracle_rollable
+                _source: *Source
+                rows:
+                  - roll: { min: 1, max: 30 }
+                    text: '[Identity](datasworn:oracle_rollable:cyberforged/faction/corporation/name/identity) [Entity](datasworn:oracle_rollable:cyberforged/faction/corporation/name/entity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/corporation/name/identity}} {{text>oracle_rollable:cyberforged/faction/corporation/name/entity}}'
+                  - roll: { min: 31, max: 60 }
+                    text: '[Identity](datasworn:oracle_rollable:cyberforged/faction/corporation/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/corporation/name/identity}}'
+                  - roll: { min: 61, max: 90 }
+                    text: '[Entity](datasworn:oracle_rollable:cyberforged/faction/corporation/name/entity) [Identity](datasworn:oracle_rollable:cyberforged/faction/corporation/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/corporation/name/identity}} {{text>oracle_rollable:cyberforged/faction/corporation/name/entity}}'
+                  - roll: { min: 91, max: 100 }
+                    text: '[Acronym](datasworn:oracle_rollable:cyberforged/faction/corporation/name/acronym)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/faction/corporation/name/acronym}}'
+              entity:
+                name: Entity
+                _source: *Source
+                oracle_type: table_text
+                type: oracle_rollable
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: Security
+                  - roll: { min: 6, max: 10 }
+                    text: Foods
+                  - roll: { min: 11, max: 15 }
+                    text: Products
+                  - roll: { min: 16, max: 20 }
+                    text: LTD
+                  - roll: { min: 21, max: 25 }
+                    text: '& Co'
+                  - roll: { min: 26, max: 30 }
+                    text: Co
+                  - roll: { min: 31, max: 35 }
+                    text: Renewables
+                  - roll: { min: 36, max: 40 }
+                    text: Cybernetics
+                  - roll: { min: 41, max: 42 }
+                    text: Galactic
+                  - roll: { min: 43, max: 45 }
+                    text: Solutions
+                  - roll: { min: 46, max: 50 }
+                    text: Association
+                  - roll: { min: 51, max: 55 }
+                    text: Holdings
+                  - roll: { min: 56, max: 60 }
+                    text: Chemicals
+                  - roll: { min: 61, max: 65 }
+                    text: Incorporated
+                  - roll: { min: 66, max: 70 }
+                    text: Industrial
+                  - roll: { min: 71, max: 75 }
+                    text: SE
+                  - roll: { min: 76, max: 80 }
+                    text: Economics
+                  - roll: { min: 81, max: 85 }
+                    text: Energy
+                  - roll: { min: 86, max: 90 }
+                    text: Group
+                  - roll: { min: 91, max: 95 }
+                    text: LLP
+                  - roll: { min: 96, max: 99 }
+                    text: UTC
+                  - roll: { min: 100, max: 100 }
+                    text: and sons
+              acronym:
+                name: Acronym
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: EVO
+                  - roll: { min: 6, max: 10 }
+                    text: ETC
+                  - roll: { min: 11, max: 15 }
+                    text: POD
+                  - roll: { min: 16, max: 20 }
+                    text: LAPR
+                  - roll: { min: 21, max: 25 }
+                    text: EME
+                  - roll: { min: 26, max: 30 }
+                    text: TOR
+                  - roll: { min: 31, max: 35 }
+                    text: IXN
+                  - roll: { min: 36, max: 40 }
+                    text: CMZ
+                  - roll: { min: 41, max: 42 }
+                    text: NQE
+                  - roll: { min: 43, max: 45 }
+                    text: HIO
+                  - roll: { min: 46, max: 50 }
+                    text: HUI
+                  - roll: { min: 51, max: 55 }
+                    text: RVQQ
+                  - roll: { min: 56, max: 60 }
+                    text: ELO
+                  - roll: { min: 61, max: 65 }
+                    text: WHR
+                  - roll: { min: 66, max: 70 }
+                    text: CIC
+                  - roll: { min: 71, max: 75 }
+                    text: MVY
+                  - roll: { min: 76, max: 80 }
+                    text: XLU
+                  - roll: { min: 81, max: 85 }
+                    text: CORRUS
+                  - roll: { min: 86, max: 90 }
+                    text: LWC
+                  - roll: { min: 91, max: 95 }
+                    text: TTP
+                  - roll: { min: 96, max: 99 }
+                    text: KJH
+                  - roll: { min: 100, max: 100 }
+                    text: IAZO
+              identity:
+                name: Identity
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 3 }
+                    text: Whatfar
+                  - roll: { min: 4, max: 6 }
+                    text: Celticco
+                  - roll: { min: 7, max: 9 }
+                    text: Daeus
+                  - roll: { min: 10, max: 12 }
+                    text: '246'
+                  - roll: { min: 13, max: 15 }
+                    text: Klinoltainment
+                  - roll: { min: 16, max: 18 }
+                    text: Helviz
+                  - roll: { min: 19, max: 21 }
+                    text: Planbook
+                  - roll: { min: 22, max: 22 }
+                    text: Pulsar
+                  - roll: { min: 23, max: 23 }
+                    text: Bountrycom
+                  - roll: { min: 24, max: 26 }
+                    text: Ironclad
+                  - roll: { min: 27, max: 29 }
+                    text: Yamato
+                  - roll: { min: 30, max: 32 }
+                    text: Ironosonic
+                  - roll: { min: 33, max: 35 }
+                    text: Iksha
+                  - roll: { min: 36, max: 38 }
+                    text: Everest
+                  - roll: { min: 39, max: 41 }
+                    text: Ter
+                  - roll: { min: 42, max: 44 }
+                    text: Dharam
+                  - roll: { min: 45, max: 47 }
+                    text: Yasuko
+                  - roll: { min: 48, max: 50 }
+                    text: Bold
+                  - roll: { min: 51, max: 53 }
+                    text: Yuan
+                  - roll: { min: 54, max: 56 }
+                    text: Tao
+                  - roll: { min: 57, max: 59 }
+                    text: Ryoko
+                  - roll: { min: 60, max: 60 }
+                    text: Drifter
+                  - roll: { min: 61, max: 61 }
+                    text: Verox
+                  - roll: { min: 62, max: 64 }
+                    text: Faraddon
+                  - roll: { min: 65, max: 67 }
+                    text: Zepsoft
+                  - roll: { min: 68, max: 70 }
+                    text: Banzon
+                  - roll: { min: 71, max: 73 }
+                    text: Vertiqo
+                  - roll: { min: 74, max: 76 }
+                    text: Zeefinity
+                  - roll: { min: 77, max: 79 }
+                    text: Paymarque
+                  - roll: { min: 80, max: 82 }
+                    text: Skool
+                  - roll: { min: 83, max: 85 }
+                    text: Bootiq
+                  - roll: { min: 86, max: 88 }
+                    text: Synthevo
+                  - roll: { min: 89, max: 89 }
+                    text: Tower
+                  - roll: { min: 90, max: 92 }
+                    text: Synthecis
+                  - roll: { min: 93, max: 95 }
+                    text: Gennec
+                  - roll: { min: 96, max: 98 }
+                    text: Digiqal
+                  - roll: { min: 99, max: 100 }
+                    text: Bhakti
+        contents:
+          projects:
+            name: Public Projects
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 3 }
+                text: Advertising
+              - roll: { min: 4, max: 6 }
+                text: Aeronautics
+              - roll: { min: 7, max: 9 }
+                text: Agriculture
+              - roll: { min: 10, max: 12 }
+                text: Banking
+              - roll: { min: 13, max: 15 }
+                text: Batteries
+              - roll: { min: 16, max: 18 }
+                text: Biotech
+              - roll: { min: 19, max: 21 }
+                text: Chemicals
+              - roll: { min: 22, max: 24 }
+                text: Communication
+              - roll: { min: 25, max: 25 }
+                text: Construction
+              - roll: { min: 26, max: 28 }
+                text: Consulting
+              - roll: { min: 29, max: 31 }
+                text: Cybernetics
+              - roll: { min: 32, max: 34 }
+                text: Cyberwarfare
+              - roll: { min: 35, max: 37 }
+                text: Death Sports
+              - roll: { min: 38, max: 40 }
+                text: Digital R&D
+              - roll: { min: 41, max: 43 }
+                text: Energy
+              - roll: { min: 44, max: 46 }
+                text: Entertainment
+              - roll: { min: 47, max: 48 }
+                text: Explosives
+              - roll: { min: 49, max: 51 }
+                text: Financial Services
+              - roll: { min: 52, max: 54 }
+                text: Firearms
+              - roll: { min: 55, max: 56 }
+                text: Gambling
+              - roll: { min: 57, max: 59 }
+                text: Healthcare
+              - roll: { min: 60, max: 62 }
+                text: Home electronics
+              - roll: { min: 63, max: 65 }
+                text: Information
+              - roll: { min: 66, max: 68 }
+                text: Legal Services
+              - roll: { min: 69, max: 70 }
+                text: Microchips
+              - roll: { min: 71, max: 72 }
+                text: Ordinance
+              - roll: { min: 73, max: 75 }
+                text: Pharmaceuticals
+              - roll: { min: 76, max: 76 }
+                text: Private Police contracts
+              - roll: { min: 77, max: 79 }
+                text: Real Estate
+              - roll: { min: 80, max: 80 }
+                text: Robotics
+              - roll: { min: 81, max: 81 }
+                text: Satellites
+              - roll: { min: 82, max: 84 }
+                text: Security
+              - roll: { min: 85, max: 87 }
+                text: Software
+              - roll: { min: 88, max: 90 }
+                text: Synthetics
+              - roll: { min: 91, max: 91 }
+                text: Transportation
+              - roll: { min: 92, max: 94 }
+                text: Virtual Reality
+              - roll: { min: 95, max: 97 }
+                text: Water Services
+              - roll: { min: 98, max: 99 }
+                text: Weapons
+              - roll: { min: 100, max: 100 }
+                <<: *ActionTheme
+          rumors:
+            name: Rumors
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: is on the edge of bankruptcy.
+              - roll: { min: 2, max: 3 }
+                text: is covering up an massive industrial accident.
+              - roll: { min: 4, max: 4 }
+                text: is covering up a sting of employee deaths/injuries while on the job.
+              - roll: { min: 5, max: 6 }
+                text: is about to preview a brand new product.
+              - roll: { min: 7, max: 7 }
+                text: the owner of the Corp is dangerously insane.
+              - roll: { min: 8, max: 9 }
+                text: is going to be bought out by a rival.
+              - roll: { min: 10, max: 10 }
+                text: is going to buy out a rival.
+              - roll: { min: 11, max: 12 }
+                text: has lost lots of money to an embezzler and wants them dead.
+              - roll: { min: 13, max: 13 }
+                text: is all but outright hostile to (choose faction type).
+              - roll: { min: 14, max: 15 }
+                text: the a board of directors of this Corp has ties to a fringe religion or cult.
+              - roll: { min: 16, max: 16 }
+                text: is a front for a fringe religion or cult.
+              - roll: { min: 17, max: 18 }
+                text: stole most of their R&D from a rival Corp.
+              - roll: { min: 19, max: 19 }
+                text: is secretly run by an AI.
+              - roll: { min: 20, max: 21 }
+                text: runs constant surveillance on the district neighborhoods.
+              - roll: { min: 22, max: 22 }
+                text: the upper level Execs in an all-but outright civil war between one another.
+              - roll: { min: 23, max: 24 }
+                text: is dangerously financially overextend.
+              - roll: { min: 25, max: 25 }
+                text: is hopelessly outclassed by a new start up's products or services.
+              - roll: { min: 26, max: 27 }
+                text: is losing access to a vital resource.
+              - roll: { min: 28, max: 28 }
+                text: employees are planning on leaving the Corp en masse.
+              - roll: { min: 29, max: 30 }
+                text: is looking to go on a property buying spree.
+              - roll: { min: 31, max: 31 }
+                text: has their R&D department working on something highly unethical.
+              - roll: { min: 32, max: 33 }
+                text: an internal mole is selling Corp secrets.
+              - roll: { min: 34, max: 34 }
+                text: is trying to take over a whole district of the city.
+              - roll: { min: 35, max: 36 }
+                text: has become a personal target for a terrorist cell.
+              - roll: { min: 37, max: 37 }
+                text: is using muscle to destroy smaller companies.
+              - roll: { min: 38, max: 39 }
+                text: is manipulating the media.
+              - roll: { min: 40, max: 40 }
+                text: is cooking their books.
+              - roll: { min: 41, max: 42 }
+                text: is manipulating the stock market.
+              - roll: { min: 43, max: 44 }
+                text: is the developing force behind the recent new and dangerous street drug.
+              - roll: { min: 45, max: 46 }
+                text: is using subliminal advertising.
+              - roll: { min: 47, max: 47 }
+                text: is buying up a flawed product.
+              - roll: { min: 48, max: 49 }
+                text: is flagrantly disregarding safety standards.
+              - roll: { min: 50, max: 50 }
+                text: is engineering a PR disaster for a rival Corp.
+              - roll: { min: 51, max: 52 }
+                text: is covering up an insane Corp AI.
+              - roll: { min: 53, max: 53 }
+                text: is about to go on a management cull.
+              - roll: { min: 54, max: 55 }
+                text: is aggressively buying up patents.
+              - roll: { min: 56, max: 56 }
+                text: is enforcing their copyright with deadly force.
+              - roll: { min: 57, max: 58 }
+                text: is creating subsidiaries and shell companies.
+              - roll: { min: 59, max: 59 }
+                text: is about to merge departments as a cost cutting measure.
+              - roll: { min: 60, max: 61 }
+                text: is arming street gangs.
+              - roll: { min: 62, max: 62 }
+                text: is collecting mass biometrics on employees and/or customers.
+              - roll: { min: 63, max: 64 }
+                text: owns a large amount of warehouses, much more than they should need.
+              - roll: { min: 65, max: 65 }
+                text: is creating a false charity to build good PR.
+              - roll: { min: 66, max: 67 }
+                text: is covering up employee suicides.
+              - roll: { min: 68, max: 68 }
+                text: is covering up a customer suicides after using their product(s).
+              - roll: { min: 69, max: 70 }
+                text: is ravaging the district ecosystem.
+              - roll: { min: 71, max: 71 }
+                text: is targeting ex-employees.
+              - roll: { min: 72, max: 73 }
+                text: is channeling funds into a secured account.
+              - roll: { min: 74, max: 74 }
+                text: is building a private and undisclosed army.
+              - roll: { min: 75, max: 76 }
+                text: is mass bribing the police.
+              - roll: { min: 77, max: 77 }
+                text: is about to declare war on another Corp.
+              - roll: { min: 78, max: 79 }
+                text: is aggressively purchasing start-ups.
+              - roll: { min: 80, max: 80 }
+                text: is attempted to eliminate an R&D failure.
+              - roll: { min: 81, max: 82 }
+                text: is slashing wages at the non-exec level.
+              - roll: { min: 83, max: 83 }
+                text: is physically threatening people who give them poor reviews.
+              - roll: { min: 84, max: 85 }
+                text: is funding counterfeits of a rival Corps products.
+              - roll: { min: 86, max: 86 }
+                text: is attempting to create a monopoly.
+              - roll: { min: 87, max: 88 }
+                text: is drugging the water/food to keep employers 'productive and docile'.
+              - roll: { min: 89, max: 89 }
+                text: is hoarding valuable resources.
+              - roll: { min: 90, max: 91 }
+                text: is weakened by a recent attack.
+              - roll: { min: 92, max: 92 }
+                text: covering up contractors disappearances.
+              - roll: { min: 93, max: 94 }
+                text: new CEO is maliciously incompetent.
+              - roll: { min: 95, max: 95 }
+                text: is heavily lobbying with government officials.
+              - roll: { min: 96, max: 97 }
+                text: has recently heavily fortified all their offices.
+              - roll: { min: 98, max: 99 }
+                text: has recently started enforcing new head implants on all their lower level employees.
+              - roll: { min: 100, max: 100 }
+                <<: *ActionTheme
+          connections:
+            name: Connections
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            dice: 1d10
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: Shadow war with
+              - roll: { min: 2, max: 2 }
+                text: Stealing from
+              - roll: { min: 3, max: 3 }
+                text: Merging with
+              - roll: { min: 4, max: 4 }
+                text: Rivalry with
+              - roll: { min: 5, max: 5 }
+                text: Subsidiary to
+              - roll: { min: 6, max: 6 }
+                text: Preys on
+              - roll: { min: 7, max: 7 }
+                text: Despises
+              - roll: { min: 8, max: 8 }
+                text: Trades with
+              - roll: { min: 9, max: 9 }
+                text: Actively targets
+              - roll: { min: 10, max: 10 }
+                text: Indebted to
+      political:
+        name: Political
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        collections:
+          name:
+            name: Faction Name
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              template:
+                name: Faction Name Template
+                oracle_type: table_text
+                type: oracle_rollable
+                _source: *Source
+                rows:
+                  - roll: { min: 1, max: 35 }
+                    text: 'The [Premise](oracle_rollable:cyberforged/faction/political/name/premise) [Identity](oracle_rollable:cyberforged/faction/political/name/identity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/political/name/premise}} {{text>oracle_rollable:cyberforged/faction/political/name/identity}}'
+                  - roll: { min: 36, max: 67 }
+                    text: 'The [Proclamation](oracle_rollable:cyberforged/faction/political/name/proclamation) [Premise](oracle_rollable:cyberforged/faction/political/name/premise) [Identity](oracle_rollable:cyberforged/faction/political/name/identity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/political/name/proclamation}} {{text>oracle_rollable:cyberforged/faction/political/name/premise}} {{text>oracle_rollable:cyberforged/faction/political/name/identity}}'
+                  - roll: { min: 68, max: 100 }
+                    text: 'The [Proclamation](oracle_rollable:cyberforged/faction/political/name/proclamation) [Identity](oracle_rollable:cyberforged/faction/political/name/identity)'
+                    template:
+                      text: 'The {{text>oracle_rollable:cyberforged/faction/political/name/proclamation}} {{text>oracle_rollable:cyberforged/faction/political/name/identity}}'
+              identity:
+                name: Identity
+                _source: *Source
+                oracle_type: table_text
+                type: oracle_rollable
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Group
+                  - roll: { min: 16, max: 30 }
+                    text: Union
+                  - roll: { min: 31, max: 45 }
+                    text: Movement
+                  - roll: { min: 46, max: 70 }
+                    text: Party
+                  - roll: { min: 71, max: 85 }
+                    text: Coalition
+                  - roll: { min: 86, max: 100 }
+                    text: League
+              proclamation:
+                name: Proclamation
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: Lawful
+                  - roll: { min: 6, max: 10 }
+                    text: World
+                  - roll: { min: 11, max: 15 }
+                    text: Peaceful
+                  - roll: { min: 16, max: 20 }
+                    text: Universal
+                  - roll: { min: 21, max: 25 }
+                    text: New
+                  - roll: { min: 26, max: 30 }
+                    text: Moderate
+                  - roll: { min: 31, max: 35 }
+                    text: First
+                  - roll: { min: 36, max: 40 }
+                    text: Independent
+                  - roll: { min: 41, max: 42 }
+                    text: Advanced
+                  - roll: { min: 43, max: 45 }
+                    text: Progressive
+                  - roll: { min: 46, max: 50 }
+                    text: Taxpayer
+                  - roll: { min: 51, max: 55 }
+                    text: Eastern
+                  - roll: { min: 56, max: 60 }
+                    text: Fanatical
+                  - roll: { min: 61, max: 65 }
+                    text: Neo
+                  - roll: { min: 66, max: 70 }
+                    text: Organized
+                  - roll: { min: 71, max: 75 }
+                    text: Western
+                  - roll: { min: 76, max: 80 }
+                    text: Traditional
+                  - roll: { min: 81, max: 85 }
+                    text: Radical
+                  - roll: { min: 86, max: 90 }
+                    text: Northern
+                  - roll: { min: 91, max: 95 }
+                    text: Southern
+                  - roll: { min: 96, max: 99 }
+                    text: Unified
+                  - roll: { min: 100, max: 100 }
+                    text: Prime
+              premise:
+                name: Premise
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: Equality
+                  - roll: { min: 6, max: 10 }
+                    text: Monarchist
+                  - roll: { min: 11, max: 15 }
+                    text: Workers
+                  - roll: { min: 16, max: 20 }
+                    text: Reformation
+                  - roll: { min: 21, max: 25 }
+                    text: Motherland
+                  - roll: { min: 26, max: 30 }
+                    text: Libertarian
+                  - roll: { min: 31, max: 35 }
+                    text: Homeland
+                  - roll: { min: 36, max: 40 }
+                    text: Nationalist
+                  - roll: { min: 41, max: 42 }
+                    text: Future
+                  - roll: { min: 43, max: 45 }
+                    text: Agrarian
+                  - roll: { min: 46, max: 50 }
+                    text: Prosperity
+                  - roll: { min: 51, max: 55 }
+                    text: Socialist
+                  - roll: { min: 56, max: 60 }
+                    text: Action
+                  - roll: { min: 61, max: 65 }
+                    text: Red
+                  - roll: { min: 66, max: 70 }
+                    text: Amendment
+                  - roll: { min: 71, max: 75 }
+                    text: Fatherland
+                  - roll: { min: 76, max: 80 }
+                    text: Renovation
+                  - roll: { min: 81, max: 85 }
+                    text: Administration
+                  - roll: { min: 86, max: 90 }
+                    text: Resistance
+                  - roll: { min: 91, max: 95 }
+                    text: Choice
+                  - roll: { min: 96, max: 99 }
+                    text: Enterprise
+                  - roll: { min: 100, max: 100 }
+                    text: Law
+        contents:
+          projects:
+            name: Public Projects
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 3 }
+                text: Advertising.
+              - roll: { min: 4, max: 6 }
+                text: Aeronautics.
+              - roll: { min: 7, max: 9 }
+                text: Agriculture.
+              - roll: { min: 10, max: 12 }
+                text: Banking.
+              - roll: { min: 13, max: 15 }
+                text: Batteries.
+              - roll: { min: 16, max: 18 }
+                text: Biotech.
+              - roll: { min: 19, max: 21 }
+                text: Chemicals.
+              - roll: { min: 22, max: 24 }
+                text: Communication.
+              - roll: { min: 25, max: 25 }
+                text: Construction.
+              - roll: { min: 26, max: 28 }
+                text: Consulting.
+              - roll: { min: 29, max: 31 }
+                text: Cybernetics.
+              - roll: { min: 32, max: 34 }
+                text: Cyberwarfare.
+              - roll: { min: 35, max: 38 }
+                text: Death Sports.
+              - roll: { min: 39, max: 43 }
+                text: Energy.
+              - roll: { min: 44, max: 46 }
+                text: Entertainment.
+              - roll: { min: 47, max: 48 }
+                text: Explosives.
+              - roll: { min: 49, max: 51 }
+                text: Financial Services.
+              - roll: { min: 52, max: 54 }
+                text: Firearms.
+              - roll: { min: 55, max: 56 }
+                text: Gambling.
+              - roll: { min: 57, max: 59 }
+                text: Healthcare.
+              - roll: { min: 60, max: 62 }
+                text: Home electronics.
+              - roll: { min: 63, max: 65 }
+                text: Information.
+              - roll: { min: 66, max: 68 }
+                text: Legal Services.
+              - roll: { min: 69, max: 70 }
+                text: Microchips.
+              - roll: { min: 71, max: 72 }
+                text: Ordinance.
+              - roll: { min: 73, max: 75 }
+                text: Pharmaceuticals.
+              - roll: { min: 76, max: 76 }
+                text: Private Police contracts.
+              - roll: { min: 77, max: 79 }
+                text: Real Estate.
+              - roll: { min: 80, max: 80 }
+                text: Robotics.
+              - roll: { min: 81, max: 81 }
+                text: Satellites.
+              - roll: { min: 82, max: 84 }
+                text: Security.
+              - roll: { min: 85, max: 87 }
+                text: Software.
+              - roll: { min: 88, max: 90 }
+                text: Synthetics.
+              - roll: { min: 91, max: 91 }
+                text: Transportation.
+              - roll: { min: 92, max: 94 }
+                text: Virtual Reality.
+              - roll: { min: 95, max: 97 }
+                text: Water Services.
+              - roll: { min: 98, max: 99 }
+                text: Weapons.
+              - roll: { min: 100, max: 100 }
+                <<: *ActionTheme
+          rumors:
+            name: Rumors
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: Secretly an offshoot of a larger political power.
+              - roll: { min: 6, max: 10 }
+                text: Heavily in debt.
+              - roll: { min: 11, max: 15 }
+                text: Pushing for a law to be overturned.
+              - roll: { min: 16, max: 20 }
+                text: Quietly constructing numerous facilities.
+              - roll: { min: 21, max: 25 }
+                text: Under investigation.
+              - roll: { min: 26, max: 30 }
+                text: Heavily pushing for military recruitment.
+              - roll: { min: 31, max: 35 }
+                text: Recent reconstruction efforts funded by more than just donations.
+              - roll: { min: 36, max: 40 }
+                text: Political leader bought three warehouses downtown.
+              - roll: { min: 41, max: 45 }
+                text: Aggressively recruiting new campaign members.
+              - roll: { min: 46, max: 50 }
+                text: Leaders is incompetent.
+              - roll: { min: 51, max: 55 }
+                text: Gaining support from corporations in exchange for tax cuts.
+              - roll: { min: 56, max: 60 }
+                text: Core members indicted, yet still running for governance.
+              - roll: { min: 61, max: 65 }
+                text: Using the police forces to quell dissidents.
+              - roll: { min: 66, max: 70 }
+                text: Promises to put a stranglehold on corporate interests.
+              - roll: { min: 71, max: 75 }
+                text: Hiring numerous mercenaries and criminal types.
+              - roll: { min: 76, max: 80 }
+                text: Perpetuates an image of for-the-people, while exploiting the tax-free donation system.
+              - roll: { min: 81, max: 85 }
+                text: Suddenly organizing lots of shelters and soup-kitchens.
+              - roll: { min: 86, max: 90 }
+                text: Head of the faction has never been seen in person.
+              - roll: { min: 91, max: 95 }
+                text: Promises to take a lighter stance of gun and narcotic crimes.
+              - roll: { min: 96, max: 100 }
+                <<: *ActionTheme
+
+          connections:
+            name: Connections
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            dice: 1d10
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: Shadow war with
+              - roll: { min: 2, max: 2 }
+                text: Stealing from
+              - roll: { min: 3, max: 3 }
+                text: Merging with
+              - roll: { min: 4, max: 4 }
+                text: Rivalry with
+              - roll: { min: 5, max: 5 }
+                text: Subsidiary to
+              - roll: { min: 6, max: 6 }
+                text: Preys on
+              - roll: { min: 7, max: 7 }
+                text: Despises
+              - roll: { min: 8, max: 8 }
+                text: Trades with
+              - roll: { min: 9, max: 9 }
+                text: Actively targets
+              - roll: { min: 10, max: 10 }
+                text: Protected by
+
+
