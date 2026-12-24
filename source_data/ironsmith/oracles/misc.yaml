@@ -257,7 +257,7 @@ oracles:
           url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
           license: "https://creativecommons.org/licenses/by/4.0"
           authors: *a3
-        dice: "1d200"
+        dice: "1d300"
         rows:
           - roll:
               min: 1
@@ -1059,6 +1059,406 @@ oracles:
               min: 200
               max: 200
             text: "Severed finger"
+          - roll:
+              min: 201
+              max: 201
+            text: "Unusually large plant seed"
+          - roll:
+              min: 202
+              max: 202
+            text: "Stone beads"
+          - roll:
+              min: 203
+              max: 203
+            text: "Bear trap"
+          - roll:
+              min: 204
+              max: 204
+            text: "Carved gemstone statue of an animal"
+          - roll:
+              min: 205
+              max: 205
+            text: "Thick staff of bone"
+          - roll:
+              min: 206
+              max: 206
+            text: "Belt buckle"
+          - roll:
+              min: 207
+              max: 207
+            text: "Torn wicker basket"
+          - roll:
+              min: 208
+              max: 208
+            text: "Ingot of gold"
+          - roll:
+              min: 209
+              max: 209
+            text: "Iron mask"
+          - roll:
+              min: 210
+              max: 210
+            text: "Scale of a great beast"
+          - roll:
+              min: 211
+              max: 211
+            text: "Human tooth"
+          - roll:
+              min: 212
+              max: 212
+            text: "Evidence of a horror"
+          - roll:
+              min: 213
+              max: 213
+            text: "Cryptic poem"
+          - roll:
+              min: 214
+              max: 214
+            text: "Bone dice"
+          - roll:
+              min: 215
+              max: 215
+            text: "Iron tongs"
+          - roll:
+              min: 216
+              max: 216
+            text: "Spent torch"
+          - roll:
+              min: 217
+              max: 217
+            text: "Circle of salt"
+          - roll:
+              min: 218
+              max: 218
+            text: "Smooth sling stones"
+          - roll:
+              min: 219
+              max: 219
+            text: "Frayed whip"
+          - roll:
+              min: 220
+              max: 220
+            text: "Thick leather glove"
+          - roll:
+              min: 221
+              max: 221
+            text: "Tinder box"
+          - roll:
+              min: 222
+              max: 222
+            text: "Cracked amulet"
+          - roll:
+              min: 223
+              max: 223
+            text: "Grotesque idol"
+          - roll:
+              min: 224
+              max: 224
+            text: "Two strange cloths sewn together"
+          - roll:
+              min: 225
+              max: 225
+            text: "Horn split in twain"
+          - roll:
+              min: 226
+              max: 226
+            text: "An illegible note"
+          - roll:
+              min: 227
+              max: 227
+            text: "Muddy boot print"
+          - roll:
+              min: 228
+              max: 228
+            text: "Rusty key"
+          - roll:
+              min: 229
+              max: 229
+            text: "Cooked and eaten carcass still on a stick"
+          - roll:
+              min: 230
+              max: 230
+            text: "Scorch mark in unusual place"
+          - roll:
+              min: 231
+              max: 231
+            text: "Fresh picked flower"
+          - roll:
+              min: 232
+              max: 232
+            text: "Discarded earring"
+          - roll:
+              min: 233
+              max: 233
+            text: "Broken lock"
+          - roll:
+              min: 234
+              max: 234
+            text: "Faded drawing"
+          - roll:
+              min: 235
+              max: 235
+            text: "Strange wood carving"
+          - roll:
+              min: 236
+              max: 236
+            text: "Tied shaman feathers"
+          - roll:
+              min: 237
+              max: 237
+            text: "Mended fishing net"
+          - roll:
+              min: 238
+              max: 238
+            text: "Salted or dried provisions"
+          - roll:
+              min: 239
+              max: 239
+            text: "Banner of an unknown clan"
+          - roll:
+              min: 240
+              max: 240
+            text: "Broken horseshoe"
+          - roll:
+              min: 241
+              max: 241
+            text: "Hidden quiver of arrows"
+          - roll:
+              min: 242
+              max: 242
+            text: "Discarded ale horn"
+          - roll:
+              min: 243
+              max: 243
+            text: "Fletching supplies"
+          - roll:
+              min: 244
+              max: 244
+            text: "Cracked hand axe"
+          - roll:
+              min: 245
+              max: 245
+            text: "Whetstone of black iron"
+          - roll:
+              min: 246
+              max: 246
+            text: "Torn tapestry"
+          - roll:
+              min: 247
+              max: 247
+            text: "Box of strange dirt"
+          - roll:
+              min: 248
+              max: 248
+            text: "Weapon cleaning supplies"
+          - roll:
+              min: 249
+              max: 249
+            text: "Cloth stained with dried blood"
+          - roll:
+              min: 250
+              max: 250
+            text: "Burned body"
+          - roll:
+              min: 251
+              max: 251
+            text: "Bag of bones"
+          - roll:
+              min: 252
+              max: 252
+            text: "Iron spike"
+          - roll:
+              min: 253
+              max: 253
+            text: "Small piece of quartz"
+          - roll:
+              min: 254
+              max: 254
+            text: "Sword hilt"
+          - roll:
+              min: 255
+              max: 255
+            text: "Crude map of nearby settlements"
+          - roll:
+              min: 256
+              max: 256
+            text: "Preserved raven wing"
+          - roll:
+              min: 257
+              max: 257
+            text: "Large iron hook"
+          - roll:
+              min: 258
+              max: 258
+            text: "Unusual seashell"
+          - roll:
+              min: 259
+              max: 259
+            text: "Funeral urn"
+          - roll:
+              min: 260
+              max: 260
+            text: "Iron skillet"
+          - roll:
+              min: 261
+              max: 261
+            text: "Split cast iron pot"
+          - roll:
+              min: 262
+              max: 262
+            text: "Observant bird of prey"
+          - roll:
+              min: 263
+              max: 263
+            text: "Shark tooth necklace"
+          - roll:
+              min: 264
+              max: 264
+            text: "Stone basin"
+          - roll:
+              min: 265
+              max: 265
+            text: "Fragments of a cracked egg"
+          - roll:
+              min: 266
+              max: 266
+            text: "Iron door handle"
+          - roll:
+              min: 267
+              max: 267
+            text: "Dagger with a bone hilt"
+          - roll:
+              min: 268
+              max: 268
+            text: "Wood auger"
+          - roll:
+              min: 269
+              max: 269
+            text: "Primitive astrolabe"
+          - roll:
+              min: 270
+              max: 270
+            text: "Statuette that weeps blood"
+          - roll:
+              min: 271
+              max: 271
+            text: "Helmet with broken antlers"
+          - roll:
+              min: 272
+              max: 272
+            text: "Mildewed bedroll"
+          - roll:
+              min: 273
+              max: 273
+            text: "Rudimentary smoking pipe"
+          - roll:
+              min: 274
+              max: 274
+            text: "Sword of unusual design"
+          - roll:
+              min: 275
+              max: 275
+            text: "Bag of spoiled grain"
+          - roll:
+              min: 276
+              max: 276
+            text: "Petrified wood"
+          - roll:
+              min: 277
+              max: 277
+            text: "Worn hand drum"
+          - roll:
+              min: 278
+              max: 278
+            text: "Stacked firewood"
+          - roll:
+              min: 279
+              max: 279
+            text: "Rusted scythe"
+          - roll:
+              min: 280
+              max: 280
+            text: "Single letter scratched in the floor or dirt"
+          - roll:
+              min: 281
+              max: 281
+            text: "Demonic mask"
+          - roll:
+              min: 282
+              max: 282
+            text: "Shrunken head"
+          - roll:
+              min: 283
+              max: 283
+            text: "Jar of sweet sap"
+          - roll:
+              min: 284
+              max: 284
+            text: "Flask of spiced cider"
+          - roll:
+              min: 285
+              max: 285
+            text: "Blocks of wood"
+          - roll:
+              min: 286
+              max: 286
+            text: "Fossil of an ancient creature"
+          - roll:
+              min: 287
+              max: 287
+            text: "Cracked walking stick with sigils"
+          - roll:
+              min: 288
+              max: 288
+            text: "Dirt-encrusted chalice"
+          - roll:
+              min: 289
+              max: 289
+            text: "Obsidian arrow"
+          - roll:
+              min: 290
+              max: 290
+            text: "Discarded pieces of leather armor"
+          - roll:
+              min: 291
+              max: 291
+            text: "Shimmering cloak"
+          - roll:
+              min: 292
+              max: 292
+            text: "Smoldering firepit"
+          - roll:
+              min: 293
+              max: 293
+            text: "Skinning knife"
+          - roll:
+              min: 294
+              max: 294
+            text: "Small, uncut jewel"
+          - roll:
+              min: 295
+              max: 295
+            text: "Decorative egg"
+          - roll:
+              min: 296
+              max: 296
+            text: "Broken leather straps"
+          - roll:
+              min: 297
+              max: 297
+            text: "Key of bone"
+          - roll:
+              min: 298
+              max: 298
+            text: "Straight peen hammer"
+          - roll:
+              min: 299
+              max: 299
+            text: "Large file or chisel"
+          - roll:
+              min: 300
+              max: 300
+            text: "Buried Mace"
       action:
         name: "Action"
         type: "oracle_rollable"
