@@ -8380,7 +8380,7 @@
             {
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.63",
               "roll": {
-                "max": 192,
+                "max": 193,
                 "min": 191
               },
               "text": "Slay a creature"
@@ -8388,8 +8388,8 @@
             {
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.64",
               "roll": {
-                "max": 195,
-                "min": 193
+                "max": 196,
+                "min": 194
               },
               "text": "Bring balance"
             },
@@ -8397,7 +8397,7 @@
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.65",
               "roll": {
                 "max": 200,
-                "min": 196
+                "min": 197
               },
               "text": "Roll twice"
             },
@@ -8644,7 +8644,7 @@
             {
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.96",
               "roll": {
-                "max": 292,
+                "max": 293,
                 "min": 291
               },
               "text": "Find settlement resources"
@@ -8652,8 +8652,8 @@
             {
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.97",
               "roll": {
-                "max": 295,
-                "min": 293
+                "max": 296,
+                "min": 294
               },
               "text": "Seek forgiveness"
             },
@@ -8661,7 +8661,7 @@
               "_id": "oracle_rollable.row:ironsmith/character/character_goal.98",
               "roll": {
                 "max": 300,
-                "min": 296
+                "min": 297
               },
               "text": "Roll twice"
             }
@@ -31251,7 +31251,7 @@
                 "max": 23,
                 "min": 16
               },
-              "text": "Ship"
+              "text": "Ship/Boat"
             },
             {
               "_id": "oracle_rollable.row:ironsmith/places/coastal_waters_location.8",
@@ -36299,7 +36299,7 @@
                 "max": 256,
                 "min": 255
               },
-              "text": "Untrusted criminal seeks redemption"
+              "text": "Untrustworthy criminal seeks redemption"
             },
             {
               "_id": "oracle_rollable.row:ironsmith/places/settlement_trouble.120",

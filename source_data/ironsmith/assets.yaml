@@ -9466,7 +9466,7 @@ oracles:
           - roll:
               min: 16
               max: 23
-            text: "Ship"
+            text: "Ship/Boat"
           - roll:
               min: 24
               max: 30
@@ -11366,7 +11366,7 @@ oracles:
           - roll:
               min: 255
               max: 256
-            text: "Untrusted criminal seeks redemption"
+            text: "Untrustworthy criminal seeks redemption"
           - roll:
               min: 257
               max: 258
@@ -12088,14 +12088,14 @@ oracles:
             text: "Cure disease"
           - roll:
               min: 191
-              max: 192
+              max: 193
             text: "Slay a creature"
           - roll:
-              min: 193
-              max: 195
+              min: 194
+              max: 196
             text: "Bring balance"
           - roll:
-              min: 196
+              min: 197
               max: 200
             text: "Roll twice"
           - roll:
@@ -12220,14 +12220,14 @@ oracles:
             text: "Defeat romantic rival"
           - roll:
               min: 291
-              max: 292
+              max: 293
             text: "Find settlement resources"
           - roll:
-              min: 293
-              max: 295
+              min: 294
+              max: 296
             text: "Seek forgiveness"
           - roll:
-              min: 296
+              min: 297
               max: 300
             text: "Roll twice"
       character_descriptor:
