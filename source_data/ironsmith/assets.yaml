@@ -12,6 +12,8 @@ assets:
   companion:
     name: "Companion Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:classic/companion
     _source:
       title: "Ironsmith"
       date: "2021-10-21"
@@ -132,6 +134,8 @@ assets:
   path:
     name: "Path Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:classic/path
     _source:
       title: "Ironsmith"
       date: "2021-10-21"
@@ -395,6 +399,8 @@ assets:
   combat_talent:
     name: "Combat Talent Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:classic/combat_talent
     _source:
       title: "Ironsmith"
       date: "2021-10-21"
@@ -422,6 +428,8 @@ assets:
   ritual:
     name: "Ritual Assets"
     type: "asset_collection"
+    enhances:
+      - asset_collection:classic/ritual
     _source:
       title: "Ironsmith"
       date: "2021-10-21"

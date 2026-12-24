@@ -702,6 +702,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:classic/combat_talent"
+      ],
       "name": "Combat Talent Assets",
       "type": "asset_collection"
     },
@@ -990,6 +993,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:classic/companion"
+      ],
       "name": "Companion Assets",
       "type": "asset_collection"
     },
@@ -3828,6 +3834,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:classic/path"
+      ],
       "name": "Path Assets",
       "type": "asset_collection"
     },
@@ -4160,6 +4169,9 @@
           "type": "asset"
         }
       },
+      "enhances": [
+        "asset_collection:classic/ritual"
+      ],
       "name": "Ritual Assets",
       "type": "asset_collection"
     },
