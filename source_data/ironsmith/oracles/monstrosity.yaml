@@ -1,0 +1,867 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  monstrosity:
+    name: "Monstrosity Oracles"
+    type: "oracle_collection"
+    enhances:
+      - oracle_collection:delve/monstrosity
+    _source:
+      title: "Ironsmith: Expanded Oracles"
+      date: "2023-05-14"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors:
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      characteristics:
+        name: "Monstrosity Characteristics"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        replaces:
+          - oracle_rollable:delve/monstrosity/characteristics
+        _source:
+          title: "Ironsmith: Expanded Oracles"
+          date: "2023-05-14"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors:
+            - name: "Eric Bright"
+          page: 62
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Extra limbs"
+          - roll:
+              min: 6
+              max: 10
+            text: "Fangs / rows of sharp teeth"
+          - roll:
+              min: 11
+              max: 15
+            text: "Claws / talons"
+          - roll:
+              min: 16
+              max: 20
+            text: "Strange color / markings"
+          - roll:
+              min: 21
+              max: 25
+            text: "Horns / tusks"
+          - roll:
+              min: 26
+              max: 30
+            text: "Oversized mouth"
+          - roll:
+              min: 31
+              max: 35
+            text: "Spikes / spines"
+          - roll:
+              min: 36
+              max: 40
+            text: "Tail"
+          - roll:
+              min: 41
+              max: 45
+            text: "Multi-segmented body"
+          - roll:
+              min: 46
+              max: 50
+            text: "Wings"
+          - roll:
+              min: 51
+              max: 54
+            text: "Stinger / barbs"
+          - roll:
+              min: 55
+              max: 58
+            text: "Many-eyed"
+          - roll:
+              min: 59
+              max: 62
+            text: "Distinctive sound"
+          - roll:
+              min: 63
+              max: 66
+            text: "Tentacles / tendrils"
+          - roll:
+              min: 67
+              max: 69
+            text: "Mandibles / pincers"
+          - roll:
+              min: 70
+              max: 72
+            text: "Luminescent"
+          - roll:
+              min: 73
+              max: 75
+            text: "Antennae / sensory organs"
+          - roll:
+              min: 76
+              max: 78
+            text: "Proboscis / inner jaw"
+          - roll:
+              min: 79
+              max: 81
+            text: "Exoskeleton / shell"
+          - roll:
+              min: 82
+              max: 84
+            text: "Bony protuberances"
+          - roll:
+              min: 85
+              max: 87
+            text: "Corrupted flesh"
+          - roll:
+              min: 88
+              max: 90
+            text: "Semi-transparent"
+          - roll:
+              min: 91
+              max: 93
+            text: "Scarred / injured"
+          - roll:
+              min: 94
+              max: 95
+            text: "Egg sac / carried offspring"
+          - roll:
+              min: 96
+              max: 97
+            text: "Rotting / skeletal"
+          - roll:
+              min: 98
+              max: 98
+            text: "Mummified / desiccated"
+          - roll:
+              min: 99
+              max: 99
+            text: "Multi-headed"
+          - roll:
+              min: 100
+              max: 100
+            text: "Etched with mystic runes"
+          - roll:
+              min: 101
+              max: 105
+            text: "Long-limbed"
+          - roll:
+              min: 106
+              max: 110
+            text: "Oversized mouth"
+          - roll:
+              min: 111
+              max: 115
+            text: "Scaled"
+          - roll:
+              min: 116
+              max: 120
+            text: "Fur / hair / filaments"
+          - roll:
+              min: 121
+              max: 125
+            text: "Feathered"
+          - roll:
+              min: 126
+              max: 130
+            text: "Dripping mucus"
+          - roll:
+              min: 131
+              max: 135
+            text: "Ridges / plates"
+          - roll:
+              min: 136
+              max: 140
+            text: "Elongated neck"
+          - roll:
+              min: 141
+              max: 145
+            text: "Multi-jointed"
+          - roll:
+              min: 146
+              max: 150
+            text: "Bark-like skin"
+          - roll:
+              min: 151
+              max: 154
+            text: "Flabby skin"
+          - roll:
+              min: 155
+              max: 158
+            text: "Compound eyes"
+          - roll:
+              min: 159
+              max: 162
+            text: "Distinctive smell"
+          - roll:
+              min: 163
+              max: 166
+            text: "Dexterous trunk"
+          - roll:
+              min: 167
+              max: 169
+            text: "Faceless / inexpressive"
+          - roll:
+              min: 170
+              max: 172
+            text: "Entangled object"
+          - roll:
+              min: 173
+              max: 175
+            text: "Hooded / crested"
+          - roll:
+              min: 176
+              max: 178
+            text: "Flicking tongue"
+          - roll:
+              min: 179
+              max: 181
+            text: "Ill-proportioned"
+          - roll:
+              min: 182
+              max: 184
+            text: "Oily secretions"
+          - roll:
+              min: 185
+              max: 187
+            text: "Reflective skin"
+          - roll:
+              min: 188
+              max: 190
+            text: "Crystalline"
+          - roll:
+              min: 191
+              max: 193
+            text: "Missing appendage"
+          - roll:
+              min: 194
+              max: 195
+            text: "Visible parasite"
+          - roll:
+              min: 196
+              max: 197
+            text: "Fungal growth"
+          - roll:
+              min: 198
+              max: 198
+            text: "Vaporous"
+          - roll:
+              min: 199
+              max: 199
+            text: "Pseudopods"
+          - roll:
+              min: 200
+              max: 200
+            text: "Embedded weapon"
+          - roll:
+              min: 201
+              max: 205
+            text: "Retractable claws"
+          - roll:
+              min: 206
+              max: 210
+            text: "Pointed beak"
+          - roll:
+              min: 211
+              max: 215
+            text: "Oversized legs"
+          - roll:
+              min: 216
+              max: 220
+            text: "Multiple mouths"
+          - roll:
+              min: 221
+              max: 225
+            text: "Colored plumage"
+          - roll:
+              min: 226
+              max: 230
+            text: "Single, spiraled horn"
+          - roll:
+              min: 231
+              max: 235
+            text: "Wide ears"
+          - roll:
+              min: 236
+              max: 240
+            text: "Antlers"
+          - roll:
+              min: 241
+              max: 245
+            text: "Gaunt / thin"
+          - roll:
+              min: 246
+              max: 250
+            text: "Flightless wings"
+          - roll:
+              min: 251
+              max: 254
+            text: "Rubbery skin"
+          - roll:
+              min: 255
+              max: 258
+            text: "Eye stalks"
+          - roll:
+              min: 259
+              max: 262
+            text: "Sound / speech mimicry"
+          - roll:
+              min: 263
+              max: 266
+            text: "Webbed limbs"
+          - roll:
+              min: 267
+              max: 269
+            text: "Fully rotating head"
+          - roll:
+              min: 270
+              max: 272
+            text: "Iridescent secretions"
+          - roll:
+              min: 273
+              max: 275
+            text: "Headless"
+          - roll:
+              min: 276
+              max: 278
+            text: "Sticky tongue"
+          - roll:
+              min: 279
+              max: 281
+            text: "Carapace"
+          - roll:
+              min: 282
+              max: 284
+            text: "Sharp quills"
+          - roll:
+              min: 285
+              max: 287
+            text: "Vestigial limbs"
+          - roll:
+              min: 288
+              max: 290
+            text: "Mineral / metallic"
+          - roll:
+              min: 291
+              max: 293
+            text: "Unusual blood color"
+          - roll:
+              min: 294
+              max: 295
+            text: "Body pouch"
+          - roll:
+              min: 296
+              max: 297
+            text: "Diseased sores"
+          - roll:
+              min: 298
+              max: 298
+            text: "Ethereal"
+          - roll:
+              min: 299
+              max: 299
+            text: "Detachable limbs"
+          - roll:
+              min: 300
+              max: 300
+            text: "Rider"
+      abilities:
+        name: "Monstrosity Abilities"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        replaces:
+          - oracle_rollable:delve/monstrosity/abilities
+        _source:
+          title: "Ironsmith: Expanded Oracles"
+          date: "2023-05-14"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors:
+            - name: "Eric Bright"
+          page: 64
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 4
+            text: "Keen senses"
+          - roll:
+              min: 5
+              max: 8
+            text: "Intimidating vocalization"
+          - roll:
+              min: 9
+              max: 12
+            text: "Climber"
+          - roll:
+              min: 13
+              max: 16
+            text: "Intelligent"
+          - roll:
+              min: 17
+              max: 20
+            text: "Swift"
+          - roll:
+              min: 21
+              max: 24
+            text: "Powerful bite"
+          - roll:
+              min: 25
+              max: 28
+            text: "Stealthy / ambusher"
+          - roll:
+              min: 29
+              max: 32
+            text: "Horrid visage"
+          - roll:
+              min: 33
+              max: 36
+            text: "Strong"
+          - roll:
+              min: 37
+              max: 40
+            text: "Camouflaged"
+          - roll:
+              min: 41
+              max: 43
+            text: "Flier / glider"
+          - roll:
+              min: 44
+              max: 46
+            text: "Poisonous"
+          - roll:
+              min: 47
+              max: 49
+            text: "Semiaquatic / swimmer"
+          - roll:
+              min: 50
+              max: 52
+            text: "Grappler / entangler"
+          - roll:
+              min: 53
+              max: 55
+            text: "Leaper"
+          - roll:
+              min: 56
+              max: 58
+            text: "Crusher / constrictor"
+          - roll:
+              min: 59
+              max: 61
+            text: "Armored"
+          - roll:
+              min: 62
+              max: 64
+            text: "Burrower"
+          - roll:
+              min: 65
+              max: 67
+            text: "Noxious smell"
+          - roll:
+              min: 68
+              max: 69
+            text: "Trap-setter"
+          - roll:
+              min: 70
+              max: 71
+            text: "Parasitic"
+          - roll:
+              min: 72
+              max: 73
+            text: "Vibration sense"
+          - roll:
+              min: 74
+              max: 75
+            text: "Breath weapon / toxic spew"
+          - roll:
+              min: 76
+              max: 77
+            text: "Mimicry"
+          - roll:
+              min: 78
+              max: 79
+            text: "Shapeshifting"
+          - roll:
+              min: 80
+              max: 81
+            text: "Control lesser creatures"
+          - roll:
+              min: 82
+              max: 83
+            text: "Echolocation"
+          - roll:
+              min: 84
+              max: 85
+            text: "Electric shock"
+          - roll:
+              min: 86
+              max: 87
+            text: "Acidic"
+          - roll:
+              min: 88
+              max: 89
+            text: "Symbiotic"
+          - roll:
+              min: 90
+              max: 91
+            text: "Shoot projectiles"
+          - roll:
+              min: 92
+              max: 92
+            text: "Paralyzing"
+          - roll:
+              min: 93
+              max: 93
+            text: "Immune to iron"
+          - roll:
+              min: 94
+              max: 94
+            text: "Feels no pain"
+          - roll:
+              min: 95
+              max: 95
+            text: "Enact rituals"
+          - roll:
+              min: 96
+              max: 96
+            text: "Create illusions"
+          - roll:
+              min: 97
+              max: 97
+            text: "Mind control / telepathy"
+          - roll:
+              min: 98
+              max: 98
+            text: "Move between realities"
+          - roll:
+              min: 99
+              max: 99
+            text: "Wield weapons"
+          - roll:
+              min: 100
+              max: 100
+            text: "Control elements"
+          - roll:
+              min: 101
+              max: 104
+            text: "Tracker"
+          - roll:
+              min: 105
+              max: 108
+            text: "Ear-piercing shriek"
+          - roll:
+              min: 109
+              max: 112
+            text: "Builder"
+          - roll:
+              min: 113
+              max: 116
+            text: "Pack hunter"
+          - roll:
+              min: 117
+              max: 120
+            text: "Dexterous"
+          - roll:
+              min: 121
+              max: 124
+            text: "Powerful slash"
+          - roll:
+              min: 125
+              max: 128
+            text: "Color changer"
+          - roll:
+              min: 129
+              max: 132
+            text: "Suck blood"
+          - roll:
+              min: 133
+              max: 136
+            text: "Pinning attack"
+          - roll:
+              min: 137
+              max: 140
+            text: "Darkvision"
+          - roll:
+              min: 141
+              max: 143
+            text: "Stone thrower"
+          - roll:
+              min: 144
+              max: 146
+            text: "Corrosive"
+          - roll:
+              min: 147
+              max: 149
+            text: "Water breathing"
+          - roll:
+              min: 150
+              max: 152
+            text: "Tripping attack"
+          - roll:
+              min: 153
+              max: 155
+            text: "Heightened reflexes"
+          - roll:
+              min: 156
+              max: 158
+            text: "Charger"
+          - roll:
+              min: 159
+              max: 161
+            text: "Damage resistance"
+          - roll:
+              min: 162
+              max: 164
+            text: "Pouncer"
+          - roll:
+              min: 165
+              max: 167
+            text: "Absorb sound"
+          - roll:
+              min: 168
+              max: 169
+            text: "Pheromones"
+          - roll:
+              min: 170
+              max: 171
+            text: "Web spinner"
+          - roll:
+              min: 172
+              max: 173
+            text: "Extraordinary balance"
+          - roll:
+              min: 174
+              max: 175
+            text: "Lethargy-inducing gas"
+          - roll:
+              min: 176
+              max: 177
+            text: "Danger sense"
+          - roll:
+              min: 178
+              max: 179
+            text: "Amorphous"
+          - roll:
+              min: 180
+              max: 181
+            text: "Call the pack"
+          - roll:
+              min: 182
+              max: 183
+            text: "Blinding flash"
+          - roll:
+              min: 184
+              max: 185
+            text: "Energy emissions"
+          - roll:
+              min: 186
+              max: 187
+            text: "Fiery"
+          - roll:
+              min: 188
+              max: 189
+            text: "Fear eating"
+          - roll:
+              min: 190
+              max: 191
+            text: "Explosive projectiles"
+          - roll:
+              min: 192
+              max: 192
+            text: "Infectious"
+          - roll:
+              min: 193
+              max: 193
+            text: "Dangerous blood"
+          - roll:
+              min: 194
+              max: 194
+            text: "Regeneration"
+          - roll:
+              min: 195
+              max: 195
+            text: "Levitation"
+          - roll:
+              min: 196
+              max: 196
+            text: "Induces hallucinations"
+          - roll:
+              min: 197
+              max: 197
+            text: "Fear projection"
+          - roll:
+              min: 198
+              max: 198
+            text: "Phase through objects"
+          - roll:
+              min: 199
+              max: 199
+            text: "Use tools"
+          - roll:
+              min: 200
+              max: 200
+            text: "Control darkness"
+          - roll:
+              min: 201
+              max: 204
+            text: "Stalker"
+          - roll:
+              min: 205
+              max: 208
+            text: "Alarm call"
+          - roll:
+              min: 209
+              max: 212
+            text: "Lure / distract"
+          - roll:
+              min: 213
+              max: 216
+            text: "Clever"
+          - roll:
+              min: 217
+              max: 220
+            text: "Gore attack"
+          - roll:
+              min: 221
+              max: 224
+            text: "Powerful bash"
+          - roll:
+              min: 225
+              max: 228
+            text: "Ink cloud"
+          - roll:
+              min: 229
+              max: 232
+            text: "Transformation"
+          - roll:
+              min: 233
+              max: 236
+            text: "Berserker frenzy"
+          - roll:
+              min: 237
+              max: 240
+            text: "Visual displacement"
+          - roll:
+              min: 241
+              max: 243
+            text: "Slider / slick"
+          - roll:
+              min: 244
+              max: 246
+            text: "Noxious cloud / spores"
+          - roll:
+              min: 247
+              max: 249
+            text: "Liquid projectile"
+          - roll:
+              min: 250
+              max: 252
+            text: "Rending attack"
+          - roll:
+              min: 253
+              max: 255
+            text: "Agile"
+          - roll:
+              min: 256
+              max: 258
+            text: "Trampler"
+          - roll:
+              min: 259
+              max: 261
+            text: "Shifting armor plates"
+          - roll:
+              min: 262
+              max: 264
+            text: "Tunneler"
+          - roll:
+              min: 265
+              max: 267
+            text: "Absorb light"
+          - roll:
+              min: 268
+              max: 269
+            text: "Escape artist"
+          - roll:
+              min: 270
+              max: 271
+            text: "Exceptional reach"
+          - roll:
+              min: 272
+              max: 273
+            text: "Movement detection"
+          - roll:
+              min: 274
+              max: 275
+            text: "Stunning attack"
+          - roll:
+              min: 276
+              max: 277
+            text: "Sound projection"
+          - roll:
+              min: 278
+              max: 279
+            text: "Rapid growth"
+          - roll:
+              min: 280
+              max: 281
+            text: "Hypnotic"
+          - roll:
+              min: 282
+              max: 283
+            text: "Blind sight"
+          - roll:
+              min: 284
+              max: 285
+            text: "Elemental resistance"
+          - roll:
+              min: 286
+              max: 287
+            text: "Icy"
+          - roll:
+              min: 288
+              max: 289
+            text: "Release swarm"
+          - roll:
+              min: 290
+              max: 291
+            text: "Control plants"
+          - roll:
+              min: 292
+              max: 292
+            text: "Drain energy"
+          - roll:
+              min: 293
+              max: 293
+            text: "Invisibility"
+          - roll:
+              min: 294
+              max: 294
+            text: "Rapid healing"
+          - roll:
+              min: 295
+              max: 295
+            text: "Animates the dead"
+          - roll:
+              min: 296
+              max: 296
+            text: "Give compulsion"
+          - roll:
+              min: 297
+              max: 297
+            text: "Hive mind"
+          - roll:
+              min: 298
+              max: 298
+            text: "Shadow walk"
+          - roll:
+              min: 299
+              max: 299
+            text: "Implants young / eggs"
+          - roll:
+              min: 300
+              max: 300
+            text: "Elemental aura"
