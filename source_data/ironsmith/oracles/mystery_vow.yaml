@@ -1,0 +1,341 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  mystery_vow:
+    name: "Mystery Vow Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      mystery_vow_premise:
+        name: "Mystery Vow: Premise"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Find out who the killer is before they strike again."
+          - roll:
+              min: 2
+              max: 2
+            text: "Find out who stole the valuable relic and return it."
+          - roll:
+              min: 3
+              max: 3
+            text: "Find out who is blackmailing a prominent citizen and set it right."
+          - roll:
+              min: 4
+              max: 4
+            text: "Find out who is supplying the enemy with weapons or information and put it to an end."
+          - roll:
+              min: 5
+              max: 5
+            text: "Find out who set a curse upon the settlement and reverse it."
+          - roll:
+              min: 6
+              max: 6
+            text: "Find out why a settlement or building was destroyed or abandoned and make sure it won't happen again."
+      mystery_vow_clue_relates_to:
+        name: "Mystery Vow: Clue Relates To"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 2
+            text: "Who committed the crime"
+          - roll:
+              min: 3
+              max: 4
+            text: "Why it was committed"
+          - roll:
+              min: 5
+              max: 6
+            text: "Culprit’s past location"
+      mystery_vow_who_committed_the_crime:
+        name: "Mystery Vow: Who Committed the Crime"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Ally or rival from your past"
+          - roll:
+              min: 2
+              max: 2
+            text: "Firstborn"
+          - roll:
+              min: 3
+              max: 3
+            text: "Beast or Horror"
+          - roll:
+              min: 4
+              max: 4
+            text: "Mystic or Zealot"
+          - roll:
+              min: 5
+              max: 5
+            text: "Warrior or Hunter"
+          - roll:
+              min: 6
+              max: 6
+            text: "Craftsman or Civilian"
+      mystery_vow_why_the_crime_was_committed:
+        name: "Mystery Vow: Why the Crime was Committed"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Pride"
+          - roll:
+              min: 2
+              max: 2
+            text: "Greed"
+          - roll:
+              min: 3
+              max: 3
+            text: "Lust"
+          - roll:
+              min: 4
+              max: 4
+            text: "Envy"
+          - roll:
+              min: 5
+              max: 5
+            text: "Wrath"
+          - roll:
+              min: 6
+              max: 6
+            text: "Accidental"
+      mystery_vow_culprit_s_past_location:
+        name: "Mystery Vow: Culprit's Past Location"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Crafter’s or smith’s"
+          - roll:
+              min: 2
+              max: 2
+            text: "Thick forest"
+          - roll:
+              min: 3
+              max: 3
+            text: "Sea or ship"
+          - roll:
+              min: 4
+              max: 4
+            text: "Another settlement"
+          - roll:
+              min: 5
+              max: 5
+            text: "A site of power"
+          - roll:
+              min: 6
+              max: 6
+            text: "Place significant to your past"
+      mystery_vow_npc_info_type:
+        name: "Mystery Vow: NPC Info Type"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "The location of"
+          - roll:
+              min: 2
+              max: 2
+            text: "A suspicious aspect in the appearance of"
+          - roll:
+              min: 3
+              max: 3
+            text: "A suspicious change in"
+          - roll:
+              min: 4
+              max: 4
+            text: "An odd connection between a PC and"
+          - roll:
+              min: 5
+              max: 5
+            text: "An odd connection between an NPC and"
+          - roll:
+              min: 6
+              max: 6
+            text: "A local legend or gossip about"
+          - roll:
+              min: 7
+              max: 7
+            text: "A prior altercation involving"
+          - roll:
+              min: 8
+              max: 8
+            text: "A recent emotional or material loss involving"
+          - roll:
+              min: 9
+              max: 9
+            text: "A recent change in power or authority involving"
+          - roll:
+              min: 10
+              max: 10
+            text: "A damaging secret involving"
+      mystery_vow_npc_info_topic:
+        name: "Mystery Vow: NPC Info Topic"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "A primary suspect"
+          - roll:
+              min: 2
+              max: 2
+            text: "A tool used in the crime"
+          - roll:
+              min: 3
+              max: 3
+            text: "A known physical clue"
+          - roll:
+              min: 4
+              max: 4
+            text: "An undiscovered physical clue"
+          - roll:
+              min: 5
+              max: 5
+            text: "A previously unknown locaiton of significance"
+          - roll:
+              min: 6
+              max: 6
+            text: "A relative of a primary victim"
+          - roll:
+              min: 7
+              max: 7
+            text: "A secondary threat"
+          - roll:
+              min: 8
+              max: 8
+            text: "A recently missing item"
+          - roll:
+              min: 9
+              max: 9
+            text: "A site or relic of power"
+          - roll:
+              min: 10
+              max: 10
+            text: "A local leader"
+      mystery_vow_obstacle:
+        name: "Mystery Vow: Obstacle"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 10
+            text: "Evidence has been destroyed.  Who or what destroyed this evidence and why would they support the criminal?"
+          - roll:
+              min: 11
+              max: 20
+            text: "A person with information is unwilling to share it with you.  What task must you complete to earn their trust or pay for the information?"
+          - roll:
+              min: 21
+              max: 30
+            text: "You find out that you don't have the permission, standing, or power to go someplace you need to investigate.  How can you show that you are worthy to access such a location?"
+          - roll:
+              min: 31
+              max: 40
+            text: "The pressure mounts as the evidence you just uncovered shows that the mystery must be solved soon lest an irrevocable change or evil deed make the investigation moot.  What is the impending event?"
+          - roll:
+              min: 41
+              max: 50
+            text: "The questions you ask or places that you go are considered taboo.  How can you get the information you need without offending people?"
+          - roll:
+              min: 51
+              max: 60
+            text: "The criminal is being harbored by some faction or group.  What is this group's connection to your past that will make them difficult to deal with?"
+          - roll:
+              min: 61
+              max: 70
+            text: "You find out that if the criminal is caught, an innocent person will likely suffer.  How is this innocent entangled in the mystery?"
+          - roll:
+              min: 71
+              max: 80
+            text: "A suspect sent someone or something to stop you from investigating any further.  What is this opposing force, and how far are they willing to go to stop you?"
+          - roll:
+              min: 81
+              max: 90
+            text: "A conflict from your past has arisen at just the wrong time.  What was that conflict, and how is it now impeding your progress?"
+          - roll:
+              min: 91
+              max: 100
+            text: "You find evidence that a primary suspect is actually innocent, and now they see it as a point of honor to oppose you.  Despite their innocence, what special information do they hold? "

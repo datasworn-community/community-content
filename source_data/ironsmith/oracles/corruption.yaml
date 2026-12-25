@@ -1,0 +1,605 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  corruption:
+    name: "Corruption Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      type_of_evidence_of_corruption:
+        name: "Type of Evidence of Corruption"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Quirk"
+          - roll:
+              min: 2
+              max: 2
+            text: "Fear"
+          - roll:
+              min: 3
+              max: 3
+            text: "Compulsion"
+          - roll:
+              min: 4
+              max: 4
+            text: "Physical Signs"
+          - roll:
+              min: 5
+              max: 5
+            text: "Supernatural Signs"
+          - roll:
+              min: 6
+              max: 6
+            text: "Typical NPC Reaction"
+      quirk_corruption:
+        name: "Quirk (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Nervous eye twitch or head tilt"
+          - roll:
+              min: 6
+              max: 10
+            text: "Constant cough or throat-clearing"
+          - roll:
+              min: 11
+              max: 15
+            text: "Unquenchable thirst or insatiable hunger"
+          - roll:
+              min: 16
+              max: 20
+            text: "Sniffs people or objects before interacting with them"
+          - roll:
+              min: 21
+              max: 25
+            text: "Only drinks from a single personal ale horn or water skin"
+          - roll:
+              min: 26
+              max: 30
+            text: "Rolls two or three iron stones around in one hand"
+          - roll:
+              min: 31
+              max: 35
+            text: "Never removes their helmet and face plate"
+          - roll:
+              min: 36
+              max: 40
+            text: "Only eats meat from an animal they have personally killed"
+          - roll:
+              min: 41
+              max: 45
+            text: "Refrains from touching others and shirks away from touch"
+          - roll:
+              min: 46
+              max: 50
+            text: "Constantly rubs hands as if wiping off blood"
+          - roll:
+              min: 51
+              max: 55
+            text: "Scratches head or pulls on hair often"
+          - roll:
+              min: 56
+              max: 60
+            text: "Readjusts armor buckles or weapon belt frequently"
+          - roll:
+              min: 61
+              max: 65
+            text: "Constantly looking over their shoulder as if being followed"
+          - roll:
+              min: 66
+              max: 70
+            text: "Always takes a deep breath and pauses before speaking as if straining to speak plainly"
+          - roll:
+              min: 71
+              max: 75
+            text: "Cleans weapons meticulously and often"
+          - roll:
+              min: 76
+              max: 80
+            text: "Squints and smiles oddly when talking"
+          - roll:
+              min: 81
+              max: 85
+            text: "Cannot look another person in the eye"
+          - roll:
+              min: 86
+              max: 90
+            text: "Does not laugh at jokes or even understand humor"
+          - roll:
+              min: 91
+              max: 95
+            text: "Breathes heavily and rubs their chest as if a weight is pressing down on them"
+          - roll:
+              min: 96
+              max: 100
+            text: "Plays with a dagger or arrow head when speaking"
+      fear_corruption:
+        name: "Fear (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Total darkness"
+          - roll:
+              min: 6
+              max: 10
+            text: "Bright lights"
+          - roll:
+              min: 11
+              max: 15
+            text: "Being alone"
+          - roll:
+              min: 16
+              max: 20
+            text: "Being in a crowd or large group of people"
+          - roll:
+              min: 21
+              max: 25
+            text: "Large, open spaces"
+          - roll:
+              min: 26
+              max: 30
+            text: "Small, enclosed spaces"
+          - roll:
+              min: 31
+              max: 35
+            text: "Insects with exoskeletons"
+          - roll:
+              min: 36
+              max: 40
+            text: "Heights"
+          - roll:
+              min: 41
+              max: 45
+            text: "Specific animal or beast"
+          - roll:
+              min: 46
+              max: 50
+            text: "Specific horror"
+          - roll:
+              min: 51
+              max: 55
+            text: "Fire"
+          - roll:
+              min: 56
+              max: 60
+            text: "Blood and severe wounds"
+          - roll:
+              min: 61
+              max: 65
+            text: "Storms, particularly with thunder and lightning"
+          - roll:
+              min: 66
+              max: 70
+            text: "Water, particularly deep and murky pools"
+          - roll:
+              min: 71
+              max: 75
+            text: "The opposite or a different gender"
+          - roll:
+              min: 76
+              max: 80
+            text: "Dead bodies"
+          - roll:
+              min: 81
+              max: 85
+            text: "Boats"
+          - roll:
+              min: 86
+              max: 90
+            text: "Flowing water, particularly swift rivers or rapids"
+          - roll:
+              min: 91
+              max: 95
+            text: "Precipitation, particularly torrential rains or sleet"
+          - roll:
+              min: 96
+              max: 100
+            text: "Disease"
+      compulsion_corruption:
+        name: "Compulsion (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Taps iron three times when expressing a hope or desire"
+          - roll:
+              min: 6
+              max: 10
+            text: "Performs weapon flourish or routine before every battle"
+          - roll:
+              min: 11
+              max: 15
+            text: "Lies about small and inconsequential things"
+          - roll:
+              min: 16
+              max: 20
+            text: "Must have an open flame of some kind nearby"
+          - roll:
+              min: 21
+              max: 25
+            text: "Steals small objects"
+          - roll:
+              min: 26
+              max: 30
+            text: "Sprinkles salt at entrances"
+          - roll:
+              min: 31
+              max: 35
+            text: "Chants prayers throughout a meal"
+          - roll:
+              min: 36
+              max: 40
+            text: "Cuts patterns into their own skin"
+          - roll:
+              min: 41
+              max: 45
+            text: "Draws sigils of an unknown origin on flat surfaces"
+          - roll:
+              min: 46
+              max: 50
+            text: "Scrubs skin at an old wound site"
+          - roll:
+              min: 51
+              max: 55
+            text: "Sets fires"
+          - roll:
+              min: 56
+              max: 60
+            text: "Rolls bones with fate runes on them before making decisions"
+          - roll:
+              min: 61
+              max: 65
+            text: "Pours out containers of liquid if left unattended"
+          - roll:
+              min: 66
+              max: 70
+            text: "Pulls out their own hair"
+          - roll:
+              min: 71
+              max: 75
+            text: "Bites nails or skin to the point of self-harm"
+          - roll:
+              min: 76
+              max: 80
+            text: "Self-flagellation for discovered sins"
+          - roll:
+              min: 81
+              max: 85
+            text: "Blurts out stream of consciousness thoughts"
+          - roll:
+              min: 86
+              max: 90
+            text: "Washes, shaves, or cleans to the point of self-harm"
+          - roll:
+              min: 91
+              max: 95
+            text: "Performs ritualistic prayer over every dead animal body"
+          - roll:
+              min: 96
+              max: 100
+            text: "Repeating minor actions a specific number of times"
+      physical_sign_corruption:
+        name: "Physical Sign (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Streak of odd color in their hair"
+          - roll:
+              min: 6
+              max: 10
+            text: "Scars that form an odd shape or pattern"
+          - roll:
+              min: 11
+              max: 15
+            text: "Birthmark that resembles an evil symbol"
+          - roll:
+              min: 16
+              max: 20
+            text: "Strange burn mark"
+          - roll:
+              min: 21
+              max: 25
+            text: "Pock marks in a disquieting configuration"
+          - roll:
+              min: 26
+              max: 30
+            text: "Total loss of hair"
+          - roll:
+              min: 31
+              max: 35
+            text: "Skin of an unnatural color as if dyed or tattooed"
+          - roll:
+              min: 36
+              max: 40
+            text: "Fully white eyes that lack an iris or pupil"
+          - roll:
+              min: 41
+              max: 45
+            text: "Sharper and more pronounced teeth"
+          - roll:
+              min: 46
+              max: 50
+            text: "Skin drained of color"
+          - roll:
+              min: 51
+              max: 55
+            text: "Wounds that fester and won’t heal"
+          - roll:
+              min: 56
+              max: 60
+            text: "Persistent fever, nausea and sweats"
+          - roll:
+              min: 61
+              max: 65
+            text: "Disproportionate body part (much stronger sword arm, etc.)"
+          - roll:
+              min: 66
+              max: 70
+            text: "Skin unnaturally hot or cold to the touch"
+          - roll:
+              min: 71
+              max: 75
+            text: "Eyes permanently closed yet still seeing"
+          - roll:
+              min: 76
+              max: 80
+            text: "Sudden change in height, stature, or body composition"
+          - roll:
+              min: 81
+              max: 85
+            text: "Mouth much wider than usual"
+          - roll:
+              min: 86
+              max: 90
+            text: "Joints that bend further than normally possible"
+          - roll:
+              min: 91
+              max: 95
+            text: "Inability to use a body part except at certain times"
+          - roll:
+              min: 96
+              max: 100
+            text: "Sleeping with eyes open"
+      supernatural_sign_corruption:
+        name: "Supernatural Sign (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Shadow that wavers as if in a haze of heat"
+          - roll:
+              min: 6
+              max: 10
+            text: "Shadow that moves independent of a light source"
+          - roll:
+              min: 11
+              max: 15
+            text: "Shadow that appears to be of a different creature"
+          - roll:
+              min: 16
+              max: 20
+            text: "Small horns on the head"
+          - roll:
+              min: 21
+              max: 25
+            text: "Elongated fingers or claws of a beast"
+          - roll:
+              min: 26
+              max: 30
+            text: "Bioluminescent portion of the body"
+          - roll:
+              min: 31
+              max: 35
+            text: "Gains a monster characteristic (see Delve)"
+          - roll:
+              min: 36
+              max: 40
+            text: "Gains a monster ability (see Delve)"
+          - roll:
+              min: 41
+              max: 45
+            text: "Hair and clothes are suspended in the air as if in water"
+          - roll:
+              min: 46
+              max: 50
+            text: "Glowing sigil or glyph on the body"
+          - roll:
+              min: 51
+              max: 55
+            text: "Flames and smokes always bends towards them"
+          - roll:
+              min: 56
+              max: 60
+            text: "Steam or smoke rises from their footsteps"
+          - roll:
+              min: 61
+              max: 65
+            text: "A ghostly visage transposed over their face"
+          - roll:
+              min: 66
+              max: 70
+            text: "Translucent skin"
+          - roll:
+              min: 71
+              max: 75
+            text: "Glowing red eyes"
+          - roll:
+              min: 76
+              max: 80
+            text: "Snake, tentacle or vine-like hair"
+          - roll:
+              min: 81
+              max: 85
+            text: "Flames leap higher when close to their skin"
+          - roll:
+              min: 86
+              max: 90
+            text: "Small bone spurs or protrusions"
+          - roll:
+              min: 91
+              max: 95
+            text: "Tail"
+          - roll:
+              min: 96
+              max: 100
+            text: "Covered in animal fur"
+      typical_npc_reaction_corruption:
+        name: "Typical NPC Reaction (Corruption)"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Pity"
+          - roll:
+              min: 6
+              max: 10
+            text: "Revulsion"
+          - roll:
+              min: 11
+              max: 15
+            text: "Ever-increasing fear"
+          - roll:
+              min: 16
+              max: 20
+            text: "Bubbling and building anger"
+          - roll:
+              min: 21
+              max: 25
+            text: "Outright and undeserved hatred"
+          - roll:
+              min: 26
+              max: 30
+            text: "Annoyance or dismissiveness"
+          - roll:
+              min: 31
+              max: 35
+            text: "Nervousness or anxiety"
+          - roll:
+              min: 36
+              max: 40
+            text: "Disdain and scorn"
+          - roll:
+              min: 41
+              max: 45
+            text: "Suspicion and doubt"
+          - roll:
+              min: 46
+              max: 50
+            text: "Involuntary prophesying"
+          - roll:
+              min: 51
+              max: 55
+            text: "Overwhelming sorrow or grief"
+          - roll:
+              min: 56
+              max: 60
+            text: "Intermittent bouts of panic"
+          - roll:
+              min: 61
+              max: 65
+            text: "Guilt and remorse accompanied by a need to confess"
+          - roll:
+              min: 66
+              max: 70
+            text: "Hopelessness and despair"
+          - roll:
+              min: 71
+              max: 75
+            text: "Apathy and unresponsiveness"
+          - roll:
+              min: 76
+              max: 80
+            text: "Defensiveness"
+          - roll:
+              min: 81
+              max: 85
+            text: "Confusion"
+          - roll:
+              min: 86
+              max: 90
+            text: "Misunderstanding or misinterpreting"
+          - roll:
+              min: 91
+              max: 95
+            text: "Obfuscation"
+          - roll:
+              min: 96
+              max: 100
+            text: "Aggressiveness and contrariness"

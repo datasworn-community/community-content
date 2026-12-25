@@ -1,0 +1,541 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  quests:
+    name: "Quest Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      fantasy_quest_archetype:
+        name: "Fantasy Quest: Archetype"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Attack the target"
+          - roll:
+              min: 2
+              max: 2
+            text: "Broker the peace"
+          - roll:
+              min: 3
+              max: 3
+            text: "Cure the plague"
+          - roll:
+              min: 4
+              max: 4
+            text: "Defend the people"
+          - roll:
+              min: 5
+              max: 5
+            text: "Deliver justice"
+          - roll:
+              min: 6
+              max: 6
+            text: "Expand the influence"
+          - roll:
+              min: 7
+              max: 7
+            text: "Lead the rebellion"
+          - roll:
+              min: 8
+              max: 8
+            text: "Recover the treasure"
+          - roll:
+              min: 9
+              max: 9
+            text: "Rescue the innocent"
+          - roll:
+              min: 10
+              max: 10
+            text: "Slay the beast"
+      fantasy_quest_modifier:
+        name: "Fantasy Quest: Modifier"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Agonizing"
+          - roll:
+              min: 2
+              max: 2
+            text: "Arcane"
+          - roll:
+              min: 3
+              max: 3
+            text: "Chilling"
+          - roll:
+              min: 4
+              max: 4
+            text: "Condemned"
+          - roll:
+              min: 5
+              max: 5
+            text: "Dire"
+          - roll:
+              min: 6
+              max: 6
+            text: "Innocent"
+          - roll:
+              min: 7
+              max: 7
+            text: "Mistaken"
+          - roll:
+              min: 8
+              max: 8
+            text: "Misunderstood"
+          - roll:
+              min: 9
+              max: 9
+            text: "Shadowy"
+          - roll:
+              min: 10
+              max: 10
+            text: "Vindictive"
+      grim_quest_quest:
+        name: "Grim Quest: Quest"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Aid those who are suffering"
+          - roll:
+              min: 2
+              max: 2
+            text: "Atone for wrongs committed"
+          - roll:
+              min: 3
+              max: 3
+            text: "Avenge those who were wronged"
+          - roll:
+              min: 4
+              max: 4
+            text: "Battle the devouring darkness"
+          - roll:
+              min: 5
+              max: 5
+            text: "Defend those who are weak"
+          - roll:
+              min: 6
+              max: 6
+            text: "Dismantle that which empowers evil"
+          - roll:
+              min: 7
+              max: 7
+            text: "Preserve that which provides succor"
+          - roll:
+              min: 8
+              max: 8
+            text: "Rebel against those who oppress"
+          - roll:
+              min: 9
+              max: 9
+            text: "Recover that which was lost"
+          - roll:
+              min: 10
+              max: 10
+            text: "Rescue the innocent in distress"
+      grim_quest_burden:
+        name: "Grim Quest: Burden"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Debilitating curse"
+          - roll:
+              min: 2
+              max: 2
+            text: "Profound injury"
+          - roll:
+              min: 3
+              max: 3
+            text: "Barren resources"
+          - roll:
+              min: 4
+              max: 4
+            text: "Stunning betrayal"
+          - roll:
+              min: 5
+              max: 5
+            text: "Hidden knowledge"
+          - roll:
+              min: 6
+              max: 6
+            text: "Tormenting vision"
+          - roll:
+              min: 7
+              max: 7
+            text: "Crippling vice"
+          - roll:
+              min: 8
+              max: 8
+            text: "Crushing debt"
+          - roll:
+              min: 9
+              max: 9
+            text: "Shameful event"
+          - roll:
+              min: 10
+              max: 10
+            text: "Heartbreaking loss"
+      virtue_challenge_quest_loss:
+        name: "Virtue Challenge Quest: Loss"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Community"
+          - roll:
+              min: 2
+              max: 2
+            text: "Freedom"
+          - roll:
+              min: 3
+              max: 3
+            text: "Love"
+          - roll:
+              min: 4
+              max: 4
+            text: "Order"
+          - roll:
+              min: 5
+              max: 5
+            text: "Power"
+          - roll:
+              min: 6
+              max: 6
+            text: "Purpose"
+          - roll:
+              min: 7
+              max: 7
+            text: "Security"
+          - roll:
+              min: 8
+              max: 8
+            text: "Shelter"
+          - roll:
+              min: 9
+              max: 9
+            text: "Sustenance"
+          - roll:
+              min: 10
+              max: 10
+            text: "Trust"
+      virtue_challenge_quest_virtue:
+        name: "Virtue Challenge Quest: Virtue"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Courage"
+          - roll:
+              min: 2
+              max: 2
+            text: "Diligence"
+          - roll:
+              min: 3
+              max: 3
+            text: "Discipline"
+          - roll:
+              min: 4
+              max: 4
+            text: "Honor"
+          - roll:
+              min: 5
+              max: 5
+            text: "Hospitality"
+          - roll:
+              min: 6
+              max: 6
+            text: "Justice"
+          - roll:
+              min: 7
+              max: 7
+            text: "Loyalty"
+          - roll:
+              min: 8
+              max: 8
+            text: "Perseverance"
+          - roll:
+              min: 9
+              max: 9
+            text: "Self-Reliance"
+          - roll:
+              min: 10
+              max: 10
+            text: "Truth"
+      alternate_fantasy_quests:
+        name: "Alternate Fantasy Quests"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 2
+            text: "Destroy a small shrine to an evil entity."
+          - roll:
+              min: 3
+              max: 5
+            text: "Destroy a watch tower the raiders use."
+          - roll:
+              min: 6
+              max: 8
+            text: "Destroy a bandit encampment."
+          - roll:
+              min: 9
+              max: 9
+            text: "Destroy the raider's fortified stronghold."
+          - roll:
+              min: 10
+              max: 10
+            text: "Destroy the source of malevolent magic."
+          - roll:
+              min: 11
+              max: 12
+            text: "Settle a blood feud between families."
+          - roll:
+              min: 13
+              max: 15
+            text: "Stop the skirmishes between two hostile settlements."
+          - roll:
+              min: 16
+              max: 18
+            text: "Unite the three clans of the valley."
+          - roll:
+              min: 19
+              max: 19
+            text: "Establish peace with the elves."
+          - roll:
+              min: 20
+              max: 20
+            text: "Make peace with a violent second wave of Old World refugees."
+          - roll:
+              min: 21
+              max: 22
+            text: "Gather a medicinal herb."
+          - roll:
+              min: 23
+              max: 25
+            text: "Gather several herbs and find the alchemist."
+          - roll:
+              min: 26
+              max: 28
+            text: "Gather components and complete a mystic ritual of cleansing."
+          - roll:
+              min: 29
+              max: 29
+            text: "Find the nature and cure for a mystic plague."
+          - roll:
+              min: 30
+              max: 30
+            text: "Find the nature and cure for a powerful curse."
+          - roll:
+              min: 31
+              max: 32
+            text: "Defend the elder's honor."
+          - roll:
+              min: 33
+              max: 35
+            text: "Defend the settlement from a band of raiders."
+          - roll:
+              min: 36
+              max: 38
+            text: "Defend the settlement from a besieging war band."
+          - roll:
+              min: 39
+              max: 39
+            text: "Defend the region from the expansion of varou territory."
+          - roll:
+              min: 40
+              max: 40
+            text: "Defend the Ironlands from the unending horde of horrors from the Shattered Wastes."
+          - roll:
+              min: 41
+              max: 42
+            text: "Catch a bothersome thief."
+          - roll:
+              min: 43
+              max: 45
+            text: "Catch a fleeing murderer."
+          - roll:
+              min: 46
+              max: 48
+            text: "Catch a skilled assassin."
+          - roll:
+              min: 49
+              max: 49
+            text: "Catch the leader of a slave trade."
+          - roll:
+              min: 50
+              max: 50
+            text: "Catch the mystic who unleashed the Thanosian Plague."
+          - roll:
+              min: 51
+              max: 52
+            text: "Escort an emissary of peace."
+          - roll:
+              min: 53
+              max: 55
+            text: "Establish a watch tower on a border."
+          - roll:
+              min: 56
+              max: 58
+            text: "Establish safe routes for local trade."
+          - roll:
+              min: 59
+              max: 59
+            text: "Gather skilled artisans and warriors to become a cultural hub of the region."
+          - roll:
+              min: 60
+              max: 60
+            text: "Establish one overseer to rule them all."
+          - roll:
+              min: 61
+              max: 62
+            text: "Help a family reclaim confiscated land."
+          - roll:
+              min: 63
+              max: 65
+            text: "Assist an ally in becoming overseer at the upcoming conclave."
+          - roll:
+              min: 66
+              max: 68
+            text: "Overthrow a brutal overseer."
+          - roll:
+              min: 69
+              max: 69
+            text: "Free the people of the dogma enforced by the iron priests."
+          - roll:
+              min: 70
+              max: 70
+            text: "Reclaim independence for the Ironlands from their firstborn oppressors."
+          - roll:
+              min: 71
+              max: 72
+            text: "Find the lost livestock."
+          - roll:
+              min: 73
+              max: 75
+            text: "Recover a family heirloom from the battlefield."
+          - roll:
+              min: 76
+              max: 78
+            text: "Recover the armor forged by your ancestors."
+          - roll:
+              min: 79
+              max: 79
+            text: "Find and repair an ancient weapon of tremendous power."
+          - roll:
+              min: 80
+              max: 80
+            text: "Gather the full regalia of the last king of the Old World."
+          - roll:
+              min: 81
+              max: 82
+            text: "Rescue a lost child."
+          - roll:
+              min: 83
+              max: 85
+            text: "Rescue a lost and imperiled huntsman."
+          - roll:
+              min: 86
+              max: 88
+            text: "Rescue an overseer taken hostage."
+          - roll:
+              min: 89
+              max: 89
+            text: "Rescue the druid imprisoned by the firstborn."
+          - roll:
+              min: 90
+              max: 90
+            text: "Free the spirit of your parent being tormented in the afterlife."
+          - roll:
+              min: 91
+              max: 92
+            text: "Slay an attacking animal."
+          - roll:
+              min: 93
+              max: 95
+            text: "Drive off a terrorizing horror."
+          - roll:
+              min: 96
+              max: 98
+            text: "Slay the maddened elder beast."
+          - roll:
+              min: 99
+              max: 99
+            text: "Slay a ravaging primordial."
+          - roll:
+              min: 100
+              max: 100
+            text: "Slay Ormsliki the king of wyverns."
