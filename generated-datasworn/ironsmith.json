@@ -4870,7 +4870,7 @@
   "date": "2021-10-21",
   "delve_sites": {},
   "expansion_dependencies": {
-    "required": [
+    "optional": [
       "delve"
     ]
   },

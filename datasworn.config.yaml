@@ -42,6 +42,7 @@ packages:
     license: "CC-BY-4.0"
     dependencies:
       - classic
+    optionalDependencies:
       - delve
     publishDependencies:
       - id: classic

@@ -34,7 +34,9 @@
       "description": "Datasworn JSON data for Ironsmith, a Classic Ironsworn expansion by Eric Bright.",
       "license": "CC-BY-4.0",
       "dependencies": [
-        "classic",
+        "classic"
+      ],
+      "optionalDependencies": [
         "delve"
       ]
     },
