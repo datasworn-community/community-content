@@ -1,0 +1,1005 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  monster_hunting:
+    name: "Monster Hunting Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      monster_hunting_what_the_monster_did:
+        name: "Monster Hunting: What the Monster Did"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Killed people"
+          - roll:
+              min: 2
+              max: 2
+            text: "Injured people"
+          - roll:
+              min: 3
+              max: 3
+            text: "Captured people"
+          - roll:
+              min: 4
+              max: 4
+            text: "Attacked livestock"
+          - roll:
+              min: 5
+              max: 5
+            text: "Driven off game"
+          - roll:
+              min: 6
+              max: 6
+            text: "Damaged structures"
+          - roll:
+              min: 7
+              max: 7
+            text: "Damaged crops"
+          - roll:
+              min: 8
+              max: 8
+            text: "Caused disease or blight"
+          - roll:
+              min: 9
+              max: 9
+            text: "Destroyed needed supplies"
+          - roll:
+              min: 10
+              max: 10
+            text: "Brought a mystical malady or curse upon the community"
+      monster_hunting_how_people_tried_to_stop_it:
+        name: "Monster Hunting: How People Tried to Stop It"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Hunting party"
+          - roll:
+              min: 2
+              max: 2
+            text: "Setting traps"
+          - roll:
+              min: 3
+              max: 3
+            text: "Luring it away"
+          - roll:
+              min: 4
+              max: 4
+            text: "Scaring it off"
+          - roll:
+              min: 5
+              max: 5
+            text: "Destroying its nest or lair"
+          - roll:
+              min: 6
+              max: 6
+            text: "Poisoning its food"
+          - roll:
+              min: 7
+              max: 7
+            text: "Destroying its food supply"
+          - roll:
+              min: 8
+              max: 8
+            text: "Defensive fortifications"
+          - roll:
+              min: 9
+              max: 9
+            text: "Posting guards or patrols"
+          - roll:
+              min: 10
+              max: 10
+            text: "Mystic wards or rituals"
+      monster_hunting_dominant_attitude_of_the_people:
+        name: "Monster Hunting: Dominant Attitude of the People"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Frightened to inaction"
+          - roll:
+              min: 2
+              max: 2
+            text: "Helpless or giving up"
+          - roll:
+              min: 3
+              max: 3
+            text: "Panicked or reckless"
+          - roll:
+              min: 4
+              max: 4
+            text: "Dismayed at the losses"
+          - roll:
+              min: 5
+              max: 5
+            text: "Disgusted by the monster or ignoring it"
+          - roll:
+              min: 6
+              max: 6
+            text: "Enraged or aggressive"
+      monster_hunting_likelihood_of_correct_size:
+        name: "Monster Hunting: Likelihood of Correct Size"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Likely"
+          - roll:
+              min: 2
+              max: 2
+            text: "Likely"
+          - roll:
+              min: 3
+              max: 3
+            text: "Almost certain"
+          - roll:
+              min: 4
+              max: 4
+            text: "Almost certain"
+          - roll:
+              min: 5
+              max: 5
+            text: "Almost certain"
+          - roll:
+              min: 6
+              max: 6
+            text: "Almost certain"
+      monster_hunting_likelihood_of_correct_primary_form:
+        name: "Monster Hunting: Likelihood of Correct Primary Form"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Likely"
+          - roll:
+              min: 2
+              max: 2
+            text: "Likely"
+          - roll:
+              min: 3
+              max: 3
+            text: "Almost certain"
+          - roll:
+              min: 4
+              max: 4
+            text: "Almost certain"
+          - roll:
+              min: 5
+              max: 5
+            text: "Almost certain"
+          - roll:
+              min: 6
+              max: 6
+            text: "Almost certain"
+      monster_hunting_likelihood_of_correct_characteristic:
+        name: "Monster Hunting: Likelihood of Correct Characteristic"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Small chance"
+          - roll:
+              min: 2
+              max: 2
+            text: "Unlikely"
+          - roll:
+              min: 3
+              max: 3
+            text: "50/50"
+          - roll:
+              min: 4
+              max: 4
+            text: "Likely"
+          - roll:
+              min: 5
+              max: 5
+            text: "Almost certain"
+          - roll:
+              min: 6
+              max: 6
+            text: "Almost certain"
+      monster_hunting_likelihood_of_correct_ability:
+        name: "Monster Hunting: Likelihood of Correct Ability"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Small chance"
+          - roll:
+              min: 2
+              max: 2
+            text: "Unlikely"
+          - roll:
+              min: 3
+              max: 3
+            text: "50/50"
+          - roll:
+              min: 4
+              max: 4
+            text: "Likely"
+          - roll:
+              min: 5
+              max: 5
+            text: "Almost certain"
+          - roll:
+              min: 6
+              max: 6
+            text: "Almost certain"
+      monster_hunting_tracking_sign:
+        name: "Monster Hunting: Tracking Sign"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 10
+            text: "Tracks"
+          - roll:
+              min: 11
+              max: 20
+            text: "Worn trail"
+          - roll:
+              min: 21
+              max: 30
+            text: "Bed or lay"
+          - roll:
+              min: 31
+              max: 40
+            text: "Vegetation based scat"
+          - roll:
+              min: 41
+              max: 50
+            text: "Protein based scat"
+          - roll:
+              min: 51
+              max: 60
+            text: "Broken vegetation"
+          - roll:
+              min: 61
+              max: 70
+            text: "Kill site"
+          - roll:
+              min: 71
+              max: 80
+            text: "Cough pellets"
+          - roll:
+              min: 81
+              max: 90
+            text: "Feathers, scales, or fur"
+          - roll:
+              min: 91
+              max: 100
+            text: "Destroyed nest"
+      monster_hunting_tracking_sign_age:
+        name: "Monster Hunting: Tracking Sign Age"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Minutes old"
+          - roll:
+              min: 2
+              max: 2
+            text: "Hours old"
+          - roll:
+              min: 3
+              max: 3
+            text: "Days old"
+          - roll:
+              min: 4
+              max: 4
+            text: "Weeks old"
+          - roll:
+              min: 5
+              max: 5
+            text: "Months old"
+          - roll:
+              min: 6
+              max: 6
+            text: "Years old"
+      monster_hunting_secret_actor_anti_monster:
+        name: "Monster Hunting: Secret Actor Anti-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "A prominent citizen"
+          - roll:
+              min: 2
+              max: 2
+            text: "The overseer"
+          - roll:
+              min: 3
+              max: 3
+            text: "A social outcast"
+          - roll:
+              min: 4
+              max: 4
+            text: "A forsaker of vows"
+          - roll:
+              min: 5
+              max: 5
+            text: "A retired warrior"
+          - roll:
+              min: 6
+              max: 6
+            text: "A vocal zealot"
+          - roll:
+              min: 7
+              max: 7
+            text: "A quiet hunter"
+          - roll:
+              min: 8
+              max: 8
+            text: "A hidden group of raiders"
+          - roll:
+              min: 9
+              max: 9
+            text: "A tradesman"
+          - roll:
+              min: 10
+              max: 10
+            text: "Another ironsworn"
+      monster_hunting_secret_action_anti_monster:
+        name: "Monster Hunting: Secret Action Anti-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Guides the monster's attacks toward specific people"
+          - roll:
+              min: 2
+              max: 2
+            text: "Harvests parts of the monster"
+          - roll:
+              min: 3
+              max: 3
+            text: "Goads the monster to attack more frequently"
+          - roll:
+              min: 4
+              max: 4
+            text: "Protects the monster"
+          - roll:
+              min: 5
+              max: 5
+            text: "Weakens the settlement's defenses"
+          - roll:
+              min: 6
+              max: 6
+            text: "Gathers knowledge about the monster"
+          - roll:
+              min: 7
+              max: 7
+            text: "Attempts to lure the monster to a new settlement"
+          - roll:
+              min: 8
+              max: 8
+            text: "Hunts the monster's offspring"
+          - roll:
+              min: 9
+              max: 9
+            text: "Disrupts attempts to hunt the monster"
+          - roll:
+              min: 10
+              max: 10
+            text: "Enhances the monster with mystical power"
+      monster_hunting_secret_reason_anti_monster:
+        name: "Monster Hunting: Secret Reason Anti-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "For personal wealth"
+          - roll:
+              min: 2
+              max: 2
+            text: "To complete a dark ritual"
+          - roll:
+              min: 3
+              max: 3
+            text: "For revenge"
+          - roll:
+              min: 4
+              max: 4
+            text: "Because they were ordered to"
+          - roll:
+              min: 5
+              max: 5
+            text: "Because they are under a dark geas"
+          - roll:
+              min: 6
+              max: 6
+            text: "To cover up a previous crime"
+      monster_hunting_secret_actor_pro_monster:
+        name: "Monster Hunting: Secret Actor Pro-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "A Skulde descendant"
+          - roll:
+              min: 2
+              max: 2
+            text: "A traveling prophet"
+          - roll:
+              min: 3
+              max: 3
+            text: "A revered hermit"
+          - roll:
+              min: 4
+              max: 4
+            text: "A mystic practitioner"
+          - roll:
+              min: 5
+              max: 5
+            text: "A nature worshipper"
+          - roll:
+              min: 6
+              max: 6
+            text: "An influential businessperson"
+          - roll:
+              min: 7
+              max: 7
+            text: "A dabbler in dark or forbidden arts"
+          - roll:
+              min: 8
+              max: 8
+            text: "A firstborn who only now reveals themself"
+          - roll:
+              min: 9
+              max: 9
+            text: "A sea captain with a weathered map"
+          - roll:
+              min: 10
+              max: 10
+            text: "Another ironsworn"
+      monster_hunting_secret_desire_pro_monster:
+        name: "Monster Hunting: Secret Desire Pro-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Build walls around the settlement and leave the monster alone"
+          - roll:
+              min: 2
+              max: 2
+            text: "Sedate the monster for a time before killing it"
+          - roll:
+              min: 3
+              max: 3
+            text: "Guide the monster to a safer location"
+          - roll:
+              min: 4
+              max: 4
+            text: "Take away the monster's greatest weapon and then leave it alone"
+          - roll:
+              min: 5
+              max: 5
+            text: "Abandon the settlement to the monster"
+          - roll:
+              min: 6
+              max: 6
+            text: "Capture the monster alive"
+          - roll:
+              min: 7
+              max: 7
+            text: "Use the monster"
+          - roll:
+              min: 8
+              max: 8
+            text: "Kill the monster but take its offspring"
+          - roll:
+              min: 9
+              max: 9
+            text: "Breed the monster"
+          - roll:
+              min: 10
+              max: 10
+            text: "Tame the monster"
+      monster_hunting_secret_reason_pro_monster:
+        name: "Monster Hunting: Secret Reason Pro-Monster"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "For altruism"
+          - roll:
+              min: 2
+              max: 2
+            text: "To complete an important ritual for the settlement"
+          - roll:
+              min: 3
+              max: 3
+            text: "To enact the next step in a secret plot"
+          - roll:
+              min: 4
+              max: 4
+            text: "To pay an old debt"
+          - roll:
+              min: 5
+              max: 5
+            text: "To oppose a coming threat"
+          - roll:
+              min: 6
+              max: 6
+            text: "To find a hidden relic of the Old World"
+      monster_hunting_mounting_pressure_monster_desire:
+        name: "Monster Hunting: Mounting Pressure Monster Desire"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Hunt food"
+          - roll:
+              min: 2
+              max: 2
+            text: "Defend its territory"
+          - roll:
+              min: 3
+              max: 3
+            text: "Find a mate"
+          - roll:
+              min: 4
+              max: 4
+            text: "Protect offspring"
+          - roll:
+              min: 5
+              max: 5
+            text: "Forage for food"
+          - roll:
+              min: 6
+              max: 6
+            text: "Expand its territory"
+          - roll:
+              min: 7
+              max: 7
+            text: "Build a new lair or nest"
+          - roll:
+              min: 8
+              max: 8
+            text: "Flee a larger threat"
+          - roll:
+              min: 9
+              max: 9
+            text: "Connect with others of its kind"
+          - roll:
+              min: 10
+              max: 10
+            text: "Fight off rivals"
+      monster_hunting_mounting_pressure_but:
+        name: "Monster Hunting: Mounting Pressure But"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "The settlement is located in the way"
+          - roll:
+              min: 2
+              max: 2
+            text: "A hunter took down its prey"
+          - roll:
+              min: 3
+              max: 3
+            text: "A small group accidentally harmed it"
+          - roll:
+              min: 4
+              max: 4
+            text: "Passers-by accidentally frightened it"
+          - roll:
+              min: 5
+              max: 5
+            text: "The terrain makes it difficult"
+          - roll:
+              min: 6
+              max: 6
+            text: "It got injured by a hunting trap"
+          - roll:
+              min: 7
+              max: 7
+            text: "A small group unknowingly offended it through action or trespass"
+          - roll:
+              min: 8
+              max: 8
+            text: "A small group took aggressive action against it for sport"
+          - roll:
+              min: 9
+              max: 9
+            text: "A small group gathered its last food"
+          - roll:
+              min: 10
+              max: 10
+            text: "A small group disturbed its lair or nest"
+      monster_hunting_mounting_pressure_getting_worse:
+        name: "Monster Hunting: Mounting Pressure Getting Worse"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "The monster is growing in size"
+          - roll:
+              min: 2
+              max: 2
+            text: "Competing monsters are on the way"
+          - roll:
+              min: 3
+              max: 3
+            text: "The monster is aging and desperate"
+          - roll:
+              min: 4
+              max: 4
+            text: "The monster is becoming iron-wracked"
+          - roll:
+              min: 5
+              max: 5
+            text: "The monster is poisoned and desperate"
+          - roll:
+              min: 6
+              max: 6
+            text: "The monster is mutating and gaining new abilities"
+      monster_hunting_end_the_fight_hit:
+        name: "Monster Hunting: End the Fight Hit"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Is killed outright."
+          - roll:
+              min: 2
+              max: 2
+            text: "Falls unconscious and is at your mercy."
+          - roll:
+              min: 3
+              max: 3
+            text: "Has you at its mercy but fails to follow through and then calmly retreats."
+          - roll:
+              min: 4
+              max: 4
+            text: "Ceases attacking and cowers submissively."
+          - roll:
+              min: 5
+              max: 5
+            text: "Is maimed and no longer poses a threat."
+          - roll:
+              min: 6
+              max: 6
+            text: "Is gravely injured and lays dying."
+          - roll:
+              min: 7
+              max: 7
+            text: "Loses its most powerful weapon or attack and is impotent in the fight."
+          - roll:
+              min: 8
+              max: 8
+            text: "Obtains a recognizable injury and flees in fear."
+          - roll:
+              min: 9
+              max: 9
+            text: "Realizes it has lost this battle and flees in a rage to regroup."
+          - roll:
+              min: 10
+              max: 10
+            text: "Changes its stance from aggressive to grudging respect and ceases its attack."
+      monster_hunting_end_the_fight_weak_hit_but:
+        name: "Monster Hunting: End the Fight Weak Hit But"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "It's worse than you thought: Endure Harm."
+          - roll:
+              min: 2
+              max: 2
+            text: "You are overcome: Endure Stress."
+          - roll:
+              min: 3
+              max: 3
+            text: "Your victory is short-lived: A new danger or foe appears, or an existing danger worsens."
+          - roll:
+              min: 4
+              max: 4
+            text: "You suffer collateral damage: Something of value is lost or broken, or someone important must pay the cost."
+          - roll:
+              min: 5
+              max: 5
+            text: "You'll pay for it: An objective falls out of reach."
+          - roll:
+              min: 6
+              max: 6
+            text: "Others won't forget: You are marked for vengeance."
+          - roll:
+              min: 7
+              max: 7
+            text: "You are tainted: The monster marks, infects, or curses you in some recognizable way."
+          - roll:
+              min: 8
+              max: 8
+            text: "The settlement still suffers: Another incident has occurred at the settlement.  Roll for an Action and Theme using the oracles in the Ironsworn core rules."
+          - roll:
+              min: 9
+              max: 9
+            text: "The plot thickens: Roll for an Aspect and Focus using the oracles in Ironsworn: Delve."
+          - roll:
+              min: 10
+              max: 10
+            text: "You are viewed as ruthless or distasteful: If you have a bond with the settlement or someone closely involved with this monster hunt, Test Your Bond.  Otherwise, you may not Sojourn in the settlement after this fight."
+      monster_hunting_monster_weakness:
+        name: "Monster Hunting: Monster Weakness"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Direct sunlight harms its skin"
+          - roll:
+              min: 6
+              max: 10
+            text: "Cannot swim"
+          - roll:
+              min: 11
+              max: 15
+            text: "Afraid of fire"
+          - roll:
+              min: 16
+              max: 20
+            text: "Limited hearing"
+          - roll:
+              min: 21
+              max: 25
+            text: "Poor eyesight"
+          - roll:
+              min: 26
+              max: 30
+            text: "Limited sense of smell"
+          - roll:
+              min: 31
+              max: 35
+            text: "Afraid of loud noises"
+          - roll:
+              min: 36
+              max: 40
+            text: "Sensitivity to bright lights"
+          - roll:
+              min: 41
+              max: 45
+            text: "Can easily overwhelm its sense of smell"
+          - roll:
+              min: 46
+              max: 50
+            text: "Black iron weapons are particularly effective"
+          - roll:
+              min: 51
+              max: 55
+            text: "Will drop every other pursuit for a specific food"
+          - roll:
+              min: 56
+              max: 60
+            text: "A particular herb is poisonous to it"
+          - roll:
+              min: 61
+              max: 65
+            text: "It has allergic reactions to a specific substance"
+          - roll:
+              min: 66
+              max: 70
+            text: "Easily stunned if hit directly on a specific body part"
+          - roll:
+              min: 71
+              max: 75
+            text: "Can be goaded into charging blindly"
+          - roll:
+              min: 76
+              max: 80
+            text: "Becomes lethargic in extreme heat or cold"
+          - roll:
+              min: 81
+              max: 85
+            text: "Fascinated by brightly colored objects"
+          - roll:
+              min: 86
+              max: 90
+            text: "Does not think in three dimensions; It never looks up"
+          - roll:
+              min: 91
+              max: 95
+            text: "Becomes docile and submissive if bound"
+          - roll:
+              min: 96
+              max: 100
+            text: "Blood of a different creature acts as acid to this one"
