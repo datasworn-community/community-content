@@ -51,7 +51,7 @@ by build-tools. Do not edit generated files by hand; edit `source_data/` and
 |---|---|---|---|
 | `starsmith` | `@datasworn-community/starsmith` | Starforged | Ready for experimental publish |
 | `fe_runners` | `@datasworn-community/fe-runners` | Starforged | Ready for experimental publish |
-| `ironsmith` | `@datasworn-community/ironsmith` | Ironsworn Classic, Delve | Ready for experimental publish |
+| `ironsmith` | `@datasworn-community/ironsmith` | Ironsworn Classic, Delve (optional) | Ready for experimental publish |
 | `ancient_wonders` | `@datasworn-community/ancient-wonders` | Starforged | Ready for experimental publish |
 | `revenant` | `@datasworn-community/revenant` | - | Ready for experimental publish |
 
