@@ -1,0 +1,121 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  advance_threat:
+    name: "Advance Threat Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      advance_threat_undead_uprising:
+        name: "Advance Threat: Undead Uprising"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Unleash a horror not seen before"
+          - roll:
+              min: 2
+              max: 2
+            text: "Expand their territory"
+          - roll:
+              min: 3
+              max: 3
+            text: "Curse a place through magic"
+          - roll:
+              min: 4
+              max: 4
+            text: "Force a horrible decision"
+          - roll:
+              min: 5
+              max: 5
+            text: "Create mystic wards of protection"
+          - roll:
+              min: 6
+              max: 6
+            text: "Obtain a powerful artifact"
+          - roll:
+              min: 7
+              max: 7
+            text: "Attack in overwhelming numbers"
+          - roll:
+              min: 8
+              max: 8
+            text: "Isolate an important person or community"
+          - roll:
+              min: 9
+              max: 9
+            text: "Corrupt the environment"
+          - roll:
+              min: 10
+              max: 10
+            text: "Reveal the true nature or source of power"
+      advance_threat_undead_uprising_accompanying_sign_or_portent:
+        name: "Advance Threat: Undead Uprising Accompanying Sign or Portent"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d10"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Cold fog that won't disperse"
+          - roll:
+              min: 2
+              max: 2
+            text: "Chants on the wind"
+          - roll:
+              min: 3
+              max: 3
+            text: "Blood red moon"
+          - roll:
+              min: 4
+              max: 4
+            text: "Sun blotted out for days"
+          - roll:
+              min: 5
+              max: 5
+            text: "Water sources spoil"
+          - roll:
+              min: 6
+              max: 6
+            text: "Prophetic shared nightmares"
+          - roll:
+              min: 7
+              max: 7
+            text: "Shadows move independent of bodies"
+          - roll:
+              min: 8
+              max: 8
+            text: "Feelings of suffocation and anxiety attacks"
+          - roll:
+              min: 9
+              max: 9
+            text: "Animals flee and stampede"
+          - roll:
+              min: 10
+              max: 10
+            text: "Trees ooze black bile"

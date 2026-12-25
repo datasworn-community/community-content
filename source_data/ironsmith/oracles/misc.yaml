@@ -1,0 +1,4677 @@
+_id: "ironsmith"
+datasworn_version: "0.1.0"
+type: "expansion"
+ruleset: "classic"
+oracles:
+  misc:
+    name: "Miscellaneous Oracles"
+    type: "oracle_collection"
+    _source:
+      title: "Ironsmith"
+      date: "2021-10-21"
+      url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+      license: "https://creativecommons.org/licenses/by/4.0"
+      authors: &a3
+        - name: "Eric Bright"
+    oracle_type: "tables"
+    contents:
+      narrative_conflict:
+        name: "Narrative Conflict"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d6"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "vs. Self"
+          - roll:
+              min: 2
+              max: 2
+            text: "vs. Character"
+          - roll:
+              min: 3
+              max: 3
+            text: "vs. Fate"
+          - roll:
+              min: 4
+              max: 4
+            text: "vs. Nature"
+          - roll:
+              min: 5
+              max: 5
+            text: "vs. Society"
+          - roll:
+              min: 6
+              max: 6
+            text: "vs. Supernatural"
+      method_of_making_headway:
+        name: "Method of Making Headway"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 10
+            text: "What physical objects need to be gathered or protected?"
+          - roll:
+              min: 11
+              max: 20
+            text: "What new relationships must be forged, tested or broken?"
+          - roll:
+              min: 21
+              max: 30
+            text: "What help needs to be gathered (such as skilled craftspeople or master mystics)?"
+          - roll:
+              min: 31
+              max: 40
+            text: "How can you mitigate the immediate consequences of actions taken so far in the conflict?"
+          - roll:
+              min: 41
+              max: 50
+            text: "How can you implement a plan to prevent this conflict from happening again?"
+          - roll:
+              min: 51
+              max: 60
+            text: "What surrounding communities need to be informed of this conflict for their own safety?"
+          - roll:
+              min: 61
+              max: 70
+            text: "What motives need to be understood or expectations need to be met in order to facilitate progress?"
+          - roll:
+              min: 71
+              max: 80
+            text: "What are the implications of this conflict being resolved?  What new problems will that make?"
+          - roll:
+              min: 81
+              max: 90
+            text: "What restitution or recompense need to be made?"
+          - roll:
+              min: 91
+              max: 100
+            text: "In what way can a compromise be made?  Or in what way can all sides lose the least?"
+      obstacles_to_overcome:
+        name: "Obstacles to Overcome"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 10
+            text: "What third party wants your vow to fail?  What might they do?"
+          - roll:
+              min: 11
+              max: 20
+            text: "What dangers exist in the nearby environment?"
+          - roll:
+              min: 21
+              max: 30
+            text: "What trouble has befallen an ally related to this vow?"
+          - roll:
+              min: 31
+              max: 40
+            text: "What makes navigation difficult in this area?"
+          - roll:
+              min: 41
+              max: 50
+            text: "What makes you think that you don't have the full story?"
+          - roll:
+              min: 51
+              max: 60
+            text: "What cultural taboo impedes your progress?"
+          - roll:
+              min: 61
+              max: 70
+            text: "What mystic anomaly stands in your way?"
+          - roll:
+              min: 71
+              max: 80
+            text: "What predatory creatures are known to prowl this area?"
+          - roll:
+              min: 81
+              max: 90
+            text: "What did an ally do that unintentionally made things worse?"
+          - roll:
+              min: 91
+              max: 100
+            text: "What vital item just went missing?"
+      active_opposition:
+        name: "Active Opposition"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d100"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "Another overseer works against you. What justification do they have for opposing you?"
+          - roll:
+              min: 6
+              max: 10
+            text: "A crime is committed while you are working towards your vow. Is it related?"
+          - roll:
+              min: 11
+              max: 15
+            text: "The guardian of a prominent citizen views your actions as a threat.  Why?"
+          - roll:
+              min: 16
+              max: 20
+            text: "An ally or companion has turned against you.  What is it they fear will be the consequence of you fulfilling your vow?"
+          - roll:
+              min: 21
+              max: 25
+            text: "Another warrior seeks to accomplish the same goal before you.  What's in it for them?"
+          - roll:
+              min: 26
+              max: 30
+            text: "Time is the critical factor.  What happens if it takes too long to fulfill your vow?"
+          - roll:
+              min: 31
+              max: 35
+            text: "A rival wants to see you fail.  What occurred between you in the past that they hold a grudge?"
+          - roll:
+              min: 36
+              max: 40
+            text: "A mystic seer has a vision foretelling your failure.  What fate do they see lies ahead for you?"
+          - roll:
+              min: 41
+              max: 45
+            text: "You must access a specific location.  Why is it necessary, and what is dangerous there?"
+          - roll:
+              min: 46
+              max: 50
+            text: "You need a specific item or special permission.  Why is it difficult to obtain?"
+          - roll:
+              min: 51
+              max: 55
+            text: "An oathbreaker opposes you.  How may your failure lead to their redemption?"
+          - roll:
+              min: 56
+              max: 60
+            text: "A secret society opposes you.  How do they benefit from the conflict?"
+          - roll:
+              min: 61
+              max: 65
+            text: "A zealot feels you are not devout enough and opposes you.  Why do people follow this zealot?"
+          - roll:
+              min: 66
+              max: 70
+            text: "An Ironlander is under a curse or geas to work against you.  Who did this to them and why?"
+          - roll:
+              min: 71
+              max: 75
+            text: "You are hunted by an assassin.  What crime are you accused of, and did you do it?"
+          - roll:
+              min: 76
+              max: 80
+            text: "A malevolent curse on the land slowly grows in power.  What effect does it have, and who enacted it?"
+          - roll:
+              min: 81
+              max: 85
+            text: "A conspiracy undermines your progress.  Why?  What do they stand to gain?"
+          - roll:
+              min: 86
+              max: 90
+            text: "A sentient artifact or malevolent force of will works against you.  Why, and what is their goal?"
+          - roll:
+              min: 91
+              max: 95
+            text: "The spirit of a dead ally or family member haunts you about this quest.  How were they involved?"
+          - roll:
+              min: 96
+              max: 100
+            text: "An enigmatic mystic wants power for themself.  How does their goal conflict with yours?"
+      items_of_narrative_significance:
+        name: "Items of Narrative Significance"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Torn scrap of leather"
+          - roll:
+              min: 2
+              max: 2
+            text: "Distinctive fur wrap"
+          - roll:
+              min: 3
+              max: 3
+            text: "Chain shirt"
+          - roll:
+              min: 4
+              max: 4
+            text: "Broken shield"
+          - roll:
+              min: 5
+              max: 5
+            text: "Mystic focus of power"
+          - roll:
+              min: 6
+              max: 6
+            text: "Scorched fragment of a map"
+          - roll:
+              min: 7
+              max: 7
+            text: "Scratched ring of iron"
+          - roll:
+              min: 8
+              max: 8
+            text: "Melted iron necklace"
+          - roll:
+              min: 9
+              max: 9
+            text: "Hastily discarded axe head"
+          - roll:
+              min: 10
+              max: 10
+            text: "Cracked crucible"
+          - roll:
+              min: 11
+              max: 11
+            text: "Broken mortar and pestle"
+          - roll:
+              min: 12
+              max: 12
+            text: "Pouch of rare herbs"
+          - roll:
+              min: 13
+              max: 13
+            text: "Blood stain"
+          - roll:
+              min: 14
+              max: 14
+            text: "Sprung trap"
+          - roll:
+              min: 15
+              max: 15
+            text: "Book written in runes"
+          - roll:
+              min: 16
+              max: 16
+            text: "Clan or family sigil"
+          - roll:
+              min: 17
+              max: 17
+            text: "Arcane runes scrawled in blood"
+          - roll:
+              min: 18
+              max: 18
+            text: "Sign of recent passage"
+          - roll:
+              min: 19
+              max: 19
+            text: "Vial of alchemical supplies"
+          - roll:
+              min: 20
+              max: 20
+            text: "Crushed helmet"
+          - roll:
+              min: 21
+              max: 21
+            text: "Broken blade with a missing hilt"
+          - roll:
+              min: 22
+              max: 22
+            text: "Bloodied dagger"
+          - roll:
+              min: 23
+              max: 23
+            text: "Hammer with a split head"
+          - roll:
+              min: 24
+              max: 24
+            text: "Arrow with colorful fletching"
+          - roll:
+              min: 25
+              max: 25
+            text: "Crystal shard humming with power"
+          - roll:
+              min: 26
+              max: 26
+            text: "Ingot of black iron"
+          - roll:
+              min: 27
+              max: 27
+            text: "Wolf pelt"
+          - roll:
+              min: 28
+              max: 28
+            text: "Unnatural skull"
+          - roll:
+              min: 29
+              max: 29
+            text: "Etched bone fragment"
+          - roll:
+              min: 30
+              max: 30
+            text: "Torch and other discarded supplies"
+          - roll:
+              min: 31
+              max: 31
+            text: "Ripped leather pouch"
+          - roll:
+              min: 32
+              max: 32
+            text: "Punctured waterskin"
+          - roll:
+              min: 33
+              max: 33
+            text: "Circle of salt disturbed in one direction"
+          - roll:
+              min: 34
+              max: 34
+            text: "Scroll sealed with wax"
+          - roll:
+              min: 35
+              max: 35
+            text: "Crumpled remains of a letter"
+          - roll:
+              min: 36
+              max: 36
+            text: "Hidden wooden chest"
+          - roll:
+              min: 37
+              max: 37
+            text: "Corpse of an Ironlander*"
+          - roll:
+              min: 38
+              max: 38
+            text: "Corpse of a firstborn*"
+          - roll:
+              min: 39
+              max: 39
+            text: "Freshly killed animal corpse"
+          - roll:
+              min: 40
+              max: 40
+            text: "Decaying corpse of a beast"
+          - roll:
+              min: 41
+              max: 41
+            text: "Residue of war paint"
+          - roll:
+              min: 42
+              max: 42
+            text: "Carefully constructed fire pit"
+          - roll:
+              min: 43
+              max: 43
+            text: "Tooth of a poisonous beast"
+          - roll:
+              min: 44
+              max: 44
+            text: "Claw of a rare beast"
+          - roll:
+              min: 45
+              max: 45
+            text: "Broken bow and empty quiver"
+          - roll:
+              min: 46
+              max: 46
+            text: "Shard of a mirror"
+          - roll:
+              min: 47
+              max: 47
+            text: "Carved wooden figure"
+          - roll:
+              min: 48
+              max: 48
+            text: "Drinking stein"
+          - roll:
+              min: 49
+              max: 49
+            text: "Well-used forge hammer"
+          - roll:
+              min: 50
+              max: 50
+            text: "Forge tongs made of an unknown material"
+          - roll:
+              min: 51
+              max: 51
+            text: "Woodcarving chisel"
+          - roll:
+              min: 52
+              max: 52
+            text: "Torn and bloodied boot"
+          - roll:
+              min: 53
+              max: 53
+            text: "Rusted fishhooks"
+          - roll:
+              min: 54
+              max: 54
+            text: "Small empty cage"
+          - roll:
+              min: 55
+              max: 55
+            text: "Ripped woven basket"
+          - roll:
+              min: 56
+              max: 56
+            text: "Lingering smell of incense"
+          - roll:
+              min: 57
+              max: 57
+            text: "Bear pelt"
+          - roll:
+              min: 58
+              max: 58
+            text: "Cave lion pelt"
+          - roll:
+              min: 59
+              max: 59
+            text: "Wyvern egg"
+          - roll:
+              min: 60
+              max: 60
+            text: "Wet and frozen cloak"
+          - roll:
+              min: 61
+              max: 61
+            text: "Intricate iron circlet"
+          - roll:
+              min: 62
+              max: 62
+            text: "Large pearl"
+          - roll:
+              min: 63
+              max: 63
+            text: "Drum with a torn head"
+          - roll:
+              min: 64
+              max: 64
+            text: "Gnarled and twisted staff"
+          - roll:
+              min: 65
+              max: 65
+            text: "Quill snapped in half"
+          - roll:
+              min: 66
+              max: 66
+            text: "Fur-trimmed glove slick with gore"
+          - roll:
+              min: 67
+              max: 67
+            text: "Arm band of iron"
+          - roll:
+              min: 68
+              max: 68
+            text: "Pouch of smoking weed"
+          - roll:
+              min: 69
+              max: 69
+            text: "Small crate broken on the ground"
+          - roll:
+              min: 70
+              max: 70
+            text: "Cart with a broken wheel"
+          - roll:
+              min: 71
+              max: 71
+            text: "Cracked clay pot depicting a battle"
+          - roll:
+              min: 72
+              max: 72
+            text: "Iron urn with a recognizable symbol"
+          - roll:
+              min: 73
+              max: 73
+            text: "Empty ink well"
+          - roll:
+              min: 74
+              max: 74
+            text: "Spear attached to torn rope"
+          - roll:
+              min: 75
+              max: 75
+            text: "Star chart for navigation"
+          - roll:
+              min: 76
+              max: 76
+            text: "Heavy brass sextant"
+          - roll:
+              min: 77
+              max: 77
+            text: "Shattered conch shell"
+          - roll:
+              min: 78
+              max: 78
+            text: "Compass with the iron needle missing"
+          - roll:
+              min: 79
+              max: 79
+            text: "Iron key with a bestial head"
+          - roll:
+              min: 80
+              max: 80
+            text: "Broken length of chain"
+          - roll:
+              min: 81
+              max: 81
+            text: "Dice made of bone and etched with runes"
+          - roll:
+              min: 82
+              max: 82
+            text: "Evidence of a ritual gone wrong"
+          - roll:
+              min: 83
+              max: 83
+            text: "Remains of a thick, viscous poison"
+          - roll:
+              min: 84
+              max: 84
+            text: "Skin of pungent alcohol"
+          - roll:
+              min: 85
+              max: 85
+            text: "Feathers from a rare creature"
+          - roll:
+              min: 86
+              max: 86
+            text: "Lock of hair tied in a leather thong"
+          - roll:
+              min: 87
+              max: 87
+            text: "Shovel next to freshly churned earth"
+          - roll:
+              min: 88
+              max: 88
+            text: "Knife used in preparing meat"
+          - roll:
+              min: 89
+              max: 89
+            text: "A single broken antler"
+          - roll:
+              min: 90
+              max: 90
+            text: "Blanket and supplies left by a smoldering fire"
+          - roll:
+              min: 91
+              max: 91
+            text: "Broken belt buckle and leather bits"
+          - roll:
+              min: 92
+              max: 92
+            text: "Clay pipe for smoking"
+          - roll:
+              min: 93
+              max: 93
+            text: "Whetstone with an etched sigil on the back"
+          - roll:
+              min: 94
+              max: 94
+            text: "Elven mask of a precious wood"
+          - roll:
+              min: 95
+              max: 95
+            text: "Totem of a fierce animal"
+          - roll:
+              min: 96
+              max: 96
+            text: "Talisman with a torn and bloodied chain"
+          - roll:
+              min: 97
+              max: 97
+            text: "Stones stacked as a memorial"
+          - roll:
+              min: 98
+              max: 98
+            text: "Small nub of a burnt candle of unusual color"
+          - roll:
+              min: 99
+              max: 99
+            text: "Broken lute of superior craftsmanship"
+          - roll:
+              min: 100
+              max: 100
+            text: "Flute carved of a sacred wood"
+          - roll:
+              min: 101
+              max: 101
+            text: "Bloody handprint"
+          - roll:
+              min: 102
+              max: 102
+            text: "Glowing crystal shard"
+          - roll:
+              min: 103
+              max: 103
+            text: "Quill of a rare bird"
+          - roll:
+              min: 104
+              max: 104
+            text: "Humanoid skull with distinctive injury"
+          - roll:
+              min: 105
+              max: 105
+            text: "Illustrations of human anatomy"
+          - roll:
+              min: 106
+              max: 106
+            text: "Writings of celestial movements"
+          - roll:
+              min: 107
+              max: 107
+            text: "Powder of crushed bone"
+          - roll:
+              min: 108
+              max: 108
+            text: "Pouch of hallucinatory herbs"
+          - roll:
+              min: 109
+              max: 109
+            text: "Small skin of blood"
+          - roll:
+              min: 110
+              max: 110
+            text: "Pouch of hard tack"
+          - roll:
+              min: 111
+              max: 111
+            text: "Bat guano"
+          - roll:
+              min: 112
+              max: 112
+            text: "Crude map of a partially explored site"
+          - roll:
+              min: 113
+              max: 113
+            text: "Used and discarded bandages"
+          - roll:
+              min: 114
+              max: 114
+            text: "Inventory list for a farmer"
+          - roll:
+              min: 115
+              max: 115
+            text: "Woolen armor padding"
+          - roll:
+              min: 116
+              max: 116
+            text: "Discarded saddle, reins and bit"
+          - roll:
+              min: 117
+              max: 117
+            text: "Crude painting on wooden slab"
+          - roll:
+              min: 118
+              max: 118
+            text: "Psychedelic mushrooms"
+          - roll:
+              min: 119
+              max: 119
+            text: "Skin of stout ale"
+          - roll:
+              min: 120
+              max: 120
+            text: "Patches for a sail"
+          - roll:
+              min: 121
+              max: 121
+            text: "Caged rat or mice"
+          - roll:
+              min: 122
+              max: 122
+            text: "Chained, emaciated animal"
+          - roll:
+              min: 123
+              max: 123
+            text: "Broken piece of chalk"
+          - roll:
+              min: 124
+              max: 124
+            text: "Ceremonial robes"
+          - roll:
+              min: 125
+              max: 125
+            text: "Small stones arranged in a circle"
+          - roll:
+              min: 126
+              max: 126
+            text: "Thick-shoed footprints"
+          - roll:
+              min: 127
+              max: 127
+            text: "Charcoal sketching of a beast"
+          - roll:
+              min: 128
+              max: 128
+            text: "Journal of strange travels"
+          - roll:
+              min: 129
+              max: 129
+            text: "List of names with some scratched off"
+          - roll:
+              min: 130
+              max: 130
+            text: "Pouch of spider egg sacks"
+          - roll:
+              min: 131
+              max: 131
+            text: "Fossilized tooth"
+          - roll:
+              min: 132
+              max: 132
+            text: "Inventory list for a blacksmith"
+          - roll:
+              min: 133
+              max: 133
+            text: "Caged snake or frog"
+          - roll:
+              min: 134
+              max: 134
+            text: "Figure carved in stone"
+          - roll:
+              min: 135
+              max: 135
+            text: "Partially assembled trap"
+          - roll:
+              min: 136
+              max: 136
+            text: "Deer pelt"
+          - roll:
+              min: 137
+              max: 137
+            text: "Materials for a tent or other temporary shelter"
+          - roll:
+              min: 138
+              max: 138
+            text: "Torn and threadbare cloak"
+          - roll:
+              min: 139
+              max: 139
+            text: "Inventory list for an alchemist"
+          - roll:
+              min: 140
+              max: 140
+            text: "Bound and unconscious human"
+          - roll:
+              min: 141
+              max: 141
+            text: "Horse's feed bag"
+          - roll:
+              min: 142
+              max: 142
+            text: "Recently unearthed grave"
+          - roll:
+              min: 143
+              max: 143
+            text: "Necklace of rune-covered beads"
+          - roll:
+              min: 144
+              max: 144
+            text: "Ancient spearhead"
+          - roll:
+              min: 145
+              max: 145
+            text: "A strange manifesto"
+          - roll:
+              min: 146
+              max: 146
+            text: "Signet ring"
+          - roll:
+              min: 147
+              max: 147
+            text: "Map of an island"
+          - roll:
+              min: 148
+              max: 148
+            text: "Rags covered in blood"
+          - roll:
+              min: 149
+              max: 149
+            text: "Animal tracks"
+          - roll:
+              min: 150
+              max: 150
+            text: "Stones from a distant location"
+          - roll:
+              min: 151
+              max: 151
+            text: "Signs of a struggle"
+          - roll:
+              min: 152
+              max: 152
+            text: "Chart of constellations"
+          - roll:
+              min: 153
+              max: 153
+            text: "Personal diary"
+          - roll:
+              min: 154
+              max: 154
+            text: "Poem with strange annotations"
+          - roll:
+              min: 155
+              max: 155
+            text: "Bite marks of a beast"
+          - roll:
+              min: 156
+              max: 156
+            text: "Claw marks of a beast"
+          - roll:
+              min: 157
+              max: 157
+            text: "Small skin of venom"
+          - roll:
+              min: 158
+              max: 158
+            text: "Ironroot staff"
+          - roll:
+              min: 159
+              max: 159
+            text: "Precious gemstone"
+          - roll:
+              min: 160
+              max: 160
+            text: "Unburnt, strange smelling candle"
+          - roll:
+              min: 161
+              max: 161
+            text: "Shredded bowstring"
+          - roll:
+              min: 162
+              max: 162
+            text: "Flask of unknown oil"
+          - roll:
+              min: 163
+              max: 163
+            text: "Bloody footprints"
+          - roll:
+              min: 164
+              max: 164
+            text: "Notes of a settlement overseer"
+          - roll:
+              min: 165
+              max: 165
+            text: "Inventory list for a trader"
+          - roll:
+              min: 166
+              max: 166
+            text: "Woodcut depicting a horrid scene"
+          - roll:
+              min: 167
+              max: 167
+            text: "Pouch of exotic spices"
+          - roll:
+              min: 168
+              max: 168
+            text: "Evidence of secret passage"
+          - roll:
+              min: 169
+              max: 169
+            text: "Iron key with a skull head"
+          - roll:
+              min: 170
+              max: 170
+            text: "Banner for a nearby clan or settlement"
+          - roll:
+              min: 171
+              max: 171
+            text: "Rare flower, dried and pressed"
+          - roll:
+              min: 172
+              max: 172
+            text: "Scroll of prayers"
+          - roll:
+              min: 173
+              max: 173
+            text: "Incriminating communication"
+          - roll:
+              min: 174
+              max: 174
+            text: "A set of iron manacles"
+          - roll:
+              min: 175
+              max: 175
+            text: "Fishing tackle"
+          - roll:
+              min: 176
+              max: 176
+            text: "Caged cat or dog"
+          - roll:
+              min: 177
+              max: 177
+            text: "Weapon cleaning supplies"
+          - roll:
+              min: 178
+              max: 178
+            text: "Wandering and injured mount"
+          - roll:
+              min: 179
+              max: 179
+            text: "Remains of a mount"
+          - roll:
+              min: 180
+              max: 180
+            text: "Fur-lined boots"
+          - roll:
+              min: 181
+              max: 181
+            text: "Caged bird or bat"
+          - roll:
+              min: 182
+              max: 182
+            text: "Pouch of poisonous herbs"
+          - roll:
+              min: 183
+              max: 183
+            text: "Book of mystic rituals"
+          - roll:
+              min: 184
+              max: 184
+            text: "Pouch of preserving salt"
+          - roll:
+              min: 185
+              max: 185
+            text: "Tally marks scratched in a surface"
+          - roll:
+              min: 186
+              max: 186
+            text: "Needle and catgut"
+          - roll:
+              min: 187
+              max: 187
+            text: "Small, locked chest"
+          - roll:
+              min: 188
+              max: 188
+            text: "Unsprung trap"
+          - roll:
+              min: 189
+              max: 189
+            text: "Broken jewelry of gold"
+          - roll:
+              min: 190
+              max: 190
+            text: "Vague map of trade routes"
+          - roll:
+              min: 191
+              max: 191
+            text: "Woodcut depicting a pleasant scene"
+          - roll:
+              min: 192
+              max: 192
+            text: "Dried meat scraps"
+          - roll:
+              min: 193
+              max: 193
+            text: "Midden heap"
+          - roll:
+              min: 194
+              max: 194
+            text: "Map of fishing routes"
+          - roll:
+              min: 195
+              max: 195
+            text: "Bound and unconscious firstborn"
+          - roll:
+              min: 196
+              max: 196
+            text: "Chained and vicious animal"
+          - roll:
+              min: 197
+              max: 197
+            text: "Fragment of clay tablet"
+          - roll:
+              min: 198
+              max: 198
+            text: "Bottle of multi-colored sand"
+          - roll:
+              min: 199
+              max: 199
+            text: "Frightening mask"
+          - roll:
+              min: 200
+              max: 200
+            text: "Severed finger"
+          - roll:
+              min: 201
+              max: 201
+            text: "Unusually large plant seed"
+          - roll:
+              min: 202
+              max: 202
+            text: "Stone beads"
+          - roll:
+              min: 203
+              max: 203
+            text: "Bear trap"
+          - roll:
+              min: 204
+              max: 204
+            text: "Carved gemstone statue of an animal"
+          - roll:
+              min: 205
+              max: 205
+            text: "Thick staff of bone"
+          - roll:
+              min: 206
+              max: 206
+            text: "Belt buckle"
+          - roll:
+              min: 207
+              max: 207
+            text: "Torn wicker basket"
+          - roll:
+              min: 208
+              max: 208
+            text: "Ingot of gold"
+          - roll:
+              min: 209
+              max: 209
+            text: "Iron mask"
+          - roll:
+              min: 210
+              max: 210
+            text: "Scale of a great beast"
+          - roll:
+              min: 211
+              max: 211
+            text: "Human tooth"
+          - roll:
+              min: 212
+              max: 212
+            text: "Evidence of a horror"
+          - roll:
+              min: 213
+              max: 213
+            text: "Cryptic poem"
+          - roll:
+              min: 214
+              max: 214
+            text: "Bone dice"
+          - roll:
+              min: 215
+              max: 215
+            text: "Iron tongs"
+          - roll:
+              min: 216
+              max: 216
+            text: "Spent torch"
+          - roll:
+              min: 217
+              max: 217
+            text: "Circle of salt"
+          - roll:
+              min: 218
+              max: 218
+            text: "Smooth sling stones"
+          - roll:
+              min: 219
+              max: 219
+            text: "Frayed whip"
+          - roll:
+              min: 220
+              max: 220
+            text: "Thick leather glove"
+          - roll:
+              min: 221
+              max: 221
+            text: "Tinder box"
+          - roll:
+              min: 222
+              max: 222
+            text: "Cracked amulet"
+          - roll:
+              min: 223
+              max: 223
+            text: "Grotesque idol"
+          - roll:
+              min: 224
+              max: 224
+            text: "Two strange cloths sewn together"
+          - roll:
+              min: 225
+              max: 225
+            text: "Horn split in twain"
+          - roll:
+              min: 226
+              max: 226
+            text: "An illegible note"
+          - roll:
+              min: 227
+              max: 227
+            text: "Muddy boot print"
+          - roll:
+              min: 228
+              max: 228
+            text: "Rusty key"
+          - roll:
+              min: 229
+              max: 229
+            text: "Cooked and eaten carcass still on a stick"
+          - roll:
+              min: 230
+              max: 230
+            text: "Scorch mark in unusual place"
+          - roll:
+              min: 231
+              max: 231
+            text: "Fresh picked flower"
+          - roll:
+              min: 232
+              max: 232
+            text: "Discarded earring"
+          - roll:
+              min: 233
+              max: 233
+            text: "Broken lock"
+          - roll:
+              min: 234
+              max: 234
+            text: "Faded drawing"
+          - roll:
+              min: 235
+              max: 235
+            text: "Strange wood carving"
+          - roll:
+              min: 236
+              max: 236
+            text: "Tied shaman feathers"
+          - roll:
+              min: 237
+              max: 237
+            text: "Mended fishing net"
+          - roll:
+              min: 238
+              max: 238
+            text: "Salted or dried provisions"
+          - roll:
+              min: 239
+              max: 239
+            text: "Banner of an unknown clan"
+          - roll:
+              min: 240
+              max: 240
+            text: "Broken horseshoe"
+          - roll:
+              min: 241
+              max: 241
+            text: "Hidden quiver of arrows"
+          - roll:
+              min: 242
+              max: 242
+            text: "Discarded ale horn"
+          - roll:
+              min: 243
+              max: 243
+            text: "Fletching supplies"
+          - roll:
+              min: 244
+              max: 244
+            text: "Cracked hand axe"
+          - roll:
+              min: 245
+              max: 245
+            text: "Whetstone of black iron"
+          - roll:
+              min: 246
+              max: 246
+            text: "Torn tapestry"
+          - roll:
+              min: 247
+              max: 247
+            text: "Box of strange dirt"
+          - roll:
+              min: 248
+              max: 248
+            text: "Weapon cleaning supplies"
+          - roll:
+              min: 249
+              max: 249
+            text: "Cloth stained with dried blood"
+          - roll:
+              min: 250
+              max: 250
+            text: "Burned body"
+          - roll:
+              min: 251
+              max: 251
+            text: "Bag of bones"
+          - roll:
+              min: 252
+              max: 252
+            text: "Iron spike"
+          - roll:
+              min: 253
+              max: 253
+            text: "Small piece of quartz"
+          - roll:
+              min: 254
+              max: 254
+            text: "Sword hilt"
+          - roll:
+              min: 255
+              max: 255
+            text: "Crude map of nearby settlements"
+          - roll:
+              min: 256
+              max: 256
+            text: "Preserved raven wing"
+          - roll:
+              min: 257
+              max: 257
+            text: "Large iron hook"
+          - roll:
+              min: 258
+              max: 258
+            text: "Unusual seashell"
+          - roll:
+              min: 259
+              max: 259
+            text: "Funeral urn"
+          - roll:
+              min: 260
+              max: 260
+            text: "Iron skillet"
+          - roll:
+              min: 261
+              max: 261
+            text: "Split cast iron pot"
+          - roll:
+              min: 262
+              max: 262
+            text: "Observant bird of prey"
+          - roll:
+              min: 263
+              max: 263
+            text: "Shark tooth necklace"
+          - roll:
+              min: 264
+              max: 264
+            text: "Stone basin"
+          - roll:
+              min: 265
+              max: 265
+            text: "Fragments of a cracked egg"
+          - roll:
+              min: 266
+              max: 266
+            text: "Iron door handle"
+          - roll:
+              min: 267
+              max: 267
+            text: "Dagger with a bone hilt"
+          - roll:
+              min: 268
+              max: 268
+            text: "Wood auger"
+          - roll:
+              min: 269
+              max: 269
+            text: "Primitive astrolabe"
+          - roll:
+              min: 270
+              max: 270
+            text: "Statuette that weeps blood"
+          - roll:
+              min: 271
+              max: 271
+            text: "Helmet with broken antlers"
+          - roll:
+              min: 272
+              max: 272
+            text: "Mildewed bedroll"
+          - roll:
+              min: 273
+              max: 273
+            text: "Rudimentary smoking pipe"
+          - roll:
+              min: 274
+              max: 274
+            text: "Sword of unusual design"
+          - roll:
+              min: 275
+              max: 275
+            text: "Bag of spoiled grain"
+          - roll:
+              min: 276
+              max: 276
+            text: "Petrified wood"
+          - roll:
+              min: 277
+              max: 277
+            text: "Worn hand drum"
+          - roll:
+              min: 278
+              max: 278
+            text: "Stacked firewood"
+          - roll:
+              min: 279
+              max: 279
+            text: "Rusted scythe"
+          - roll:
+              min: 280
+              max: 280
+            text: "Single letter scratched in the floor or dirt"
+          - roll:
+              min: 281
+              max: 281
+            text: "Demonic mask"
+          - roll:
+              min: 282
+              max: 282
+            text: "Shrunken head"
+          - roll:
+              min: 283
+              max: 283
+            text: "Jar of sweet sap"
+          - roll:
+              min: 284
+              max: 284
+            text: "Flask of spiced cider"
+          - roll:
+              min: 285
+              max: 285
+            text: "Blocks of wood"
+          - roll:
+              min: 286
+              max: 286
+            text: "Fossil of an ancient creature"
+          - roll:
+              min: 287
+              max: 287
+            text: "Cracked walking stick with sigils"
+          - roll:
+              min: 288
+              max: 288
+            text: "Dirt-encrusted chalice"
+          - roll:
+              min: 289
+              max: 289
+            text: "Obsidian arrow"
+          - roll:
+              min: 290
+              max: 290
+            text: "Discarded pieces of leather armor"
+          - roll:
+              min: 291
+              max: 291
+            text: "Shimmering cloak"
+          - roll:
+              min: 292
+              max: 292
+            text: "Smoldering firepit"
+          - roll:
+              min: 293
+              max: 293
+            text: "Skinning knife"
+          - roll:
+              min: 294
+              max: 294
+            text: "Small, uncut jewel"
+          - roll:
+              min: 295
+              max: 295
+            text: "Decorative egg"
+          - roll:
+              min: 296
+              max: 296
+            text: "Broken leather straps"
+          - roll:
+              min: 297
+              max: 297
+            text: "Key of bone"
+          - roll:
+              min: 298
+              max: 298
+            text: "Straight peen hammer"
+          - roll:
+              min: 299
+              max: 299
+            text: "Large file or chisel"
+          - roll:
+              min: 300
+              max: 300
+            text: "Buried Mace"
+      action:
+        name: "Action"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Scheme"
+          - roll:
+              min: 2
+              max: 2
+            text: "Clash"
+          - roll:
+              min: 3
+              max: 3
+            text: "Weaken"
+          - roll:
+              min: 4
+              max: 4
+            text: "Initiate"
+          - roll:
+              min: 5
+              max: 5
+            text: "Create"
+          - roll:
+              min: 6
+              max: 6
+            text: "Swear"
+          - roll:
+              min: 7
+              max: 7
+            text: "Avenge"
+          - roll:
+              min: 8
+              max: 8
+            text: "Guard"
+          - roll:
+              min: 9
+              max: 9
+            text: "Defeat"
+          - roll:
+              min: 10
+              max: 10
+            text: "Control"
+          - roll:
+              min: 11
+              max: 11
+            text: "Break"
+          - roll:
+              min: 12
+              max: 12
+            text: "Risk"
+          - roll:
+              min: 13
+              max: 13
+            text: "Surrender"
+          - roll:
+              min: 14
+              max: 14
+            text: "Inspect"
+          - roll:
+              min: 15
+              max: 15
+            text: "Raid"
+          - roll:
+              min: 16
+              max: 16
+            text: "Evade"
+          - roll:
+              min: 17
+              max: 17
+            text: "Assault"
+          - roll:
+              min: 18
+              max: 18
+            text: "Deflect"
+          - roll:
+              min: 19
+              max: 19
+            text: "Threaten"
+          - roll:
+              min: 20
+              max: 20
+            text: "Attack"
+          - roll:
+              min: 21
+              max: 21
+            text: "Leave"
+          - roll:
+              min: 22
+              max: 22
+            text: "Preserve"
+          - roll:
+              min: 23
+              max: 23
+            text: "Manipulate"
+          - roll:
+              min: 24
+              max: 24
+            text: "Remove"
+          - roll:
+              min: 25
+              max: 25
+            text: "Eliminate"
+          - roll:
+              min: 26
+              max: 26
+            text: "Withdraw"
+          - roll:
+              min: 27
+              max: 27
+            text: "Abandon"
+          - roll:
+              min: 28
+              max: 28
+            text: "Investigate"
+          - roll:
+              min: 29
+              max: 29
+            text: "Hold"
+          - roll:
+              min: 30
+              max: 30
+            text: "Focus"
+          - roll:
+              min: 31
+              max: 31
+            text: "Uncover"
+          - roll:
+              min: 32
+              max: 32
+            text: "Breach"
+          - roll:
+              min: 33
+              max: 33
+            text: "Aid"
+          - roll:
+              min: 34
+              max: 34
+            text: "Uphold"
+          - roll:
+              min: 35
+              max: 35
+            text: "Falter"
+          - roll:
+              min: 36
+              max: 36
+            text: "Suppress"
+          - roll:
+              min: 37
+              max: 37
+            text: "Hunt"
+          - roll:
+              min: 38
+              max: 38
+            text: "Share"
+          - roll:
+              min: 39
+              max: 39
+            text: "Destroy"
+          - roll:
+              min: 40
+              max: 40
+            text: "Avoid"
+          - roll:
+              min: 41
+              max: 41
+            text: "Reject"
+          - roll:
+              min: 42
+              max: 42
+            text: "Demand"
+          - roll:
+              min: 43
+              max: 43
+            text: "Explore"
+          - roll:
+              min: 44
+              max: 44
+            text: "Bolster"
+          - roll:
+              min: 45
+              max: 45
+            text: "Seize"
+          - roll:
+              min: 46
+              max: 46
+            text: "Mourn"
+          - roll:
+              min: 47
+              max: 47
+            text: "Reveal"
+          - roll:
+              min: 48
+              max: 48
+            text: "Gather"
+          - roll:
+              min: 49
+              max: 49
+            text: "Defy"
+          - roll:
+              min: 50
+              max: 50
+            text: "Transform"
+          - roll:
+              min: 51
+              max: 51
+            text: "Persevere"
+          - roll:
+              min: 52
+              max: 52
+            text: "Serve"
+          - roll:
+              min: 53
+              max: 53
+            text: "Begin"
+          - roll:
+              min: 54
+              max: 54
+            text: "Move"
+          - roll:
+              min: 55
+              max: 55
+            text: "Coordinate"
+          - roll:
+              min: 56
+              max: 56
+            text: "Resist"
+          - roll:
+              min: 57
+              max: 57
+            text: "Await"
+          - roll:
+              min: 58
+              max: 58
+            text: "Impress"
+          - roll:
+              min: 59
+              max: 59
+            text: "Take"
+          - roll:
+              min: 60
+              max: 60
+            text: "Oppose"
+          - roll:
+              min: 61
+              max: 61
+            text: "Capture"
+          - roll:
+              min: 62
+              max: 62
+            text: "Overwhelm"
+          - roll:
+              min: 63
+              max: 63
+            text: "Challenge"
+          - roll:
+              min: 64
+              max: 64
+            text: "Acquire"
+          - roll:
+              min: 65
+              max: 65
+            text: "Protect"
+          - roll:
+              min: 66
+              max: 66
+            text: "Finish"
+          - roll:
+              min: 67
+              max: 67
+            text: "Strengthen"
+          - roll:
+              min: 68
+              max: 68
+            text: "Restore"
+          - roll:
+              min: 69
+              max: 69
+            text: "Advance"
+          - roll:
+              min: 70
+              max: 70
+            text: "Command"
+          - roll:
+              min: 71
+              max: 71
+            text: "Refuse"
+          - roll:
+              min: 72
+              max: 72
+            text: "Find"
+          - roll:
+              min: 73
+              max: 73
+            text: "Deliver"
+          - roll:
+              min: 74
+              max: 74
+            text: "Hide"
+          - roll:
+              min: 75
+              max: 75
+            text: "Fortify"
+          - roll:
+              min: 76
+              max: 76
+            text: "Betray"
+          - roll:
+              min: 77
+              max: 77
+            text: "Secure"
+          - roll:
+              min: 78
+              max: 78
+            text: "Arrive"
+          - roll:
+              min: 79
+              max: 79
+            text: "Affect"
+          - roll:
+              min: 80
+              max: 80
+            text: "Change"
+          - roll:
+              min: 81
+              max: 81
+            text: "Defend"
+          - roll:
+              min: 82
+              max: 82
+            text: "Debate"
+          - roll:
+              min: 83
+              max: 83
+            text: "Support"
+          - roll:
+              min: 84
+              max: 84
+            text: "Follow"
+          - roll:
+              min: 85
+              max: 85
+            text: "Construct"
+          - roll:
+              min: 86
+              max: 86
+            text: "Locate"
+          - roll:
+              min: 87
+              max: 87
+            text: "Endure"
+          - roll:
+              min: 88
+              max: 88
+            text: "Release"
+          - roll:
+              min: 89
+              max: 89
+            text: "Lose"
+          - roll:
+              min: 90
+              max: 90
+            text: "Reduce"
+          - roll:
+              min: 91
+              max: 91
+            text: "Escalate"
+          - roll:
+              min: 92
+              max: 92
+            text: "Distract"
+          - roll:
+              min: 93
+              max: 93
+            text: "Journey"
+          - roll:
+              min: 94
+              max: 94
+            text: "Escort"
+          - roll:
+              min: 95
+              max: 95
+            text: "Learn"
+          - roll:
+              min: 96
+              max: 96
+            text: "Communicate"
+          - roll:
+              min: 97
+              max: 97
+            text: "Depart"
+          - roll:
+              min: 98
+              max: 98
+            text: "Search"
+          - roll:
+              min: 99
+              max: 99
+            text: "Charge"
+          - roll:
+              min: 100
+              max: 100
+            text: "Summon"
+          - roll:
+              min: 101
+              max: 101
+            text: "Terrorize"
+          - roll:
+              min: 102
+              max: 102
+            text: "Vanquish"
+          - roll:
+              min: 103
+              max: 103
+            text: "Modify"
+          - roll:
+              min: 104
+              max: 104
+            text: "Eclipse"
+          - roll:
+              min: 105
+              max: 105
+            text: "Splinter"
+          - roll:
+              min: 106
+              max: 106
+            text: "Extinguish"
+          - roll:
+              min: 107
+              max: 107
+            text: "Compel"
+          - roll:
+              min: 108
+              max: 108
+            text: "Ignite"
+          - roll:
+              min: 109
+              max: 109
+            text: "Transfigure"
+          - roll:
+              min: 110
+              max: 110
+            text: "Embrace"
+          - roll:
+              min: 111
+              max: 111
+            text: "Govern"
+          - roll:
+              min: 112
+              max: 112
+            text: "Discern"
+          - roll:
+              min: 113
+              max: 113
+            text: "Subdue"
+          - roll:
+              min: 114
+              max: 114
+            text: "Purge"
+          - roll:
+              min: 115
+              max: 115
+            text: "Dominate"
+          - roll:
+              min: 116
+              max: 116
+            text: "Humiliate"
+          - roll:
+              min: 117
+              max: 117
+            text: "Immolate"
+          - roll:
+              min: 118
+              max: 118
+            text: "Deceive"
+          - roll:
+              min: 119
+              max: 119
+            text: "Shame"
+          - roll:
+              min: 120
+              max: 120
+            text: "Demolish"
+          - roll:
+              min: 121
+              max: 121
+            text: "Revitalize"
+          - roll:
+              min: 122
+              max: 122
+            text: "Deviate"
+          - roll:
+              min: 123
+              max: 123
+            text: "Deposit"
+          - roll:
+              min: 124
+              max: 124
+            text: "Embellish"
+          - roll:
+              min: 125
+              max: 125
+            text: "Scatter"
+          - roll:
+              min: 126
+              max: 126
+            text: "Ambush"
+          - roll:
+              min: 127
+              max: 127
+            text: "Ban"
+          - roll:
+              min: 128
+              max: 128
+            text: "Spawn"
+          - roll:
+              min: 129
+              max: 129
+            text: "Consecrate"
+          - roll:
+              min: 130
+              max: 130
+            text: "Design"
+          - roll:
+              min: 131
+              max: 131
+            text: "Amplify"
+          - roll:
+              min: 132
+              max: 132
+            text: "Expand"
+          - roll:
+              min: 133
+              max: 133
+            text: "Order"
+          - roll:
+              min: 134
+              max: 134
+            text: "Position"
+          - roll:
+              min: 135
+              max: 135
+            text: "Revile"
+          - roll:
+              min: 136
+              max: 136
+            text: "Engulf"
+          - roll:
+              min: 137
+              max: 137
+            text: "Coalesce"
+          - roll:
+              min: 138
+              max: 138
+            text: "Poison"
+          - roll:
+              min: 139
+              max: 139
+            text: "Dismantle"
+          - roll:
+              min: 140
+              max: 140
+            text: "Infuse"
+          - roll:
+              min: 141
+              max: 141
+            text: "Intertwine"
+          - roll:
+              min: 142
+              max: 142
+            text: "Engender"
+          - roll:
+              min: 143
+              max: 143
+            text: "Forgive"
+          - roll:
+              min: 144
+              max: 144
+            text: "Plunder"
+          - roll:
+              min: 145
+              max: 145
+            text: "Contaminate"
+          - roll:
+              min: 146
+              max: 146
+            text: "Insult"
+          - roll:
+              min: 147
+              max: 147
+            text: "Amend"
+          - roll:
+              min: 148
+              max: 148
+            text: "Emanate"
+          - roll:
+              min: 149
+              max: 149
+            text: "Grieve"
+          - roll:
+              min: 150
+              max: 150
+            text: "Grapple"
+          - roll:
+              min: 151
+              max: 151
+            text: "Veil"
+          - roll:
+              min: 152
+              max: 152
+            text: "Shepherd"
+          - roll:
+              min: 153
+              max: 153
+            text: "Implant"
+          - roll:
+              min: 154
+              max: 154
+            text: "Violate"
+          - roll:
+              min: 155
+              max: 155
+            text: "Strangle"
+          - roll:
+              min: 156
+              max: 156
+            text: "Magnify"
+          - roll:
+              min: 157
+              max: 157
+            text: "Assail"
+          - roll:
+              min: 158
+              max: 158
+            text: "Conceal"
+          - roll:
+              min: 159
+              max: 159
+            text: "Fracture"
+          - roll:
+              min: 160
+              max: 160
+            text: "Harden"
+          - roll:
+              min: 161
+              max: 161
+            text: "Imbue"
+          - roll:
+              min: 162
+              max: 162
+            text: "Isolate"
+          - roll:
+              min: 163
+              max: 163
+            text: "Sculpt"
+          - roll:
+              min: 164
+              max: 164
+            text: "Refresh"
+          - roll:
+              min: 165
+              max: 165
+            text: "Steer"
+          - roll:
+              min: 166
+              max: 166
+            text: "Emit"
+          - roll:
+              min: 167
+              max: 167
+            text: "Stifle"
+          - roll:
+              min: 168
+              max: 168
+            text: "Mutate"
+          - roll:
+              min: 169
+              max: 169
+            text: "Alter"
+          - roll:
+              min: 170
+              max: 170
+            text: "Dissolve"
+          - roll:
+              min: 171
+              max: 171
+            text: "Grow"
+          - roll:
+              min: 172
+              max: 172
+            text: "Unravel"
+          - roll:
+              min: 173
+              max: 173
+            text: "Deteriorate"
+          - roll:
+              min: 174
+              max: 174
+            text: "Condemn"
+          - roll:
+              min: 175
+              max: 175
+            text: "Incite"
+          - roll:
+              min: 176
+              max: 176
+            text: "Conquer"
+          - roll:
+              min: 177
+              max: 177
+            text: "Absorb"
+          - roll:
+              min: 178
+              max: 178
+            text: "Echo"
+          - roll:
+              min: 179
+              max: 179
+            text: "Resolve"
+          - roll:
+              min: 180
+              max: 180
+            text: "Elude"
+          - roll:
+              min: 181
+              max: 181
+            text: "Juxtapose"
+          - roll:
+              min: 182
+              max: 182
+            text: "Rush"
+          - roll:
+              min: 183
+              max: 183
+            text: "Reconfigure"
+          - roll:
+              min: 184
+              max: 184
+            text: "Probe"
+          - roll:
+              min: 185
+              max: 185
+            text: "Instruct"
+          - roll:
+              min: 186
+              max: 186
+            text: "Guide"
+          - roll:
+              min: 187
+              max: 187
+            text: "Repulse"
+          - roll:
+              min: 188
+              max: 188
+            text: "Deter"
+          - roll:
+              min: 189
+              max: 189
+            text: "Overcome"
+          - roll:
+              min: 190
+              max: 190
+            text: "Devour"
+          - roll:
+              min: 191
+              max: 191
+            text: "Arrest"
+          - roll:
+              min: 192
+              max: 192
+            text: "Fuse"
+          - roll:
+              min: 193
+              max: 193
+            text: "Bleed"
+          - roll:
+              min: 194
+              max: 194
+            text: "Ruin"
+          - roll:
+              min: 195
+              max: 195
+            text: "Raise"
+          - roll:
+              min: 196
+              max: 196
+            text: "Twist"
+          - roll:
+              min: 197
+              max: 197
+            text: "Exacerbate"
+          - roll:
+              min: 198
+              max: 198
+            text: "Infringe"
+          - roll:
+              min: 199
+              max: 199
+            text: "Corrode"
+          - roll:
+              min: 200
+              max: 200
+            text: "Atone"
+          - roll:
+              min: 201
+              max: 201
+            text: "Reap"
+          - roll:
+              min: 202
+              max: 202
+            text: "Reposition"
+          - roll:
+              min: 203
+              max: 203
+            text: "Unveil"
+          - roll:
+              min: 204
+              max: 204
+            text: "Assert"
+          - roll:
+              min: 205
+              max: 205
+            text: "Insulate"
+          - roll:
+              min: 206
+              max: 206
+            text: "Unearth"
+          - roll:
+              min: 207
+              max: 207
+            text: "Build"
+          - roll:
+              min: 208
+              max: 208
+            text: "Discover"
+          - roll:
+              min: 209
+              max: 209
+            text: "Mystify"
+          - roll:
+              min: 210
+              max: 210
+            text: "Sabotage"
+          - roll:
+              min: 211
+              max: 211
+            text: "Rend"
+          - roll:
+              min: 212
+              max: 212
+            text: "Devastate"
+          - roll:
+              min: 213
+              max: 213
+            text: "Dissect"
+          - roll:
+              min: 214
+              max: 214
+            text: "Batter"
+          - roll:
+              min: 215
+              max: 215
+            text: "Augment"
+          - roll:
+              min: 216
+              max: 216
+            text: "Empower"
+          - roll:
+              min: 217
+              max: 217
+            text: "Defuse"
+          - roll:
+              min: 218
+              max: 218
+            text: "Repel"
+          - roll:
+              min: 219
+              max: 219
+            text: "Untangle"
+          - roll:
+              min: 220
+              max: 220
+            text: "Obtain"
+          - roll:
+              min: 221
+              max: 221
+            text: "Hinder"
+          - roll:
+              min: 222
+              max: 222
+            text: "Stretch"
+          - roll:
+              min: 223
+              max: 223
+            text: "Boost"
+          - roll:
+              min: 224
+              max: 224
+            text: "Nurture"
+          - roll:
+              min: 225
+              max: 225
+            text: "Catch"
+          - roll:
+              min: 226
+              max: 226
+            text: "Ambush"
+          - roll:
+              min: 227
+              max: 227
+            text: "Desecrate"
+          - roll:
+              min: 228
+              max: 228
+            text: "Bury"
+          - roll:
+              min: 229
+              max: 229
+            text: "Contort"
+          - roll:
+              min: 230
+              max: 230
+            text: "Steal"
+          - roll:
+              min: 231
+              max: 231
+            text: "Inhibit"
+          - roll:
+              min: 232
+              max: 232
+            text: "Drain"
+          - roll:
+              min: 233
+              max: 233
+            text: "Struggle"
+          - roll:
+              min: 234
+              max: 234
+            text: "Provoke"
+          - roll:
+              min: 235
+              max: 235
+            text: "Impart"
+          - roll:
+              min: 236
+              max: 236
+            text: "Reconnect"
+          - roll:
+              min: 237
+              max: 237
+            text: "Shake"
+          - roll:
+              min: 238
+              max: 238
+            text: "Excavate"
+          - roll:
+              min: 239
+              max: 239
+            text: "Choke"
+          - roll:
+              min: 240
+              max: 240
+            text: "Crush"
+          - roll:
+              min: 241
+              max: 241
+            text: "Shatter"
+          - roll:
+              min: 242
+              max: 242
+            text: "Illuminate"
+          - roll:
+              min: 243
+              max: 243
+            text: "Ensnare"
+          - roll:
+              min: 244
+              max: 244
+            text: "Diminish"
+          - roll:
+              min: 245
+              max: 245
+            text: "Imitate"
+          - roll:
+              min: 246
+              max: 246
+            text: "Refine"
+          - roll:
+              min: 247
+              max: 247
+            text: "Weave"
+          - roll:
+              min: 248
+              max: 248
+            text: "Forge"
+          - roll:
+              min: 249
+              max: 249
+            text: "Sustain"
+          - roll:
+              min: 250
+              max: 250
+            text: "Expel"
+          - roll:
+              min: 251
+              max: 251
+            text: "Consume"
+          - roll:
+              min: 252
+              max: 252
+            text: "Wreck"
+          - roll:
+              min: 253
+              max: 253
+            text: "Lead"
+          - roll:
+              min: 254
+              max: 254
+            text: "Amass"
+          - roll:
+              min: 255
+              max: 255
+            text: "Climb"
+          - roll:
+              min: 256
+              max: 256
+            text: "Revere"
+          - roll:
+              min: 257
+              max: 257
+            text: "Pollute"
+          - roll:
+              min: 258
+              max: 258
+            text: "Stalk"
+          - roll:
+              min: 259
+              max: 259
+            text: "Disrupt"
+          - roll:
+              min: 260
+              max: 260
+            text: "Entice"
+          - roll:
+              min: 261
+              max: 261
+            text: "Oppress"
+          - roll:
+              min: 262
+              max: 262
+            text: "Smite"
+          - roll:
+              min: 263
+              max: 263
+            text: "Ravage"
+          - roll:
+              min: 264
+              max: 264
+            text: "Starve"
+          - roll:
+              min: 265
+              max: 265
+            text: "Affirm"
+          - roll:
+              min: 266
+              max: 266
+            text: "Reconcile"
+          - roll:
+              min: 267
+              max: 267
+            text: "Soften"
+          - roll:
+              min: 268
+              max: 268
+            text: "Restrain"
+          - roll:
+              min: 269
+              max: 269
+            text: "Expose"
+          - roll:
+              min: 270
+              max: 270
+            text: "Commune"
+          - roll:
+              min: 271
+              max: 271
+            text: "Blame"
+          - roll:
+              min: 272
+              max: 272
+            text: "Revoke"
+          - roll:
+              min: 273
+              max: 273
+            text: "Extract"
+          - roll:
+              min: 274
+              max: 274
+            text: "Smother"
+          - roll:
+              min: 275
+              max: 275
+            text: "Obscure"
+          - roll:
+              min: 276
+              max: 276
+            text: "Advise"
+          - roll:
+              min: 277
+              max: 277
+            text: "Evoke"
+          - roll:
+              min: 278
+              max: 278
+            text: "Strike"
+          - roll:
+              min: 279
+              max: 279
+            text: "Kindle"
+          - roll:
+              min: 280
+              max: 280
+            text: "Subvert"
+          - roll:
+              min: 281
+              max: 281
+            text: "Forbid"
+          - roll:
+              min: 282
+              max: 282
+            text: "Sever"
+          - roll:
+              min: 283
+              max: 283
+            text: "Suffocate"
+          - roll:
+              min: 284
+              max: 284
+            text: "Corrupt"
+          - roll:
+              min: 285
+              max: 285
+            text: "Retreat"
+          - roll:
+              min: 286
+              max: 286
+            text: "Detect"
+          - roll:
+              min: 287
+              max: 287
+            text: "Spurn"
+          - roll:
+              min: 288
+              max: 288
+            text: "Prune"
+          - roll:
+              min: 289
+              max: 289
+            text: "Pierce"
+          - roll:
+              min: 290
+              max: 290
+            text: "Race"
+          - roll:
+              min: 291
+              max: 291
+            text: "Enlarge"
+          - roll:
+              min: 292
+              max: 292
+            text: "Frighten"
+          - roll:
+              min: 293
+              max: 293
+            text: "Fight"
+          - roll:
+              min: 294
+              max: 294
+            text: "Wrest"
+          - roll:
+              min: 295
+              max: 295
+            text: "Strain"
+          - roll:
+              min: 296
+              max: 296
+            text: "Embolden"
+          - roll:
+              min: 297
+              max: 297
+            text: "Erode"
+          - roll:
+              min: 298
+              max: 298
+            text: "Winnow"
+          - roll:
+              min: 299
+              max: 299
+            text: "Coerce"
+          - roll:
+              min: 300
+              max: 300
+            text: "Awaken"
+      theme:
+        name: "Theme"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 1
+            text: "Risk"
+          - roll:
+              min: 2
+              max: 2
+            text: "Ability"
+          - roll:
+              min: 3
+              max: 3
+            text: "Price"
+          - roll:
+              min: 4
+              max: 4
+            text: "Ally"
+          - roll:
+              min: 5
+              max: 5
+            text: "Battle"
+          - roll:
+              min: 6
+              max: 6
+            text: "Safety"
+          - roll:
+              min: 7
+              max: 7
+            text: "Survival"
+          - roll:
+              min: 8
+              max: 8
+            text: "Weapon"
+          - roll:
+              min: 9
+              max: 9
+            text: "Wound"
+          - roll:
+              min: 10
+              max: 10
+            text: "Shelter"
+          - roll:
+              min: 11
+              max: 11
+            text: "Leader"
+          - roll:
+              min: 12
+              max: 12
+            text: "Fear"
+          - roll:
+              min: 13
+              max: 13
+            text: "Time"
+          - roll:
+              min: 14
+              max: 14
+            text: "Duty"
+          - roll:
+              min: 15
+              max: 15
+            text: "Secret"
+          - roll:
+              min: 16
+              max: 16
+            text: "Innocence"
+          - roll:
+              min: 17
+              max: 17
+            text: "Renown"
+          - roll:
+              min: 18
+              max: 18
+            text: "Direction"
+          - roll:
+              min: 19
+              max: 19
+            text: "Death"
+          - roll:
+              min: 20
+              max: 20
+            text: "Honor"
+          - roll:
+              min: 21
+              max: 21
+            text: "Labor"
+          - roll:
+              min: 22
+              max: 22
+            text: "Solution"
+          - roll:
+              min: 23
+              max: 23
+            text: "Tool"
+          - roll:
+              min: 24
+              max: 24
+            text: "Balance"
+          - roll:
+              min: 25
+              max: 25
+            text: "Love"
+          - roll:
+              min: 26
+              max: 26
+            text: "Barrier"
+          - roll:
+              min: 27
+              max: 27
+            text: "Creation"
+          - roll:
+              min: 28
+              max: 28
+            text: "Decay"
+          - roll:
+              min: 29
+              max: 29
+            text: "Trade"
+          - roll:
+              min: 30
+              max: 30
+            text: "Bond"
+          - roll:
+              min: 31
+              max: 31
+            text: "Hope"
+          - roll:
+              min: 32
+              max: 32
+            text: "Superstition"
+          - roll:
+              min: 33
+              max: 33
+            text: "Peace"
+          - roll:
+              min: 34
+              max: 34
+            text: "Deception"
+          - roll:
+              min: 35
+              max: 35
+            text: "History"
+          - roll:
+              min: 36
+              max: 36
+            text: "World"
+          - roll:
+              min: 37
+              max: 37
+            text: "Vow"
+          - roll:
+              min: 38
+              max: 38
+            text: "Protection"
+          - roll:
+              min: 39
+              max: 39
+            text: "Nature"
+          - roll:
+              min: 40
+              max: 40
+            text: "Opinion"
+          - roll:
+              min: 41
+              max: 41
+            text: "Burden"
+          - roll:
+              min: 42
+              max: 42
+            text: "Vengeance"
+          - roll:
+              min: 43
+              max: 43
+            text: "Opportunity"
+          - roll:
+              min: 44
+              max: 44
+            text: "Faction"
+          - roll:
+              min: 45
+              max: 45
+            text: "Danger"
+          - roll:
+              min: 46
+              max: 46
+            text: "Corruption"
+          - roll:
+              min: 47
+              max: 47
+            text: "Freedom"
+          - roll:
+              min: 48
+              max: 48
+            text: "Debt"
+          - roll:
+              min: 49
+              max: 49
+            text: "Hate"
+          - roll:
+              min: 50
+              max: 50
+            text: "Possession"
+          - roll:
+              min: 51
+              max: 51
+            text: "Stranger"
+          - roll:
+              min: 52
+              max: 52
+            text: "Passage"
+          - roll:
+              min: 53
+              max: 53
+            text: "Land"
+          - roll:
+              min: 54
+              max: 54
+            text: "Creature"
+          - roll:
+              min: 55
+              max: 55
+            text: "Disease"
+          - roll:
+              min: 56
+              max: 56
+            text: "Advantage"
+          - roll:
+              min: 57
+              max: 57
+            text: "Blood"
+          - roll:
+              min: 58
+              max: 58
+            text: "Language"
+          - roll:
+              min: 59
+              max: 59
+            text: "Rumor"
+          - roll:
+              min: 60
+              max: 60
+            text: "Weakness"
+          - roll:
+              min: 61
+              max: 61
+            text: "Greed"
+          - roll:
+              min: 62
+              max: 62
+            text: "Family"
+          - roll:
+              min: 63
+              max: 63
+            text: "Resource"
+          - roll:
+              min: 64
+              max: 64
+            text: "Structure"
+          - roll:
+              min: 65
+              max: 65
+            text: "Dream"
+          - roll:
+              min: 66
+              max: 66
+            text: "Community"
+          - roll:
+              min: 67
+              max: 67
+            text: "War"
+          - roll:
+              min: 68
+              max: 68
+            text: "Portent"
+          - roll:
+              min: 69
+              max: 69
+            text: "Prize"
+          - roll:
+              min: 70
+              max: 70
+            text: "Destiny"
+          - roll:
+              min: 71
+              max: 71
+            text: "Momentum"
+          - roll:
+              min: 72
+              max: 72
+            text: "Power"
+          - roll:
+              min: 73
+              max: 73
+            text: "Memory"
+          - roll:
+              min: 74
+              max: 74
+            text: "Ruin"
+          - roll:
+              min: 75
+              max: 75
+            text: "Mysticism"
+          - roll:
+              min: 76
+              max: 76
+            text: "Rival"
+          - roll:
+              min: 77
+              max: 77
+            text: "Problem"
+          - roll:
+              min: 78
+              max: 78
+            text: "Idea"
+          - roll:
+              min: 79
+              max: 79
+            text: "Revenge"
+          - roll:
+              min: 80
+              max: 80
+            text: "Health"
+          - roll:
+              min: 81
+              max: 81
+            text: "Fellowship"
+          - roll:
+              min: 82
+              max: 82
+            text: "Enemy"
+          - roll:
+              min: 83
+              max: 83
+            text: "Religion"
+          - roll:
+              min: 84
+              max: 84
+            text: "Spirit"
+          - roll:
+              min: 85
+              max: 85
+            text: "Fame"
+          - roll:
+              min: 86
+              max: 86
+            text: "Desolation"
+          - roll:
+              min: 87
+              max: 87
+            text: "Strength"
+          - roll:
+              min: 88
+              max: 88
+            text: "Knowledge"
+          - roll:
+              min: 89
+              max: 89
+            text: "Truth"
+          - roll:
+              min: 90
+              max: 90
+            text: "Quest"
+          - roll:
+              min: 91
+              max: 91
+            text: "Pride"
+          - roll:
+              min: 92
+              max: 92
+            text: "Loss"
+          - roll:
+              min: 93
+              max: 93
+            text: "Law"
+          - roll:
+              min: 94
+              max: 94
+            text: "Path"
+          - roll:
+              min: 95
+              max: 95
+            text: "Warning"
+          - roll:
+              min: 96
+              max: 96
+            text: "Relationship"
+          - roll:
+              min: 97
+              max: 97
+            text: "Wealth"
+          - roll:
+              min: 98
+              max: 98
+            text: "Home"
+          - roll:
+              min: 99
+              max: 99
+            text: "Strategy"
+          - roll:
+              min: 100
+              max: 100
+            text: "Supply"
+          - roll:
+              min: 101
+              max: 101
+            text: "Treasure"
+          - roll:
+              min: 102
+              max: 102
+            text: "Victory"
+          - roll:
+              min: 103
+              max: 103
+            text: "Energy"
+          - roll:
+              min: 104
+              max: 104
+            text: "Society"
+          - roll:
+              min: 105
+              max: 105
+            text: "Disruption"
+          - roll:
+              min: 106
+              max: 106
+            text: "Imitation"
+          - roll:
+              min: 107
+              max: 107
+            text: "Belief"
+          - roll:
+              min: 108
+              max: 108
+            text: "Blessing"
+          - roll:
+              min: 109
+              max: 109
+            text: "Worth"
+          - roll:
+              min: 110
+              max: 110
+            text: "Failure"
+          - roll:
+              min: 111
+              max: 111
+            text: "End"
+          - roll:
+              min: 112
+              max: 112
+            text: "Anger"
+          - roll:
+              min: 113
+              max: 113
+            text: "Miracle"
+          - roll:
+              min: 114
+              max: 114
+            text: "Competition"
+          - roll:
+              min: 115
+              max: 115
+            text: "Union"
+          - roll:
+              min: 116
+              max: 116
+            text: "Security"
+          - roll:
+              min: 117
+              max: 117
+            text: "Achievement"
+          - roll:
+              min: 118
+              max: 118
+            text: "Desertion"
+          - roll:
+              min: 119
+              max: 119
+            text: "Control"
+          - roll:
+              min: 120
+              max: 120
+            text: "Deceit"
+          - roll:
+              min: 121
+              max: 121
+            text: "Redemption"
+          - roll:
+              min: 122
+              max: 122
+            text: "Sympathy"
+          - roll:
+              min: 123
+              max: 123
+            text: "Vice"
+          - roll:
+              min: 124
+              max: 124
+            text: "Cowardice"
+          - roll:
+              min: 125
+              max: 125
+            text: "Beast"
+          - roll:
+              min: 126
+              max: 126
+            text: "Curse"
+          - roll:
+              min: 127
+              max: 127
+            text: "Struggle"
+          - roll:
+              min: 128
+              max: 128
+            text: "Wrath"
+          - roll:
+              min: 129
+              max: 129
+            text: "Connection"
+          - roll:
+              min: 130
+              max: 130
+            text: "Plot"
+          - roll:
+              min: 131
+              max: 131
+            text: "Patience"
+          - roll:
+              min: 132
+              max: 132
+            text: "Intelligence"
+          - roll:
+              min: 133
+              max: 133
+            text: "Devotion"
+          - roll:
+              min: 134
+              max: 134
+            text: "Cooperation"
+          - roll:
+              min: 135
+              max: 135
+            text: "Vanity"
+          - roll:
+              min: 136
+              max: 136
+            text: "Violation"
+          - roll:
+              min: 137
+              max: 137
+            text: "Rupture"
+          - roll:
+              min: 138
+              max: 138
+            text: "Warband"
+          - roll:
+              min: 139
+              max: 139
+            text: "Exploration"
+          - roll:
+              min: 140
+              max: 140
+            text: "Compassion"
+          - roll:
+              min: 141
+              max: 141
+            text: "Mystery"
+          - roll:
+              min: 142
+              max: 142
+            text: "Glory"
+          - roll:
+              min: 143
+              max: 143
+            text: "Oppression"
+          - roll:
+              min: 144
+              max: 144
+            text: "Ancestry"
+          - roll:
+              min: 145
+              max: 145
+            text: "Atonement"
+          - roll:
+              min: 146
+              max: 146
+            text: "Payment"
+          - roll:
+              min: 147
+              max: 147
+            text: "Betrayal"
+          - roll:
+              min: 148
+              max: 148
+            text: "Illness"
+          - roll:
+              min: 149
+              max: 149
+            text: "Brilliance"
+          - roll:
+              min: 150
+              max: 150
+            text: "Obstacle"
+          - roll:
+              min: 151
+              max: 151
+            text: "Ceremony"
+          - roll:
+              min: 152
+              max: 152
+            text: "Charity"
+          - roll:
+              min: 153
+              max: 153
+            text: "Disagreement"
+          - roll:
+              min: 154
+              max: 154
+            text: "Order"
+          - roll:
+              min: 155
+              max: 155
+            text: "Identity"
+          - roll:
+              min: 156
+              max: 156
+            text: "Company"
+          - roll:
+              min: 157
+              max: 157
+            text: "Disadvantage"
+          - roll:
+              min: 158
+              max: 158
+            text: "Dishonor"
+          - roll:
+              min: 159
+              max: 159
+            text: "Punishment"
+          - roll:
+              min: 160
+              max: 160
+            text: "Skirmish"
+          - roll:
+              min: 161
+              max: 161
+            text: "Transformation"
+          - roll:
+              min: 162
+              max: 162
+            text: "Trick"
+          - roll:
+              min: 163
+              max: 163
+            text: "Offense"
+          - roll:
+              min: 164
+              max: 164
+            text: "Plague"
+          - roll:
+              min: 165
+              max: 165
+            text: "Harm"
+          - roll:
+              min: 166
+              max: 166
+            text: "Proposal"
+          - roll:
+              min: 167
+              max: 167
+            text: "Change"
+          - roll:
+              min: 168
+              max: 168
+            text: "Dignity"
+          - roll:
+              min: 169
+              max: 169
+            text: "Misfortune"
+          - roll:
+              min: 170
+              max: 170
+            text: "Judgment"
+          - roll:
+              min: 171
+              max: 171
+            text: "Life"
+          - roll:
+              min: 172
+              max: 172
+            text: "Opulence"
+          - roll:
+              min: 173
+              max: 173
+            text: "Poverty"
+          - roll:
+              min: 174
+              max: 174
+            text: "Progress"
+          - roll:
+              min: 175
+              max: 175
+            text: "Horror"
+          - roll:
+              min: 176
+              max: 176
+            text: "Courage"
+          - roll:
+              min: 177
+              max: 177
+            text: "Covenant"
+          - roll:
+              min: 178
+              max: 178
+            text: "Shield"
+          - roll:
+              min: 179
+              max: 179
+            text: "Friend"
+          - roll:
+              min: 180
+              max: 180
+            text: "Growth"
+          - roll:
+              min: 181
+              max: 181
+            text: "Skill"
+          - roll:
+              min: 182
+              max: 182
+            text: "Conflict"
+          - roll:
+              min: 183
+              max: 183
+            text: "Dispute"
+          - roll:
+              min: 184
+              max: 184
+            text: "Madness"
+          - roll:
+              min: 185
+              max: 185
+            text: "Chaos"
+          - roll:
+              min: 186
+              max: 186
+            text: "Alliance"
+          - roll:
+              min: 187
+              max: 187
+            text: "Degradation"
+          - roll:
+              min: 188
+              max: 188
+            text: "Passion"
+          - roll:
+              min: 189
+              max: 189
+            text: "Essence"
+          - roll:
+              min: 190
+              max: 190
+            text: "Integrity"
+          - roll:
+              min: 191
+              max: 191
+            text: "Plan"
+          - roll:
+              min: 192
+              max: 192
+            text: "Relic"
+          - roll:
+              min: 193
+              max: 193
+            text: "Intolerance"
+          - roll:
+              min: 194
+              max: 194
+            text: "Support"
+          - roll:
+              min: 195
+              max: 195
+            text: "Extravagance"
+          - roll:
+              min: 196
+              max: 196
+            text: "Bias"
+          - roll:
+              min: 197
+              max: 197
+            text: "Fascination"
+          - roll:
+              min: 198
+              max: 198
+            text: "Crime"
+          - roll:
+              min: 199
+              max: 199
+            text: "Penance"
+          - roll:
+              min: 200
+              max: 200
+            text: "Monument"
+          - roll:
+              min: 201
+              max: 201
+            text: "Monster"
+          - roll:
+              min: 202
+              max: 202
+            text: "Insecurity"
+          - roll:
+              min: 203
+              max: 203
+            text: "Way"
+          - roll:
+              min: 204
+              max: 204
+            text: "Misuse"
+          - roll:
+              min: 205
+              max: 205
+            text: "Pain"
+          - roll:
+              min: 206
+              max: 206
+            text: "Trust"
+          - roll:
+              min: 207
+              max: 207
+            text: "Coup"
+          - roll:
+              min: 208
+              max: 208
+            text: "Riches"
+          - roll:
+              min: 209
+              max: 209
+            text: "Vision"
+          - roll:
+              min: 210
+              max: 210
+            text: "Ruler"
+          - roll:
+              min: 211
+              max: 211
+            text: "Resources"
+          - roll:
+              min: 212
+              max: 212
+            text: "Territory"
+          - roll:
+              min: 213
+              max: 213
+            text: "Inspiration"
+          - roll:
+              min: 214
+              max: 214
+            text: "Ritual"
+          - roll:
+              min: 215
+              max: 215
+            text: "Delay"
+          - roll:
+              min: 216
+              max: 216
+            text: "Triumph"
+          - roll:
+              min: 217
+              max: 217
+            text: "Defense"
+          - roll:
+              min: 218
+              max: 218
+            text: "Artistry"
+          - roll:
+              min: 219
+              max: 219
+            text: "Exchange"
+          - roll:
+              min: 220
+              max: 220
+            text: "Escape"
+          - roll:
+              min: 221
+              max: 221
+            text: "Supplies"
+          - roll:
+              min: 222
+              max: 222
+            text: "Exposure"
+          - roll:
+              min: 223
+              max: 223
+            text: "Mercy"
+          - roll:
+              min: 224
+              max: 224
+            text: "Faith"
+          - roll:
+              min: 225
+              max: 225
+            text: "Dwelling"
+          - roll:
+              min: 226
+              max: 226
+            text: "Justice"
+          - roll:
+              min: 227
+              max: 227
+            text: "Distortion"
+          - roll:
+              min: 228
+              max: 228
+            text: "Machination"
+          - roll:
+              min: 229
+              max: 229
+            text: "Talent"
+          - roll:
+              min: 230
+              max: 230
+            text: "Sickness"
+          - roll:
+              min: 231
+              max: 231
+            text: "Beauty"
+          - roll:
+              min: 232
+              max: 232
+            text: "Doubt"
+          - roll:
+              min: 233
+              max: 233
+            text: "Aid"
+          - roll:
+              min: 234
+              max: 234
+            text: "Influence"
+          - roll:
+              min: 235
+              max: 235
+            text: "Arrogance"
+          - roll:
+              min: 236
+              max: 236
+            text: "Beginning"
+          - roll:
+              min: 237
+              max: 237
+            text: "Haunting"
+          - roll:
+              min: 238
+              max: 238
+            text: "Organization"
+          - roll:
+              min: 239
+              max: 239
+            text: "Wisdom"
+          - roll:
+              min: 240
+              max: 240
+            text: "Heroism"
+          - roll:
+              min: 241
+              max: 241
+            text: "Illusion"
+          - roll:
+              min: 242
+              max: 242
+            text: "Pursuit"
+          - roll:
+              min: 243
+              max: 243
+            text: "Tension"
+          - roll:
+              min: 244
+              max: 244
+            text: "Dominance"
+          - roll:
+              min: 245
+              max: 245
+            text: "Disorder"
+          - roll:
+              min: 246
+              max: 246
+            text: "Negotiation"
+          - roll:
+              min: 247
+              max: 247
+            text: "Hesitation"
+          - roll:
+              min: 248
+              max: 248
+            text: "Zealotry"
+          - roll:
+              min: 249
+              max: 249
+            text: "Oversight"
+          - roll:
+              min: 250
+              max: 250
+            text: "Depravity"
+          - roll:
+              min: 251
+              max: 251
+            text: "Healing"
+          - roll:
+              min: 252
+              max: 252
+            text: "Duel"
+          - roll:
+              min: 253
+              max: 253
+            text: "Tangle"
+          - roll:
+              min: 254
+              max: 254
+            text: "Trial"
+          - roll:
+              min: 255
+              max: 255
+            text: "Waste"
+          - roll:
+              min: 256
+              max: 256
+            text: "Heritage"
+          - roll:
+              min: 257
+              max: 257
+            text: "Disaster"
+          - roll:
+              min: 258
+              max: 258
+            text: "Herd"
+          - roll:
+              min: 259
+              max: 259
+            text: "Retribution"
+          - roll:
+              min: 260
+              max: 260
+            text: "Misery"
+          - roll:
+              min: 261
+              max: 261
+            text: "Culture"
+          - roll:
+              min: 262
+              max: 262
+            text: "Shame"
+          - roll:
+              min: 263
+              max: 263
+            text: "Indulgence"
+          - roll:
+              min: 264
+              max: 264
+            text: "Swarm"
+          - roll:
+              min: 265
+              max: 265
+            text: "Worship"
+          - roll:
+              min: 266
+              max: 266
+            text: "Gratitude"
+          - roll:
+              min: 267
+              max: 267
+            text: "Destruction"
+          - roll:
+              min: 268
+              max: 268
+            text: "Revolt"
+          - roll:
+              min: 269
+              max: 269
+            text: "Value"
+          - roll:
+              min: 270
+              max: 270
+            text: "Defeat"
+          - roll:
+              min: 271
+              max: 271
+            text: "Pact"
+          - roll:
+              min: 272
+              max: 272
+            text: "Negligence"
+          - roll:
+              min: 273
+              max: 273
+            text: "Forgiveness"
+          - roll:
+              min: 274
+              max: 274
+            text: "Separation"
+          - roll:
+              min: 275
+              max: 275
+            text: "Harmony"
+          - roll:
+              min: 276
+              max: 276
+            text: "Rage"
+          - roll:
+              min: 277
+              max: 277
+            text: "Preparation"
+          - roll:
+              min: 278
+              max: 278
+            text: "Agreement"
+          - roll:
+              min: 279
+              max: 279
+            text: "Submission"
+          - roll:
+              min: 280
+              max: 280
+            text: "Cruelty"
+          - roll:
+              min: 281
+              max: 281
+            text: "Division"
+          - roll:
+              min: 282
+              max: 282
+            text: "Fleet"
+          - roll:
+              min: 283
+              max: 283
+            text: "Loyalty"
+          - roll:
+              min: 284
+              max: 284
+            text: "Omen"
+          - roll:
+              min: 285
+              max: 285
+            text: "Discord"
+          - roll:
+              min: 286
+              max: 286
+            text: "Solace"
+          - roll:
+              min: 287
+              max: 287
+            text: "Blockade"
+          - roll:
+              min: 288
+              max: 288
+            text: "Remains"
+          - roll:
+              min: 289
+              max: 289
+            text: "Liberty"
+          - roll:
+              min: 290
+              max: 290
+            text: "Arrival"
+          - roll:
+              min: 291
+              max: 291
+            text: "Grief"
+          - roll:
+              min: 292
+              max: 292
+            text: "Falsehood"
+          - roll:
+              min: 293
+              max: 293
+            text: "Symbol"
+          - roll:
+              min: 294
+              max: 294
+            text: "Suffering"
+          - roll:
+              min: 295
+              max: 295
+            text: "Artifact"
+          - roll:
+              min: 296
+              max: 296
+            text: "Mistrust"
+          - roll:
+              min: 297
+              max: 297
+            text: "Food"
+          - roll:
+              min: 298
+              max: 298
+            text: "Authority"
+          - roll:
+              min: 299
+              max: 299
+            text: "Independence"
+          - roll:
+              min: 300
+              max: 300
+            text: "Refusal"
+      combat_action:
+        name: "Combat Action"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 3
+            text: "Compel a surrender."
+          - roll:
+              min: 4
+              max: 6
+            text: "Coordinate with allies."
+          - roll:
+              min: 7
+              max: 9
+            text: "Gather reinforcements."
+          - roll:
+              min: 10
+              max: 13
+            text: "Seize something or someone."
+          - roll:
+              min: 14
+              max: 17
+            text: "Provoke a reckless response."
+          - roll:
+              min: 18
+              max: 21
+            text: "Intimidate or frighten."
+          - roll:
+              min: 22
+              max: 25
+            text: "Reveal a surprising truth."
+          - roll:
+              min: 26
+              max: 29
+            text: "Shift focus to someone or something else."
+          - roll:
+              min: 30
+              max: 33
+            text: "Destroy something, or render it useless."
+          - roll:
+              min: 34
+              max: 39
+            text: "Take a decisive action."
+          - roll:
+              min: 40
+              max: 45
+            text: "Reinforce defenses."
+          - roll:
+              min: 46
+              max: 52
+            text: "Ready an action."
+          - roll:
+              min: 53
+              max: 60
+            text: "Use the terrain to gain advantage."
+          - roll:
+              min: 61
+              max: 68
+            text: "Leverage the advantage of a weapon or ability."
+          - roll:
+              min: 69
+              max: 78
+            text: "Create an opportunity."
+          - roll:
+              min: 79
+              max: 89
+            text: "Attack with precision."
+          - roll:
+              min: 90
+              max: 99
+            text: "Attack with power."
+          - roll:
+              min: 100
+              max: 100
+            text: "Take a completely unexpected action."
+          - roll:
+              min: 101
+              max: 103
+            text: "Offer a quick and clean kill"
+          - roll:
+              min: 104
+              max: 106
+            text: "Command others to fight in their stead"
+          - roll:
+              min: 107
+              max: 109
+            text: "Compel to join their side"
+          - roll:
+              min: 110
+              max: 113
+            text: "Release someone or something as a distraction"
+          - roll:
+              min: 114
+              max: 117
+            text: "Study opponent tactics"
+          - roll:
+              min: 118
+              max: 121
+            text: "Taunt or ridicule"
+          - roll:
+              min: 122
+              max: 125
+            text: "Tell a convincing falsehood"
+          - roll:
+              min: 126
+              max: 129
+            text: "Feint and strike"
+          - roll:
+              min: 130
+              max: 133
+            text: "Reveal an item of significance"
+          - roll:
+              min: 134
+              max: 139
+            text: "Give a choice of who or what to save (Trolley problem)"
+          - roll:
+              min: 140
+              max: 145
+            text: "Guard and defend only"
+          - roll:
+              min: 146
+              max: 152
+            text: "Distract from a surprise attack"
+          - roll:
+              min: 153
+              max: 160
+            text: "Fight dirty"
+          - roll:
+              min: 161
+              max: 168
+            text: "Attempt to disarm opponent"
+          - roll:
+              min: 169
+              max: 178
+            text: "Secure an advantage"
+          - roll:
+              min: 179
+              max: 189
+            text: "Attempt a killing blow"
+          - roll:
+              min: 190
+              max: 199
+            text: "Attack in a wild frenzy"
+          - roll:
+              min: 200
+              max: 200
+            text: "Take a completely unexpected action"
+          - roll:
+              min: 201
+              max: 203
+            text: "Offer to surrender for a price"
+          - roll:
+              min: 204
+              max: 206
+            text: "Panic and flee"
+          - roll:
+              min: 207
+              max: 209
+            text: "Disengage and show no further aggression"
+          - roll:
+              min: 210
+              max: 213
+            text: "Retreat and move towards cover"
+          - roll:
+              min: 214
+              max: 217
+            text: "Take a calculated risk"
+          - roll:
+              min: 218
+              max: 221
+            text: "Give an evil monologue"
+          - roll:
+              min: 222
+              max: 225
+            text: "Reveal a connection to an ally"
+          - roll:
+              min: 226
+              max: 229
+            text: "Sacrifice someone or something else"
+          - roll:
+              min: 230
+              max: 233
+            text: "Test an opponent's bond"
+          - roll:
+              min: 234
+              max: 239
+            text: "Wait for opponent to make the next move"
+          - roll:
+              min: 240
+              max: 245
+            text: "Probe opponent's defenses"
+          - roll:
+              min: 246
+              max: 252
+            text: "Drag out the fight to wear the opponent down"
+          - roll:
+              min: 253
+              max: 260
+            text: "Use the circumstances of the battle to gain an advantage"
+          - roll:
+              min: 261
+              max: 268
+            text: "Use opponent's weapon against them"
+          - roll:
+              min: 269
+              max: 278
+            text: "Press a tactical advantage"
+          - roll:
+              min: 279
+              max: 289
+            text: "Make several attacks in quick succession"
+          - roll:
+              min: 290
+              max: 299
+            text: "Charge boldly"
+          - roll:
+              min: 300
+              max: 300
+            text: "Take a completely unexpected action"
+      mystic_backlash:
+        name: "Mystic Backlash"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 4
+            text: "Your ritual has the opposite affect."
+          - roll:
+              min: 5
+              max: 8
+            text: "You are sapped of strength."
+          - roll:
+              min: 9
+              max: 12
+            text: "Your friend, ally, or companion is adversely affected."
+          - roll:
+              min: 13
+              max: 16
+            text: "You destroy an important object."
+          - roll:
+              min: 17
+              max: 20
+            text: "You inadvertently summon a horror."
+          - roll:
+              min: 21
+              max: 24
+            text: "You collapse, and drift into a troubled sleep."
+          - roll:
+              min: 25
+              max: 28
+            text: "You undergo a physical torment which leaves its mark upon you."
+          - roll:
+              min: 29
+              max: 32
+            text: "You hear ghostly voices whispering of dark portents."
+          - roll:
+              min: 33
+              max: 36
+            text: "You are lost in shadow, and find yourself in another place without memory of how you got there."
+          - roll:
+              min: 37
+              max: 40
+            text: "You alert someone or something to your presence."
+          - roll:
+              min: 41
+              max: 44
+            text: "You are not yourself, and act against a friend, ally, or companion."
+          - roll:
+              min: 45
+              max: 48
+            text: "You affect or damage your surroundings, causing a disturbance or potential harm."
+          - roll:
+              min: 49
+              max: 52
+            text: "You waste resources."
+          - roll:
+              min: 53
+              max: 56
+            text: "You suffer the loss of a sense for several hours."
+          - roll:
+              min: 57
+              max: 60
+            text: "You lose your connection to magic for a day or so, and cannot perform rituals."
+          - roll:
+              min: 61
+              max: 64
+            text: "Your ritual affects the target in an unexpected and problematic way."
+          - roll:
+              min: 65
+              max: 68
+            text: "Your ritual reveals a surprising and troubling truth."
+          - roll:
+              min: 69
+              max: 72
+            text: "You are tempted by dark powers."
+          - roll:
+              min: 73
+              max: 76
+            text: "You see a troubling vision of your future."
+          - roll:
+              min: 77
+              max: 80
+            text: "You can't perform this ritual again until you acquire an important component."
+          - roll:
+              min: 81
+              max: 84
+            text: "You develop a strange fear or compulsion."
+          - roll:
+              min: 85
+              max: 88
+            text: "Your ritual causes creatures to exhibit strange or aggressive behavior."
+          - roll:
+              min: 89
+              max: 92
+            text: "You are tormented by an apparition from your past."
+          - roll:
+              min: 93
+              max: 96
+            text: "You are wracked with sudden sickness."
+          - roll:
+              min: 97
+              max: 100
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it worse."
+          - roll:
+              min: 101
+              max: 104
+            text: "Your ritual affects the wrong target."
+          - roll:
+              min: 105
+              max: 108
+            text: "You become obsessed with performing more and more powerful rituals for a time."
+          - roll:
+              min: 109
+              max: 112
+            text: "A nearby innocent is adversely affected."
+          - roll:
+              min: 113
+              max: 116
+            text: "An important object is damaged."
+          - roll:
+              min: 117
+              max: 120
+            text: "You inadvertently create a horror near a place or person you share a bond with."
+          - roll:
+              min: 121
+              max: 124
+            text: "Your spirit leaves your body and wanders for a time."
+          - roll:
+              min: 125
+              max: 128
+            text: "You undergo a mental torment which leaves its mark upon you."
+          - roll:
+              min: 129
+              max: 132
+            text: "You have a vision of two possible futures: one dark and the other darker still."
+          - roll:
+              min: 133
+              max: 136
+            text: "Your ritual binds you to the target in an unexpected and problematic way."
+          - roll:
+              min: 137
+              max: 140
+            text: "You draw out a nearby beast."
+          - roll:
+              min: 141
+              max: 144
+            text: "You inadvertently cause a friend, ally, or companion to act against you."
+          - roll:
+              min: 145
+              max: 148
+            text: "Your ritual causes a friend, ally, or companion to exhibit strange or aggressive behavior."
+          - roll:
+              min: 149
+              max: 152
+            text: "You waste time."
+          - roll:
+              min: 153
+              max: 156
+            text: "You are overwhelmed by despair."
+          - roll:
+              min: 157
+              max: 160
+            text: "You lose your sense of discernment and become impulsive for several hours."
+          - roll:
+              min: 161
+              max: 164
+            text: "You collapse and awake days later."
+          - roll:
+              min: 165
+              max: 168
+            text: "You are tempted by greed or lust."
+          - roll:
+              min: 169
+              max: 172
+            text: "Your ritual reveals a previously held truth to actually be false."
+          - roll:
+              min: 173
+              max: 176
+            text: "You see a troubling vision of a future for a friend, ally, or companion."
+          - roll:
+              min: 177
+              max: 180
+            text: "You may only perform this ritual and no other for a time."
+          - roll:
+              min: 181
+              max: 184
+            text: "You develop a strange obsession or fascination."
+          - roll:
+              min: 185
+              max: 188
+            text: "You affect your surroundings causing rapid growth of dangerous plants or fungus."
+          - roll:
+              min: 189
+              max: 192
+            text: "You are sent into a state of madness."
+          - roll:
+              min: 193
+              max: 196
+            text: "A friend, ally, or companion is tormented by an apparition from their past."
+          - roll:
+              min: 197
+              max: 200
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it worse."
+          - roll:
+              min: 201
+              max: 204
+            text: "The ritual has the effect of a different random ritual."
+          - roll:
+              min: 205
+              max: 208
+            text: "This place becomes a site of power that continually draws roaming horrors to it."
+          - roll:
+              min: 209
+              max: 212
+            text: "A bond is tested as a result of this ritual."
+          - roll:
+              min: 213
+              max: 216
+            text: "An important object is lost in shadow and reappears elsewhere."
+          - roll:
+              min: 217
+              max: 220
+            text: "You are overwhelmed by fear."
+          - roll:
+              min: 221
+              max: 224
+            text: "You undergo emotional torment which leaves its mark on you."
+          - roll:
+              min: 225
+              max: 228
+            text: "You are filled with seemingly boundless energy that compels you to run aimlessly and recklessly."
+          - roll:
+              min: 229
+              max: 232
+            text: "You are inhabited by a powerful presence and proclaim a prophecy in an otherworldly voice."
+          - roll:
+              min: 233
+              max: 236
+            text: "You are transformed into an animal and roam the lands for a time giving way to your primitive impulses."
+          - roll:
+              min: 237
+              max: 240
+            text: "The ritual you performed gives an advantage to an adversary."
+          - roll:
+              min: 241
+              max: 244
+            text: "You have lethargy and dim wits for a time."
+          - roll:
+              min: 245
+              max: 248
+            text: "You inadvertently place a curse on the area. Ask the Oracle."
+          - roll:
+              min: 249
+              max: 252
+            text: "You waste good will."
+          - roll:
+              min: 253
+              max: 256
+            text: "Your senses are amplified for hours and can overwhelm you."
+          - roll:
+              min: 257
+              max: 260
+            text: "It causes a friend, ally, or companion to behave passively."
+          - roll:
+              min: 261
+              max: 264
+            text: "Your ritual affects the target hours later."
+          - roll:
+              min: 265
+              max: 268
+            text: "Your ritual reveals a change in the nature of an iron vow you have sworn."
+          - roll:
+              min: 269
+              max: 272
+            text: "You are covered with boils and sores."
+          - roll:
+              min: 273
+              max: 276
+            text: "You see a troubling vision involving a settlement you share a bond with."
+          - roll:
+              min: 277
+              max: 280
+            text: "For the next significant amount of time, you can only perform this ritual at the same time of day you are performing it now."
+          - roll:
+              min: 281
+              max: 284
+            text: "Your sense of direction is muddled for a time causing you to add +1 to all challenge dice when making an adventure move."
+          - roll:
+              min: 285
+              max: 288
+            text: "Your connection to magic weakens for a day or so causing you to add +1 to all challenge dice when performing a ritual."
+          - roll:
+              min: 289
+              max: 292
+            text: "A memory of past failure resurfaces powerfully wracking you with guilt and causing you to hesitate at critical moments."
+          - roll:
+              min: 293
+              max: 296
+            text: "Dark whispers tempt you to forsake a vow."
+          - roll:
+              min: 297
+              max: 300
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it worse."
+      major_plot_twist:
+        name: "Major Plot Twist"
+        type: "oracle_rollable"
+        oracle_type: "table_text"
+        _source:
+          title: "Ironsmith"
+          date: "2021-10-21"
+          url: "https://www.drivethrurpg.com/product/351813/Ironsmith"
+          license: "https://creativecommons.org/licenses/by/4.0"
+          authors: *a3
+        dice: "1d300"
+        rows:
+          - roll:
+              min: 1
+              max: 5
+            text: "It was all a diversion."
+          - roll:
+              min: 6
+              max: 10
+            text: "A dark secret is revealed."
+          - roll:
+              min: 11
+              max: 15
+            text: "A trap is sprung."
+          - roll:
+              min: 16
+              max: 20
+            text: "An assumption is revealed to be false."
+          - roll:
+              min: 21
+              max: 25
+            text: "A secret alliance is revealed."
+          - roll:
+              min: 26
+              max: 30
+            text: "Your actions benefit an enemy."
+          - roll:
+              min: 31
+              max: 35
+            text: "Someone returns unexpectedly."
+          - roll:
+              min: 36
+              max: 40
+            text: "A more dangerous foe is revealed."
+          - roll:
+              min: 41
+              max: 45
+            text: "You and an enemy share a common goal."
+          - roll:
+              min: 46
+              max: 50
+            text: "A true identity is revealed."
+          - roll:
+              min: 51
+              max: 55
+            text: "You are betrayed by someone who was trusted."
+          - roll:
+              min: 56
+              max: 60
+            text: "You are too late."
+          - roll:
+              min: 61
+              max: 65
+            text: "The true enemy is revealed."
+          - roll:
+              min: 66
+              max: 70
+            text: "The enemy gains new allies."
+          - roll:
+              min: 71
+              max: 75
+            text: "A new danger appears."
+          - roll:
+              min: 76
+              max: 80
+            text: "Someone or something goes missing."
+          - roll:
+              min: 81
+              max: 85
+            text: "The truth of a relationship is revealed."
+          - roll:
+              min: 86
+              max: 90
+            text: "Two seemingly unrelated situations are shown to be connected."
+          - roll:
+              min: 91
+              max: 95
+            text: "Unexpected powers or abilities are revealed."
+          - roll:
+              min: 96
+              max: 100
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic."
+          - roll:
+              min: 101
+              max: 105
+            text: "Bad news arrives from afar."
+          - roll:
+              min: 106
+              max: 110
+            text: "A fracture forms in a previously solid alliance."
+          - roll:
+              min: 111
+              max: 115
+            text: "An old foe you thought defeated returns."
+          - roll:
+              min: 116
+              max: 120
+            text: "The wrong person shows up at the wrong time."
+          - roll:
+              min: 121
+              max: 125
+            text: "A friend, ally, or companion abandons the quest."
+          - roll:
+              min: 126
+              max: 130
+            text: "An important item is broken or destroyed."
+          - roll:
+              min: 131
+              max: 135
+            text: "A reliable ability is suddenly unreliable."
+          - roll:
+              min: 136
+              max: 140
+            text: "You are tempted by a bribe to abandon your vow."
+          - roll:
+              min: 141
+              max: 145
+            text: "The enemy exploits your weakness."
+          - roll:
+              min: 146
+              max: 150
+            text: "An odd symbol begins to show up in multiple places.  What does it mean?"
+          - roll:
+              min: 151
+              max: 155
+            text: "A friend, ally, or companion is captured."
+          - roll:
+              min: 156
+              max: 160
+            text: "The weather or terrain becomes a hindrance."
+          - roll:
+              min: 161
+              max: 165
+            text: "A past action comes back to haunt you."
+          - roll:
+              min: 166
+              max: 170
+            text: "You are faced with a choice of the lesser of two evils."
+          - roll:
+              min: 171
+              max: 175
+            text: "A friend, ally, or companion suddenly becomes hesitant."
+          - roll:
+              min: 176
+              max: 180
+            text: "A trusted authority is shown to be corrupt."
+          - roll:
+              min: 181
+              max: 185
+            text: "A friend, ally, or companion is cursed."
+          - roll:
+              min: 186
+              max: 190
+            text: "It is revealed that the enemy has gathered new information about your plans."
+          - roll:
+              min: 191
+              max: 195
+            text: "Critical information is lost or withheld."
+          - roll:
+              min: 196
+              max: 200
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic."
+          - roll:
+              min: 201
+              max: 205
+            text: "You are accused of a crime and being hunted."
+          - roll:
+              min: 206
+              max: 210
+            text: "An unexpected guardian impedes your progress until appeased, circumvented, or defeated."
+          - roll:
+              min: 211
+              max: 215
+            text: "Innocent lives are now in danger due to your actions."
+          - roll:
+              min: 216
+              max: 220
+            text: "Rumors spread which ruin your reputation."
+          - roll:
+              min: 221
+              max: 225
+            text: "A tactical advantage is lost."
+          - roll:
+              min: 226
+              max: 230
+            text: "Something you thought false is revealed to be true."
+          - roll:
+              min: 231
+              max: 235
+            text: "You are separated from an ally, friend, or companion in a troubling way."
+          - roll:
+              min: 236
+              max: 240
+            text: "A trap or circumstance of the environment forces you to work with the enemy to survive."
+          - roll:
+              min: 241
+              max: 245
+            text: "An action is much more effective than you anticipated which complicates the situation."
+          - roll:
+              min: 246
+              max: 250
+            text: "You discover the next destination on your journey is considered off limits by local custom and travel there could cause friction."
+          - roll:
+              min: 251
+              max: 255
+            text: "You draw attention to yourself in a troubling way."
+          - roll:
+              min: 256
+              max: 260
+            text: "An action takes much more time than anticipated causing you to meet someone or something best avoided."
+          - roll:
+              min: 261
+              max: 265
+            text: "An ally, friend, or companion is unexpectedly injured."
+          - roll:
+              min: 266
+              max: 270
+            text: "You are made to look the fool."
+          - roll:
+              min: 271
+              max: 275
+            text: "You lose significant support for your cause."
+          - roll:
+              min: 276
+              max: 280
+            text: "Something you wanted to remain hidden is revealed."
+          - roll:
+              min: 281
+              max: 285
+            text: "Your actions were witnessed and interpreted in a detrimental way."
+          - roll:
+              min: 286
+              max: 290
+            text: "A new ally appears and forcefully takes charge of the situation doing more harm than good."
+          - roll:
+              min: 291
+              max: 295
+            text: "A friend, ally, or companion is accused of a crime and being hunted."
+          - roll:
+              min: 296
+              max: 300
+            text: "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic."
