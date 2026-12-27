@@ -1,0 +1,68 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  background:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Background Assets
+    type: asset_collection
+    color: &BackgroundAsset.color '#40834f'
+    contents:
+      affiliated_ganger:
+        name: Affiliated Ganger
+        type: asset
+        <<: &BackgroundAsset
+          category: Background
+          color: *BackgroundAsset.color
+          _source:
+            <<: *Source
+        abilities:
+          - text: |-
+              You are a member of a well known gang Mark up to 3 neighborhoods as your gang's territory. When you [Hunker Down](datasworn:move:cyberforged/recover/hunker_down) within your gang's territory, [Hearten](datasworn:move:starforged/recover/hearten) in the presence of those wearing the same colors, or [Test Your Relationship](datasworn:move:cyberforged/connection/test_your_relationship) or [Develop Your Relationship](datasworn:move:cyberforged/connection/develop_your_relationship) with your gang members, reroll any dice. On a strong hit, take +1 momentum.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/recover/hunker_down
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Within your gang's territory
+              - enhances:
+                  - move:starforged/recover/hearten
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: In the presence of those wearing the same colors
+              - enhances:
+                  - move:cyberforged/connection/test_your_relationship
+                  - move:cyberforged/connection/develop_your_relationship
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: With your gang members
+          - text: |-
+              When you [Bug Out](datasworn:move:cyberforged/infiltration/bug_out) or [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction) while inside the territory of your gang, add +heart. On a strong hit with a match, envision an important and unlikely meeting, and mark 2 ticks on your Network legacy track.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/infiltration/bug_out
+                  - move:cyberforged/heat/overcome_forceful_eviction
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: While inside the territory of your gang
+          - text: |-
+              You may now [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to expand your territory, up to a maximum of 6 neighborhoods, accepting a contract for each neighborhood expansion. Envision the difficulties, and the requirements to proceed. Every time you complete one of these.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/contract/accept_a_contract
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To expand your territory

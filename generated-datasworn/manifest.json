@@ -13,6 +13,18 @@
         "starforged"
       ]
     },
+    "cyberforged": {
+      "id": "cyberforged",
+      "type": "expansion",
+      "schemaLine": "0.3",
+      "packageName": "@datasworn-community/cyberforged",
+      "path": "cyberforged.json",
+      "description": "Datasworn JSON data for Cyberforged by Tim Tuinstra.",
+      "license": "CC-BY-4.0",
+      "dependencies": [
+        "starforged"
+      ]
+    },
     "fe_runners": {
       "id": "fe_runners",
       "type": "expansion",

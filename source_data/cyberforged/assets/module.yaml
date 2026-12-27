@@ -1,0 +1,241 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  module:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Module Assets
+    type: asset_collection
+    color: &ModuleAsset.color '#7f5a90'
+    contents:
+      full_sensor_refit:
+        name: Full Sensor Refit
+        type: asset
+        <<: &ModuleAsset
+          category: Module
+          shared: true
+          color: *ModuleAsset.color
+          _source:
+            <<: *Source
+        abilities:
+          - text: |-
+              Your custom sensors embedded throughout the structure scan the rooms, exits and entrances to help spot dangers. When you [Enter the Fray](datasworn:move:starforged/combat/enter_the_fray) against an ambush, or [Face Danger](datasworn:move:starforged/adventure/face_danger) to detect a hidden threat in or around the safehouse, you may roll +secrecy. If you do, reroll any dice and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/enter_the_fray
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Against an ambush
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To detect a hidden threat in or around the safehouse'
+          - text: |-
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Gather Information](datasworn:move:starforged/adventure/gather_information) by scanning your safehouse's surroundings or analyzing an object within the sensors' range, choose one and take +1 momentum on a hit.
+              
+                * Manual scan: Add +1.
+                * Automated scan: Instead of rolling the action die, make it the value of your safehouse's secrecy.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/secure_an_advantage'
+                  - move:starforged/adventure/gather_information
+                roll_type: action_roll
+          - text: |-
+              When you must [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction), you may reroll one of the challenge dice once BEFORE discarding this asset along with everything else.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/heat/overcome_forceful_eviction
+                roll_type: action_roll
+      garage:
+        name: Garage
+        type: asset
+        <<: *ModuleAsset
+        abilities:
+          - text: |-
+              You may purchase or upgrade any vehicle for 1 less Rep. When you [Repair](datasworn:move:starforged/recover/repair) a battered vehicle in the garage, spend 1 repair point (instead of 2).
+            enhance_moves:
+              - enhances:
+                  - move:starforged/recover/repair
+                roll_type: action_roll
+          - text: |-
+              When a vehicle is destroyed, and you are able to retrieve its wreckage, you may [Ask the Oracle](datasworn:move:starforged/fate/ask_the_oracle) using the yes/no table if something can be salvaged from the mess. Make it 50/50. On a yes, spend 1 experience to restore the vehicle asset with all previously marked abilities. Until you [Repair](datasworn:move:starforged/recover/repair) and bring it back to full working order, the vehicle is battered with 0 integrity.
+          - text: |-
+              When you make a move to launch from or return to your safehouse's garage in a perilous or urgent situation, reroll any dice and take +1 momentum on a hit.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When a vehicle is destroyed, and you are able to retrieve its wreckage
+      gun_turret:
+        name: Gun Turret
+        type: asset
+        <<: *ModuleAsset
+        abilities:
+          - text: |-
+              When you aim your hidden Gun Turrets within your safehouse and use them to [Strike](datasworn:move:starforged/combat/strike), choose one.
+              
+                * Spray and pray: Add +1 and take +1 momentum on a hit.
+                * Focus fire: Mark progress on a hit, but Lose Momentum (-1).
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/strike
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you aim your hidden Gun Turrets within your safehouse
+          - text: |-
+              Once per fight, when you [Clash](datasworn:move:starforged/combat/clash) by committing to an all-or-nothing exchange of fire between your turret and an enemy, add +1, count a weak hit as a strong hit, and mark progress on a hit. On a miss, lose this asset immediately. On a miss and a match, your safehouse is destroyed in the process and immediately [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction).
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/strike
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By committing to an all-or-nothing exchange of fire between your turret and an enemy
+          - text: |-
+              When you [Compel](datasworn:move:starforged/adventure/compel), [Enter the Fray](datasworn:move:starforged/combat/enter_the_fray), or [Gain Ground](datasworn:move:starforged/combat/gain_ground) by bringing your turret to bear and sending a promise of violence to your foe, add +1 and take +1 momentum on a hit. On a strong hit with a match, take another +1 momentum.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/compel
+                  - move:starforged/combat/enter_the_fray
+                  - move:starforged/combat/gain_ground
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By bringing your turret to bear and sending a promise of violence to your foe
+      reinforced_walls:
+        name: Reinforced Walls
+        type: asset
+        <<: *ModuleAsset
+        controls:
+          broken:
+            label: broken
+            field_type: checkbox
+            disables_asset: true
+        abilities:
+          - text: |-
+              Your safehouse walls are reinforced with MiliTech grade material. When you would [Face Retribution](datasworn:move:cyberforged/heat/face_retribution) while within your Safehouse, add +1. On a strong hit, take +1 momentum.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/heat/face_retribution
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: While in your Safehouse
+          - text: |-
+              Your reinforced walls are given a distinctive color or design. When you bring someone (not an ally) to your safehouse, take +1 momentum and add +1 to any [Compel](datasworn:move:starforged/adventure/compel) roll. When you [Enter the Fray](datasworn:move:starforged/combat/enter_the_fray) against a foe who doesn't know about the reinforcement, take +momentum equal to your safehouse's secrecy on a strong hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/compel
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you bring someone (not an ally) to your safehouse
+              - enhances:
+                  - move:starforged/combat/enter_the_fray
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Against a foe who doesn't know about the reinforcement
+          - text: |-
+              When you [React Under Fire](datasworn:move:starforged/combat/react_under_fire) by letting your reinforced walls take the hit, add +1 and take +1 momentum on a hit. On a strong hit with a match, take another +1 momentum as you take advantage of the chaos and put yourself in a perfect position. On a miss, [Pay the Price](datasworn:move:starforged/fate/pay_the_price) by marking this asset as broken.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/react_under_fire
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By letting your reinforced walls take the hit
+      secured_storage:
+        name: Secured Storage
+        type: asset
+        <<: *ModuleAsset
+        controls:
+          storage:
+            label: Storage
+            field_type: condition_meter
+            max: 3
+            value: 0
+            min: 0
+            moves:
+              recover:
+                - move:starforged/recover/resupply
+              suffer:
+                - move:starforged/suffer/sacrifice_resources
+        abilities:
+          - text: |-
+              Your safehouse can contain 3 storage. When you gain +supply, you may convert it to +storage. When you make a move +supply while in the safehouse, you may add +storage to the roll. When you [Sacrifice Resources](datasworn:move:starforged/suffer/sacrifice_resources) (not just while in the Safehouse), you may instead suffer -storage for any portion of the cost
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you make a move +supply while in the safehouse
+              - enhances:
+                  - move:starforged/suffer/sacrifice_resources
+                roll_type: action_roll
+          - text: |-
+              When you score a miss or weak hit as you make a move to barter or negotiate, and you have at least 1 storage, you may sweeten the pot. If you do, reroll all dice and add +storage. Then, suffer -1 storage.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you make a move to barter or negotiate, and you have at least 1 storage
+          - text: |-
+              When you [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction) and discard all safehouse and module assets keep this card separated. Once you get away safely and come back at a later time to recover this hidden and secured stash, you may convert the storage you marked on the asset to supply (up to your max), before discarding this asset completely. Any remaining storage is lost.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/heat/overcome_forceful_eviction
+                roll_type: action_roll
+      workshop:
+        name: Workshop
+        type: asset
+        <<: *ModuleAsset
+        abilities:
+          - text: |-
+              When you make a move in your workshop to craft, modify, deactivate, or disassemble a device or machine, you may reroll your action die if its value is less than your safehouse's integrity.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you make a move in your workshop to craft, modify, deactivate, or disassemble a device or machine
+          - text: |-
+              When you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to undertake a long-term engineering project (extreme or greater), reroll any dice. When you obtain a crucial part or resource, mark progress on the contract and take +2 momentum. When you devote extended time to the project in your workshop [Face Danger](datasworn:move:starforged/adventure/face_danger) and add +1. On a hit, mark progress. On a strong hit with a match, mark progress twice. When you [Complete the Contract](datasworn:move:cyberforged/contract/complete_the_contract) and score a hit, mark one extra box on your quests legacy track.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/contract/accept_a_contract
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To undertake a long-term engineering project (extreme or greater)
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you devote extended time to the project in your workshop
+              - enhances:
+                  - move:cyberforged/contract/complete_the_contract
+                roll_type: progress_roll
+                trigger:
+                  conditions:
+                    - text: To complete the engineering project
+          - text: |-
+              When you [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) for explosives or ammunition, add +2 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/check_your_gear
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: For explosives or ammunition

@@ -34,6 +34,7 @@ source YAML and generated package metadata.
 | Package | Author | Source URL | License |
 |---|---|---|---|
 | Revenant | Killian Gillespie | https://www.drivethrurpg.com/en/product/457762/revenant | CC-BY-SA-4.0 |
+| Cyberforged | Tim Tuinstra | https://the-homebrewster.itch.io/cyberforged | CC-BY-4.0 |
 
 ## Notes
 

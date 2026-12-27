@@ -1,0 +1,292 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+assets:
+  vehicle:
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    name: Vehicle Assets
+    type: asset_collection
+    color: &VehicleAsset.color '#6b7a8f'
+    contents:
+      family_sedan:
+        name: Family Sedan
+        type: asset
+        <<: &VehicleAsset
+          category: Vehicle
+          shared: true
+          color: *VehicleAsset.color
+          _source:
+            <<: *Source
+          controls:
+            integrity:
+              max: 4
+              value: 4
+              <<: &VehicleAsset.integrity
+                label: integrity
+                field_type: condition_meter
+                min: 0
+                moves:
+                  suffer:
+                    - move:starforged/suffer/withstand_damage
+                  recover:
+                    - move:starforged/recover/repair
+                controls:
+                  battered:
+                    label: battered
+                    field_type: checkbox
+                    is_impact: true
+        abilities:
+          - text: |-
+              The Zatan Aero is a comfortable and unassuming mid-range company car, with the latest auto-steering and entertainment features. When you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) in a new part of town, take +2 momentum before the roll.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/contract/accept_a_contract
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: In a new part of town
+          - text: |-
+              When you move to blend into traffic during a chase, or while hunted, and roll +shades, you may add +integrity to the roll.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you move to blend into traffic during a chase, or while hunted
+                      roll_options:
+                        - using: stat
+                          stat: shades
+          - text: |-
+              When you push this vehicle to its limits while driving, you may take an automatic strong hit. If you do, [Withstand Damage](datasworn:move:starforged/suffer/withstand_damage) (-2).
+            enhance_moves:
+              - roll_type: progress_roll
+                trigger:
+                  conditions:
+                    - text: When you push this vehicle to its limits while driving
+      militech_jet:
+        name: MiliTech Jet
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 5
+            value: 5
+          victories:
+            label: victories
+            field_type: condition_meter
+            min: 0
+            max: 5
+            value: 0
+        abilities:
+          - text: |-
+              Your Militech jet carries a single pilot for aerial combat including hold-and-hover operations. When you [Enter the Fray](datasworn:move:starforged/combat/enter_the_fray) while in your jet, you may roll +integrity; if you do, take +2 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/enter_the_fray
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: While in your jet
+          - text: |-
+              When you [Strike](datasworn:move:starforged/combat/strike) or [Clash](datasworn:move:starforged/combat/clash), add +1. On a strong hit with a match, mark progress.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/strike
+                  - move:starforged/combat/clash
+                roll_type: action_roll
+          - text: |-
+              When you personally defeat a notable foe in your jet, envision the victory mark you make on the fuselage. Tally your victories in this box. For every five, mark 2 ticks on your Mission legacy track.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Against an ambush
+      militech_tank:
+        name: MiliTech Tank
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 8
+            value: 8
+          ammo:
+            label: ammo
+            field_type: condition_meter
+            min: 0
+            max: 3
+            value: 3
+        abilities:
+          - text: |-
+              You have somehow obtained a tank with space for 3 people and all their gear. Envision what you must do to be able to ensure that this vehicle does not fall into the hands of the authorities. When you [Compel](datasworn:move:starforged/adventure/compel), [Enter the Fray](datasworn:move:starforged/combat/enter_the_fray), or [Gain Ground](datasworn:move:starforged/combat/gain_ground) against someone who knows you own a Tank, you may add +1, and reroll the action die once.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/compel
+                  - move:starforged/combat/enter_the_fray
+                  - move:starforged/combat/gain_ground
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: Against someone who knows you own a Tank
+          - text: |-
+              You are able to fire the main cannon. The tank holds up to 3 ammo at a time, and must be restocked at a safehouse. When you [Strike](datasworn:move:starforged/combat/strike) or [Clash](datasworn:move:starforged/combat/clash) and roll a hit, mark progress twice On a miss, the mechanism jams and must be Repaired (1 point) before being able to be used again. Regardless of the result, immediately Endure Heat (3).
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/strike
+                  - move:starforged/combat/clash
+                roll_type: action_roll
+          - text: |-
+              When you [Face Danger](datasworn:move:starforged/adventure/face_danger), [Withstand Damage](datasworn:move:starforged/suffer/withstand_damage), or [React Under Fire](datasworn:move:starforged/combat/react_under_fire) by taking a hit or crashing through an obstacle, you may roll +integrity. If you do, take +1 momentum 1 on a hit.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                  - move:starforged/suffer/withstand_damage
+                  - move:starforged/combat/react_under_fire
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By taking a hit or crashing through an obstacle
+      motorbike:
+        name: Motorbike
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 3
+            value: 3
+        abilities:
+          - text: |-
+              Your motorbike provides speedy ground transport through the heaviest traffic, and it can carry up to 2 people and their gear. When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Gain Ground](datasworn:move:starforged/combat/gain_ground) while navigating through traffic, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/secure_an_advantage'
+                  - move:starforged/combat/gain_ground
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: While navigating through traffic
+          - text: |-
+              When you [Face Danger](datasworn:move:starforged/adventure/face_danger) or [React Under Fire](datasworn:move:starforged/combat/react_under_fire) by performing a risky maneuver, you may add +integrity and take +2 momentum on a strong hit. If you do, count a weak hit as a miss.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                  - move:starforged/combat/react_under_fire
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: By performing a risky maneuver
+          - text: |-
+              When you make a move while maneuvering your bike and burn momentum to improve your result, roll your action die. On a 5 or 6, do not reset momentum.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: while maneuvering your bike and burning momentum to improve your result
+      streetracer:
+        name: Streetracer
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 5
+            value: 5
+          out_of_nos:
+            label: out of nos
+            field_type: checkbox
+        abilities:
+          - text: |-
+              You have outfitted your street racing car with NOS. When you are navigating traffic, or trying to escape from foes, before rolling you may choose to make it a strong hit automatically . Once used, you must [Repair](datasworn:move:starforged/recover/repair) (1 point) by refuelling the system.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you are navigating traffic, or trying to escape from foes
+          - text: |-
+              When you [Gain Ground](datasworn:move:starforged/combat/gain_ground) or [Face Danger](datasworn:move:starforged/adventure/face_danger) while driving at speed through medium to low traffic, roll +integrity and take +2 momentum on a strong hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/combat/gain_ground
+                  - 'move:starforged/*/face_danger'
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: While driving at speed through medium to low traffic
+          - text: |-
+              Your street-racing skeleton interior protects you in most crash scenarios. When you [Withstand Damage](datasworn:move:starforged/suffer/withstand_damage) from impact, you may reroll one or both challenge die once.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/suffer/withstand_damage
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: From impact
+      truck:
+        name: Truck
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 6
+            value: 6
+
+        attachments:
+          max: 2
+          assets:
+            - 'asset:cyberforged/module/*'
+        requirement: Restricted
+        abilities:
+          - text: |-
+              Your repurposed cross-country shipping truck with city plates can carry up to fifteen (15) people and their equipment. For every module installed, reduce that number by five. Up to 2 modules can be installed into the Truck, purchased separately and lost once this asset is lost. When you first get this asset as part of character creation, you may choose one module now without counting it towards your asset limit.
+          - text: |-
+              Your truck has been supplied with legal RFID chips to become completely legitimate on any city street. For the purposes of automated police scanning and heat, assume this vehicle is Basic rather than Restricted. If a real officer confronts you, you may still have to present papers, but add +1 to any roll convincing them otherwise.
+          - text: |-
+              Your truck is fully stocked at all times, and can operate as a base of operations. When you make a [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) or [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage), add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/adventure/check_your_gear
+                  - 'move:starforged/*/secure_an_advantage'
+                roll_type: action_roll
+      vtol:
+        name: VTOL
+        type: asset
+        <<: *VehicleAsset
+        controls:
+          integrity:
+            <<: *VehicleAsset.integrity
+            max: 7
+            value: 7
+        abilities:
+          - text: |-
+              Your VTOL provides aerial support within an urban environment for several people and equipment. When you travel to a Site (without intent to infiltrate), you and your allies may take +1 momentum when you arrive.
+            enhance_moves:
+              - roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: When you travel to a Site without intent to infiltrate
+          - text: |-
+              When you [Face Danger](datasworn:move:starforged/adventure/face_danger) or [React Under Fire](datasworn:move:starforged/combat/react_under_fire) to navigate through hazardous skies, avoid obstacles, or evade an attack, add +1 and take +1 momentum on a hit.
+            enhance_moves:
+              - enhances:
+                  - 'move:starforged/*/face_danger'
+                  - move:starforged/combat/react_under_fire
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: To navigate through hazardous skies, avoid obstacles, or evade an attack
+          - text: |-
+              Your VTOL is equipped with as silent an engine as you could find. When you use your VTOL to infiltrate into a site, add +1 and take +1 momentum on a hit. On a strong hit with a match, mark progress immediately and envision the favorable situation you find yourself in.
+            enhance_moves:
+              - enhances:
+                  - move:cyberforged/infiltration/infiltrate_the_site
+                roll_type: action_roll

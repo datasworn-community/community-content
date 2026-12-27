@@ -1,0 +1,1648 @@
+_id: cyberforged
+datasworn_version: "0.1.0"
+type: expansion
+ruleset: starforged
+oracles:
+  map:
+    name: Map Making Oracles
+    canonical_name: Map Making
+    type: oracle_collection
+    oracle_type: tables
+    _source:
+      <<: &Source
+        title: 'Cyberforged'
+        authors:
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
+        url: https://the-homebrewster.itch.io/cyberforged
+        date: 2023-11-27
+    contents:
+      feature:
+        name: Feature Type
+        oracle_type: table_text
+        type: oracle_rollable
+        _source:
+          <<: *Source
+        rows:
+          - roll: { min: 1, max: 6 }
+            text: Highway
+          - roll: { min: 7, max: 12 }
+            text: Railway
+          - roll: { min: 13, max: 18 }
+            text: Heavy industry road
+          - roll: { min: 19, max: 23 }
+            text: Canal
+          - roll: { min: 24, max: 29 }
+            text: Natural river (polluted)
+          - roll: { min: 30, max: 30 }
+            text: Natural river (unpolluted)
+          - roll: { min: 31, max: 36 }
+            text: Synth park
+          - roll: { min: 37, max: 39 }
+            text: Natural park
+          - roll: { min: 40, max: 43 }
+            text: Bridge over... (roll again)
+          - roll: { min: 44, max: 46 }
+            text: Beach (polluted)
+          - roll: { min: 47, max: 50 }
+            text: Lake (polluted)
+          - roll: { min: 51, max: 55 }
+            text: Lake (unpolluted)
+          - roll: { min: 56, max: 59 }
+            text: Construction zone
+          - roll: { min: 60, max: 63 }
+            text: Dilapidated structures
+          - roll: { min: 64, max: 67 }
+            text: Abandoned nuclear facility
+          - roll: { min: 68, max: 68 }
+            text: Beach (unpolluted)
+          - roll: { min: 69, max: 74 }
+            text: Nature reserve
+          - roll: { min: 75, max: 80 }
+            text: Micro desert
+          - roll: { min: 81, max: 86 }
+            text: Sinkhole
+          - roll: { min: 87, max: 92 }
+            text: Natural gas deposits
+          - roll: { min: 93, max: 98 }
+            text: Swamp
+          - roll: { min: 99, max: 100 }
+            <<: &ActionTheme
+              text: '[Action](datasworn:oracle_rollable:starforged/core/action) + [Theme](datasworn:oracle_rollable:starforged/core/theme)'
+              oracle_rolls:
+                - oracle: oracle_rollable:starforged/core/action
+                  auto: true
+                - oracle: oracle_rollable:starforged/core/theme
+                  auto: true
+    collections:
+      city:
+        name: City
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        contents:
+          authority_style:
+            name: Authority Style
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: None / lawless
+              - roll: { min: 11, max: 25 }
+                text: Ineffectual
+              - roll: { min: 26, max: 39 }
+                text: Intolerant
+              - roll: { min: 40, max: 45 }
+                text: Fair
+              - roll: { min: 46, max: 62 }
+                text: Unyielding
+              - roll: { min: 63, max: 85 }
+                text: Corrupt
+              - roll: { min: 86, max: 100 }
+                text: Oppressive
+          authority_entity:
+            name: Authority Entity
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 15 }
+                text: Corporation (singular)
+              - roll: { min: 16, max: 30 }
+                text: Corporations (multiple)
+              - roll: { min: 31, max: 45 }
+                text: Gang (singular)
+              - roll: { min: 46, max: 55 }
+                text: Gangs (multiple)
+              - roll: { min: 56, max: 70 }
+                text: Government
+              - roll: { min: 71, max: 85 }
+                text: Anarchists
+              - roll: { min: 86, max: 100 }
+                text: Religious Fanatics
+          type:
+            name: Type
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Autonomous city
+              - roll: { min: 11, max: 25 }
+                text: Industrial city
+              - roll: { min: 26, max: 39 }
+                text: Smart city
+              - roll: { min: 40, max: 45 }
+                text: Metropolis
+              - roll: { min: 46, max: 62 }
+                text: Gateway city
+              - roll: { min: 63, max: 85 }
+                text: Port city
+              - roll: { min: 86, max: 100 }
+                text: Dome city
+          population:
+            name: Population
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 35 }
+                text: 1 million - 10 million
+              - roll: { min: 36, max: 65 }
+                text: 10 million - 100 million
+              - roll: { min: 66, max: 80 }
+                text: 100 million - 500 million
+              - roll: { min: 81, max: 95 }
+                text: 500 million - 1 billion
+              - roll: { min: 96, max: 100 }
+                text: 1 billion +
+          density:
+            name: Density
+            oracle_type: table_text3
+            type: oracle_rollable
+            column_labels:
+              roll: Roll
+              text: Density (/km2)
+              text2: Density (/sqmi)
+              text3: Example
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 35 }
+                text: 17,288
+                text2: 44,778
+                text3: Seoul
+              - roll: { min: 36, max: 65 }
+                text: 22,937
+                text2: 59,406
+                text3: Mumbai
+              - roll: { min: 66, max: 80 }
+                text: 93,333
+                text2: 241,731
+                text3: Night City
+              - roll: { min: 81, max: 95 }
+                text: 100,000
+                text2: 258,998
+                text3:
+              - roll: { min: 96, max: 100 }
+                text: 200,000
+                text2: 517,997
+                text3:
+        collections:
+          name:
+            name: Name
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              identity:
+                name: Identity
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 2 }
+                    text: Aegis
+                  - roll: { min: 3, max: 4 }
+                    text: Aurora
+                  - roll: { min: 5, max: 6 }
+                    text: Brink
+                  - roll: { min: 7, max: 8 }
+                    text: Bulwark
+                  - roll: { min: 9, max: 10 }
+                    text: Buzz
+                  - roll: { min: 11, max: 12 }
+                    text: Concord
+                  - roll: { min: 13, max: 14 }
+                    text: Dark
+                  - roll: { min: 15, max: 16 }
+                    text: Dawn
+                  - roll: { min: 17, max: 18 }
+                    text: Desire
+                  - roll: { min: 19, max: 20 }
+                    text: Devil
+                  - roll: { min: 21, max: 22 }
+                    text: Dusk
+                  - roll: { min: 23, max: 24 }
+                    text: Elysium
+                  - roll: { min: 25, max: 26 }
+                    text: Emerald
+                  - roll: { min: 27, max: 28 }
+                    text: Faith
+                  - roll: { min: 29, max: 30 }
+                    text: Felicity
+                  - roll: { min: 31, max: 32 }
+                    text: Fortune
+                  - roll: { min: 33, max: 34 }
+                    text: Glimmer
+                  - roll: { min: 35, max: 36 }
+                    text: Gloom
+                  - roll: { min: 37, max: 38 }
+                    text: Gold
+                  - roll: { min: 39, max: 40 }
+                    text: Grace
+                  - roll: { min: 41, max: 42 }
+                    text: Hyperion
+                  - roll: { min: 43, max: 43 }
+                    text: Karma
+                  - roll: { min: 44, max: 45 }
+                    text: Kepler
+                  - roll: { min: 46, max: 47 }
+                    text: Koshiba
+                  - roll: { min: 48, max: 49 }
+                    text: Legacy
+                  - roll: { min: 50, max: 51 }
+                    text: Liberty
+                  - roll: { min: 52, max: 53 }
+                    text: Mist
+                  - roll: { min: 54, max: 55 }
+                    text: Music
+                  - roll: { min: 56, max: 57 }
+                    text: Needle(s)
+                  - roll: { min: 58, max: 58 }
+                    text: Neo +roll again
+                  - roll: { min: 59, max: 60 }
+                    text: Neoma
+                  - roll: { min: 61, max: 62 }
+                    text: Night
+                  - roll: { min: 63, max: 64 }
+                    text: Nova
+                  - roll: { min: 65, max: 66 }
+                    text: Nyx
+                  - roll: { min: 67, max: 68 }
+                    text: Onyx
+                  - roll: { min: 69, max: 70 }
+                    text: Paradox
+                  - roll: { min: 71, max: 72 }
+                    text: Paragon
+                  - roll: { min: 73, max: 73 }
+                    text: Pinnacle
+                  - roll: { min: 74, max: 75 }
+                    text: Polaris
+                  - roll: { min: 76, max: 77 }
+                    text: Rain
+                  - roll: { min: 78, max: 79 }
+                    text: Rampart
+                  - roll: { min: 80, max: 81 }
+                    text: Redemption
+                  - roll: { min: 82, max: 82 }
+                    text: Ruby
+                  - roll: { min: 83, max: 84 }
+                    text: Rust
+                  - roll: { min: 85, max: 86 }
+                    text: Sagan
+                  - roll: { min: 87, max: 88 }
+                    text: Sanctity
+                  - roll: { min: 89, max: 90 }
+                    text: Saphire
+                  - roll: { min: 91, max: 92 }
+                    text: Sigil
+                  - roll: { min: 93, max: 94 }
+                    text: Silver
+                  - roll: { min: 95, max: 96 }
+                    text: Solitude
+                  - roll: { min: 97, max: 98 }
+                    text: Star(s)
+                  - roll: { min: 99, max: 100 }
+                    text: Wonder
+              template:
+                name: City Name Template
+                oracle_type: table_text
+                type: oracle_rollable
+                _source: *Source
+                rows:
+                  - roll: { min: 1, max: 35 }
+                    text: '[Identity](datasworn:oracle_rollable:cyberforged/map/city/name/identity) City'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/map/city/name/identity}} City'
+                  - roll: { min: 36, max: 67 }
+                    text: 'City of (the) [Identity](datasworn:oracle_rollable:cyberforged/map/city/name/identity)'
+                    template:
+                      text: 'City of (the) {{text>oracle_rollable:cyberforged/map/city/name/identity}}'
+                  - roll: { min: 68, max: 90 }
+                    text: '[Identity](datasworn:oracle_rollable:cyberforged/map/city/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/map/city/name/identity}}'
+                  - roll: { min: 91, max: 100 }
+                    text: '[City type](datasworn:oracle_rollable:cyberforged/map/city/type) + [Identity](datasworn:oracle_rollable:cyberforged/map/city/name/identity)'
+                    template:
+                      text: '{{text>oracle_rollable:cyberforged/map/city/type}} + {{text>oracle_rollable:cyberforged/map/city/name/identity}}'
+
+      district:
+        name: District
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        contents:
+          security:
+            name: Security Rating
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: AAA
+              - roll: { min: 2, max: 2 }
+                text: AA
+              - roll: { min: 3, max: 3 }
+                text: A
+              - roll: { min: 4, max: 5 }
+                text: B
+              - roll: { min: 6, max: 6 }
+                text: C
+              - roll: { min: 7, max: 7 }
+                text: D
+              - roll: { min: 8, max: 8 }
+                text: E
+              - roll: { min: 9, max: 10 }
+                text: F
+          events:
+            name: Events
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 5 }
+                text: leading to delayed emergency response times.
+              - roll: { min: 6, max: 11 }
+                text: leading to aggressive random traffic stops.
+              - roll: { min: 12, max: 16 }
+                text: leading to innocent casualties.
+              - roll: { min: 17, max: 22 }
+                text: leading to protests that end in looting.
+              - roll: { min: 23, max: 27 }
+                text: leading to community cohesion / unification.
+              - roll: { min: 28, max: 33 }
+                text: leading to public fear.
+              - roll: { min: 34, max: 38 }
+                text: leading to slow / apprehensive police actions.
+              - roll: { min: 39, max: 44 }
+                text: leading to political unrest.
+              - roll: { min: 45, max: 49 }
+                text: leading to riots.
+              - roll: { min: 50, max: 55 }
+                text: leading to civilians taking up arms.
+              - roll: { min: 56, max: 60 }
+                text: leading to vigilantism.
+              - roll: { min: 61, max: 66 }
+                text: leading to increased prices on all goods.
+              - roll: { min: 67, max: 71 }
+                text: leading to resource scarcity.
+              - roll: { min: 72, max: 77 }
+                text: leading to people moving out of the district.
+              - roll: { min: 78, max: 82 }
+                text: leading to overzealous police actions.
+              - roll: { min: 83, max: 88 }
+                text: leading to a neighborhood being ostracized.
+              - roll: { min: 89, max: 93 }
+                text: leading to neighborhood gentrification.
+              - roll: { min: 94, max: 99 }
+                text: leading to increased corporate surveillance.
+              - roll: { min: 100, max: 100 }
+                text: '[Descriptor](datasworn:oracle_rollable:starforged/core/descriptor) + [Focus](datasworn:oracle_rollable:starforged/core/focus)'
+                oracle_rolls:
+                  - oracle: oracle_rollable:starforged/core/descriptor
+                    auto: true
+                  - oracle: oracle_rollable:starforged/core/focus
+                    auto: true
+      neighborhood:
+        name: Neighborhood
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        contents:
+          trouble:
+            name: Neighborhood Trouble
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 3 }
+                text: Battle for prime realestate
+              - roll: { min: 4, max: 6 }
+                text: Betrayal from within
+              - roll: { min: 7, max: 8 }
+                text: Caught in the crossfire
+              - roll: { min: 9, max: 11 }
+                text: Changing environment
+              - roll: { min: 12, max: 13 }
+                text: Clash of cultures
+              - roll: { min: 14, max: 17 }
+                text: Dangerous discovery
+              - roll: { min: 18, max: 21 }
+                text: Depleted supplies
+              - roll: { min: 22, max: 24 }
+                text: Deprived of a resource
+              - roll: { min: 25, max: 28 }
+                text: Failing technology
+              - roll: { min: 29, max: 32 }
+                text: Feuding factions
+              - roll: { min: 33, max: 34 }
+                text: Neighborhood lockdown
+              - roll: { min: 35, max: 38 }
+                text: Hazardous environment
+              - roll: { min: 39, max: 42 }
+                text: Hostile critters
+              - roll: { min: 43, max: 45 }
+                text: Rioting civilians
+              - roll: { min: 46, max: 48 }
+                text: Impending attack
+              - roll: { min: 49, max: 51 }
+                text: Impending disaster
+              - roll: { min: 52, max: 53 }
+                text: Invasive organizations
+              - roll: { min: 54, max: 55 }
+                text: Mounting debt
+              - roll: { min: 56, max: 57 }
+                text: Mysterious deaths
+              - roll: { min: 58, max: 60 }
+                text: Overdue delivery
+              - roll: { min: 61, max: 62 }
+                text: Plagued by sickness
+              - roll: { min: 63, max: 65 }
+                text: Preyed upon by a faction
+              - roll: { min: 66, max: 67 }
+                text: Revolt against oppression
+              - roll: { min: 68, max: 69 }
+                text: Sabotaged technology
+              - roll: { min: 70, max: 71 }
+                text: Intimidated by a faction
+              - roll: { min: 72, max: 74 }
+                text: Police withdrawal
+              - roll: { min: 75, max: 76 }
+                text: Someone is ill or injured
+              - roll: { min: 77, max: 78 }
+                text: Someone is missing
+              - roll: { min: 79, max: 80 }
+                text: Stolen technology or object
+              - roll: { min: 81, max: 83 }
+                text: Strange phenomenon
+              - roll: { min: 84, max: 86 }
+                text: Toxic waste or pollution
+              - roll: { min: 87, max: 88 }
+                text: Volatile energy source
+              - roll: { min: 89, max: 90 }
+                text: Corporate investment
+              - roll: { min: 91, max: 100 }
+                <<: *ActionTheme
+          encounters:
+            name: Encounters
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 4 }
+                text: A gang shootout begins.
+              - roll: { min: 5, max: 8 }
+                text: A street-race is about to begin.
+              - roll: { min: 9, max: 12 }
+                text: Trauma teams are flooding into the neighborhood.
+              - roll: { min: 13, max: 17 }
+                text: Street vendors are peddling their wares, a bit too aggressively.
+              - roll: { min: 18, max: 22 }
+                text: A long line is forming outside of <roll for premises>.
+              - roll: { min: 23, max: 26 }
+                text: A group of young punks on bikes ride up with weapons in hand.
+              - roll: { min: 27, max: 30 }
+                text: Two PD officers run through the street, chasing a suspect.
+              - roll: { min: 31, max: 34 }
+                text: MaxTac units roll in with their roof-mounted guns whirring loudly.
+              - roll: { min: 35, max: 39 }
+                text: A squad of professional mercenaries quickly move into a building.
+              - roll: { min: 40, max: 43 }
+                text: A group of CorpSec with weapons drawn, protect a VTOL being loaded with unmarked boxes.
+              - roll: { min: 44, max: 47 }
+                text: A military recruiter is handing out flyers on the street and stopping any young person.
+              - roll: { min: 48, max: 51 }
+                text: A person is being shaken down by a group of gang bangers with knives.
+              - roll: { min: 52, max: 55 }
+                text: A patrol car blares its megaphone, repeating the same general command to the public.
+              - roll: { min: 56, max: 59 }
+                text: The street has been fully closed off by a mixture of police, military and Corp Sec.
+              - roll: { min: 60, max: 63 }
+                text: An impromptu musical performance is held by a group of buskers.
+              - roll: { min: 64, max: 67 }
+                text: A preacher suddenly screams as they fall to the floor clutching their head.
+              - roll: { min: 68, max: 71 }
+                text: The sound of gunfire erupts in an otherwise abandoned building.
+              - roll: { min: 72, max: 75 }
+                text: Zoo animals suddenly come prowling from an alleyway.
+              - roll: { min: 76, max: 79 }
+                text: A vehicle crash causes massive traffic problems.
+              - roll: { min: 80, max: 83 }
+                text: A ripper doc is being hauled out of their place of work by two mean looking goons.
+              - roll: { min: 84, max: 87 }
+                text: A group of criminals come bursting out of a <premises>, and begin piling into an unmarked vehicle.
+              - roll: { min: 88, max: 91 }
+                text: Five clearly drunk corp executives stumble out of a <premises>.
+              - roll: { min: 92, max: 96 }
+                text: Officers are conducting routine stop-and-identify ID Checks on passerby's.
+              - roll: { min: 97, max: 100 }
+                text: A series of small explosions are heard in different directions throughout the neighborhood.
+        collections:
+          purpose:
+            name: Purpose
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              aaa_aa:
+                name: DSR AAA-AA
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                recommended_rolls: { min: 1, max: 4 }
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Living
+                  - roll: { min: 16, max: 30 }
+                    text: Community
+                  - roll: { min: 31, max: 45 }
+                    text: Commercial
+                  - roll: { min: 46, max: 60 }
+                    text: Technical
+                  - roll: { min: 61, max: 70 }
+                    text: Corporate
+                  - roll: { min: 71, max: 80 }
+                    text: Industrial
+                  - roll: { min: 81, max: 95 }
+                    text: Medical
+                  - roll: { min: 96, max: 100 }
+                    text: Arcology
+              a_b:
+                name: DSR A-B
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                recommended_rolls: { min: 1, max: 4 }
+                rows:
+                  - roll: { min: 1, max: 25 }
+                    text: Living
+                  - roll: { min: 26, max: 45 }
+                    text: Community
+                  - roll: { min: 46, max: 60 }
+                    text: Commercial
+                  - roll: { min: 61, max: 65 }
+                    text: Technical
+                  - roll: { min: 66, max: 75 }
+                    text: Corporate
+                  - roll: { min: 76, max: 88 }
+                    text: Industrial
+                  - roll: { min: 89, max: 98 }
+                    text: Medical
+                  - roll: { min: 99, max: 100 }
+                    text: Arcology
+              c_d:
+                name: DSR C-D
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                recommended_rolls: { min: 1, max: 4 }
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Living
+                  - roll: { min: 16, max: 30 }
+                    text: Community
+                  - roll: { min: 31, max: 40 }
+                    text: Commercial
+                  - roll: { min: 41, max: 55 }
+                    text: Technical
+                  - roll: { min: 56, max: 69 }
+                    text: Corporate
+                  - roll: { min: 70, max: 94 }
+                    text: Industrial
+                  - roll: { min: 95, max: 99 }
+                    text: Medical
+                  - roll: { min: 100, max: 100 }
+                    text: Arcology
+              e_f:
+                name: DSR E-F
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                recommended_rolls: { min: 1, max: 4 }
+                rows:
+                  - roll: { min: 1, max: 30 }
+                    text: Living
+                  - roll: { min: 31, max: 49 }
+                    text: Community
+                  - roll: { min: 50, max: 59 }
+                    text: Commercial
+                  - roll: { min: 60, max: 63 }
+                    text: Technical
+                  - roll: { min: 64, max: 64 }
+                    text: Corporate
+                  - roll: { min: 65, max: 90 }
+                    text: Industrial
+                  - roll: { min: 91, max: 100 }
+                    text: Medical
+          premises_type:
+            name: Premises Type
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              residential:
+                name: "Purpose: Residential"
+                canonical_name: Residential
+                <<: &PremiseType
+                  oracle_type: table_text
+                  type: oracle_rollable
+                  _source:
+                    <<: *Source
+                  recommended_rolls: { min: 1, max: 4 }
+                rows:
+                  - roll: { min: 1, max: 35 }
+                    <<: &TypeCommunity
+                      text: '[Community](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/community)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/community}}'
+                  - roll: { min: 36, max: 45 }
+                    <<: &TypeCommercial
+                      text: '[Commercial](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/commercial)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/commercial}}'
+                  - roll: { min: 46, max: 55 }
+                    <<: &TypeTechnical
+                      text: '[Technical](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/technical)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/technical}}'
+                  - roll: { min: 56, max: 65 }
+                    <<: &TypeCorporate
+                      text: '[Corporate](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/corporate)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/corporate}}'
+                  - roll: { min: 66, max: 67 }
+                    <<: &TypeIndustrial
+                      text: '[Industrial](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/industrial)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/industrial}}'
+                  - roll: { min: 68, max: 77 }
+                    <<: &TypeMedical
+                      text: '[Medical](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/medical)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/medical}}'
+                  - roll: { min: 78, max: 82 }
+                    <<: &TypeMunicipal
+                      text: '[Municipal](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/municipal)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/municipal}}'
+                  - roll: { min: 83, max: 100 }
+                    <<: &TypeCriminal
+                      text: '[Criminal](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/criminal)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/criminal}}'
+              community:
+                name: "Purpose: Community"
+                canonical_name: Community
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 20 }
+                    <<: &TypeResidential
+                      text: '[Residential](datasworn:oracle_rollable:cyberforged/map/neighborhood/premises/residential)'
+                      template:
+                        text: '{{text>oracle_rollable:cyberforged/map/neighborhood/premises/residential}}'
+                  - roll: { min: 21, max: 45 }
+                    <<: *TypeCommercial
+                  - roll: { min: 46, max: 50 }
+                    <<: *TypeTechnical
+                  - roll: { min: 51, max: 65 }
+                    <<: *TypeCorporate
+                  - roll: { min: 66, max: 70 }
+                    <<: *TypeMedical
+                  - roll: { min: 71, max: 75 }
+                    <<: *TypeMunicipal
+                  - roll: { min: 76, max: 100 }
+                    <<: *TypeCriminal
+              commercial:
+                name: "Purpose: Commercial"
+                canonical_name: Commercial
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    <<: *TypeResidential
+                  - roll: { min: 16, max: 40 }
+                    <<: *TypeCommunity
+                  - roll: { min: 41, max: 55 }
+                    <<: *TypeTechnical
+                  - roll: { min: 56, max: 75 }
+                    <<: *TypeCorporate
+                  - roll: { min: 76, max: 80 }
+                    <<: *TypeIndustrial
+                  - roll: { min: 81, max: 85 }
+                    <<: *TypeMedical
+                  - roll: { min: 86, max: 100 }
+                    <<: *TypeCriminal
+              technical:
+                name: "Purpose: Technical"
+                canonical_name: Technical
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    <<: *TypeResidential
+                  - roll: { min: 6, max: 15 }
+                    <<: *TypeCommunity
+                  - roll: { min: 16, max: 35 }
+                    <<: *TypeCommercial
+                  - roll: { min: 36, max: 45 }
+                    <<: *TypeCorporate
+                  - roll: { min: 46, max: 55 }
+                    <<: *TypeIndustrial
+                  - roll: { min: 56, max: 65 }
+                    <<: *TypeMedical
+                  - roll: { min: 66, max: 75 }
+                    <<: *TypeMunicipal
+                  - roll: { min: 76, max: 100 }
+                    <<: *TypeCriminal
+              corporate:
+                name: "Purpose: Corporate"
+                canonical_name: Corporate
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    <<: *TypeResidential
+                  - roll: { min: 6, max: 30 }
+                    <<: *TypeCommunity
+                  - roll: { min: 31, max: 55 }
+                    <<: *TypeCommercial
+                  - roll: { min: 56, max: 70 }
+                    <<: *TypeTechnical
+                  - roll: { min: 71, max: 75 }
+                    <<: *TypeIndustrial
+                  - roll: { min: 76, max: 85 }
+                    <<: *TypeMedical
+                  - roll: { min: 86, max: 95 }
+                    <<: *TypeMunicipal
+                  - roll: { min: 96, max: 100 }
+                    <<: *TypeCriminal
+              industrial:
+                name: "Purpose: Industrial"
+                canonical_name: Industrial
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 10 }
+                    <<: *TypeCommunity
+                  - roll: { min: 11, max: 15 }
+                    <<: *TypeCommercial
+                  - roll: { min: 16, max: 35 }
+                    <<: *TypeTechnical
+                  - roll: { min: 36, max: 60 }
+                    <<: *TypeCorporate
+                  - roll: { min: 61, max: 70 }
+                    <<: *TypeMedical
+                  - roll: { min: 71, max: 75 }
+                    <<: *TypeMunicipal
+                  - roll: { min: 76, max: 100 }
+                    <<: *TypeCriminal
+              medical:
+                name: "Purpose: Medical"
+                canonical_name: Medical
+                <<: *PremiseType
+                rows:
+                  - roll: { min: 1, max: 25 }
+                    <<: *TypeResidential
+                  - roll: { min: 26, max: 35 }
+                    <<: *TypeCommunity
+                  - roll: { min: 36, max: 45 }
+                    <<: *TypeCommercial
+                  - roll: { min: 46, max: 50 }
+                    <<: *TypeTechnical
+                  - roll: { min: 51, max: 60 }
+                    <<: *TypeCorporate
+                  - roll: { min: 61, max: 65 }
+                    <<: *TypeIndustrial
+                  - roll: { min: 66, max: 85 }
+                    <<: *TypeMunicipal
+                  - roll: { min: 86, max: 100 }
+                    <<: *TypeCriminal
+          premises:
+            name: Premises
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              residential:
+                name: Residential
+                <<: &Premise
+                  oracle_type: table_text
+                  type: oracle_rollable
+                  _source:
+                    <<: *Source
+                rows:
+                  - roll: { min: 1, max: 17 }
+                    text: ($) Capsule Hotel
+                  - roll: { min: 18, max: 34 }
+                    text: ($) Subsidized Housing Project
+                  - roll: { min: 35, max: 37 }
+                    text: ($$$) Luxury Apartments
+                  - roll: { min: 38, max: 48 }
+                    text: ($$) Standard Apartment Complex
+                  - roll: { min: 49, max: 51 }
+                    text: ($$$) High End Hotel
+                  - roll: { min: 52, max: 54 }
+                    text: ($$$) Suburban Housing
+                  - roll: { min: 55, max: 65 }
+                    text: ($$) Business Hotel
+                  - roll: { min: 66, max: 82 }
+                    text: ($) Habitat Stack (Hab Stack)
+                  - roll: { min: 83, max: 99 }
+                    text: ($) Commieblocks or Danchi
+                  - roll: { min: 100, max: 100 }
+                    text: ($$$+) Gated Mansion(s)
+              technical:
+                name: Technical
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Consumer Electronics Store
+                  - roll: { min: 16, max: 30 }
+                    text: Data Storage
+                  - roll: { min: 31, max: 45 }
+                    text: Security Tech
+                  - roll: { min: 46, max: 55 }
+                    text: 3D Print Fabrication
+                  - roll: { min: 56, max: 70 }
+                    text: Electronics Repair
+                  - roll: { min: 71, max: 75 }
+                    text: AI Research Facility
+                  - roll: { min: 76, max: 80 }
+                    text: Game Dev Studio
+                  - roll: { min: 81, max: 85 }
+                    text: Entertainment Studio
+                  - roll: { min: 86, max: 100 }
+                    text: Server Farm
+              medical:
+                name: Medical
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Pharmacy
+                  - roll: { min: 16, max: 25 }
+                    text: Hospital
+                  - roll: { min: 26, max: 40 }
+                    text: Body Shops
+                  - roll: { min: 41, max: 45 }
+                    text: Cybershop
+                  - roll: { min: 46, max: 55 }
+                    text: Ripperdoc
+                  - roll: { min: 56, max: 60 }
+                    text: Cybernetic Fixit
+                  - roll: { min: 61, max: 70 }
+                    text: Clinic
+                  - roll: { min: 71, max: 85 }
+                    text: Tattoo Parlor
+                  - roll: { min: 86, max: 87 }
+                    text: Graveyard
+                  - roll: { min: 88, max: 90 }
+                    text: Nursing Home
+                  - roll: { min: 91, max: 93 }
+                    text: Crematorium
+                  - roll: { min: 94, max: 95 }
+                    text: Sanatorium / Mental Hospital
+                  - roll: { min: 96, max: 100 }
+                    text: Trauma Center
+              community:
+                name: Community
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 2 }
+                    text: Art Dealer or Gallery
+                  - roll: { min: 3, max: 13 }
+                    text: Religious Building
+                  - roll: { min: 14, max: 24 }
+                    text: School or College
+                  - roll: { min: 25, max: 40 }
+                    text: Ramenshop
+                  - roll: { min: 41, max: 46 }
+                    text: VRcade
+                  - roll: { min: 47, max: 52 }
+                    text: Gym
+                  - roll: { min: 53, max: 54 }
+                    text: Garage or Parking Block
+                  - roll: { min: 55, max: 60 }
+                    text: Nightclub
+                  - roll: { min: 61, max: 76 }
+                    text: Bar
+                  - roll: { min: 77, max: 88 }
+                    text: Restaurant
+                  - roll: { min: 89, max: 94 }
+                    text: Coffee Shop
+                  - roll: { min: 95, max: 96 }
+                    text: Pocket Park
+                  - roll: { min: 97, max: 98 }
+                    text: Movie Theater
+                  - roll: { min: 99, max: 100 }
+                    text: Multi-Level Car Park
+              corporate:
+                name: Corporate
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Shared Office Block
+                  - roll: { min: 16, max: 20 }
+                    text: Bank
+                  - roll: { min: 21, max: 35 }
+                    text: Skyrise Offices
+                  - roll: { min: 36, max: 48 }
+                    text: Research Facility
+                  - roll: { min: 49, max: 58 }
+                    text: Closed-Circuit Data Storage
+                  - roll: { min: 59, max: 68 }
+                    text: Private
+                  - roll: { min: 69, max: 73 }
+                    text: ISP / Net Provider
+                  - roll: { min: 74, max: 75 }
+                    text: Stadium
+                  - roll: { min: 76, max: 85 }
+                    text: Repurposed
+                  - roll: { min: 86, max: 100 }
+                    text: Terrassed Offices
+              municipal:
+                name: Municipal
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 11 }
+                    text: Police Prescinct
+                  - roll: { min: 12, max: 14 }
+                    text: Municipal Admin
+                  - roll: { min: 15, max: 17 }
+                    text: Community Center
+                  - roll: { min: 18, max: 18 }
+                    text: Homeless Shelter
+                  - roll: { min: 19, max: 29 }
+                    text: Fire Department
+                  - roll: { min: 30, max: 32 }
+                    text: Mayoral Offices
+                  - roll: { min: 33, max: 40 }
+                    text: Courthouse
+                  - roll: { min: 41, max: 52 }
+                    text: Jail
+                  - roll: { min: 53, max: 55 }
+                    text: City Grid Generator
+                  - roll: { min: 56, max: 58 }
+                    text: Library
+                  - roll: { min: 59, max: 61 }
+                    text: Museum
+                  - roll: { min: 62, max: 64 }
+                    text: Embassy
+                  - roll: { min: 65, max: 65 }
+                    text: Military Facilities
+                  - roll: { min: 66, max: 73 }
+                    text: Post Office
+                  - roll: { min: 74, max: 81 }
+                    text: University / College
+                  - roll: { min: 82, max: 92 }
+                    text: Highschool
+                  - roll: { min: 93, max: 100 }
+                    text: Orphanage
+              commercial:
+                name: Commercial
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 10 }
+                    text: Chop shop / Garage
+                  - roll: { min: 11, max: 18 }
+                    text: Hypermarket
+                  - roll: { min: 19, max: 43 }
+                    text: Fast Food Franchise
+                  - roll: { min: 44, max: 45 }
+                    text: Department Store
+                  - roll: { min: 46, max: 47 }
+                    text: Vehicle Showroom
+                  - roll: { min: 48, max: 49 }
+                    text: Fashion Boutique
+                  - roll: { min: 50, max: 54 }
+                    text: Mall
+                  - roll: { min: 55, max: 56 }
+                    text: Pop-Up Market
+                  - roll: { min: 57, max: 61 }
+                    text: Taxi Firm
+                  - roll: { min: 62, max: 66 }
+                    text: Licensed Weapon retailer
+                  - roll: { min: 67, max: 74 }
+                    text: Franchised Corner Store
+                  - roll: { min: 75, max: 84 }
+                    text: Fast Fashion Shop
+                  - roll: { min: 85, max: 92 }
+                    text: Alcohol Store
+                  - roll: { min: 93, max: 100 }
+                    text: Pawnshop
+              industrial:
+                name: Industrial
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 5 }
+                    text: Industrial Harbor
+                  - roll: { min: 6, max: 20 }
+                    text: Storage Units
+                  - roll: { min: 21, max: 30 }
+                    text: Public Transport Hub
+                  - roll: { min: 31, max: 45 }
+                    text: Bulk Transport Company
+                  - roll: { min: 46, max: 60 }
+                    text: Warehousing
+                  - roll: { min: 61, max: 75 }
+                    text: Courier Service
+                  - roll: { min: 76, max: 80 }
+                    text: Airport
+                  - roll: { min: 81, max: 90 }
+                    text: Trainstation
+                  - roll: { min: 91, max: 100 }
+                    text: Tiered Greenhouses
+              criminal:
+                name: Criminal
+                <<: *Premise
+                rows:
+                  - roll: { min: 1, max: 15 }
+                    text: Drug Den
+                  - roll: { min: 16, max: 35 }
+                    text: Gang Hideout
+                  - roll: { min: 36, max: 40 }
+                    text: Smuggler's home
+                  - roll: { min: 41, max: 45 }
+                    text: (body) Cleaner's office
+                  - roll: { min: 46, max: 60 }
+                    text: Illegal Arms Dealer
+                  - roll: { min: 61, max: 65 }
+                    text: Oyabun's Home
+                  - roll: { min: 66, max: 70 }
+                    text: Pawnshop
+                  - roll: { min: 71, max: 85 }
+                    text: Chopshop
+                  - roll: { min: 86, max: 95 }
+                    text: Occupied Safehouse
+                  - roll: { min: 96, max: 100 }
+                    text: Roll again
+          people:
+            name: People
+            oracle_type: tables
+            type: oracle_collection
+            _source:
+              <<: *Source
+            contents:
+              disposition:
+                name: Disposition
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                recommended_rolls: { min: 1, max: 2 }
+                rows:
+                  - roll: { min: 1, max: 1 }
+                    text: Accepting
+                  - roll: { min: 2, max: 2 }
+                    text: Accountable
+                  - roll: { min: 3, max: 4 }
+                    text: Aggressive
+                  - roll: { min: 5, max: 5 }
+                    text: Altruistic
+                  - roll: { min: 6, max: 6 }
+                    text: Anxious
+                  - roll: { min: 7, max: 7 }
+                    text: Apathetic
+                  - roll: { min: 8, max: 8 }
+                    text: Ashamed
+                  - roll: { min: 9, max: 9 }
+                    text: Assertive
+                  - roll: { min: 10, max: 10 }
+                    text: Biased
+                  - roll: { min: 11, max: 11 }
+                    text: Bitter
+                  - roll: { min: 12, max: 12 }
+                    text: Callous
+                  - roll: { min: 13, max: 13 }
+                    text: Candid
+                  - roll: { min: 14, max: 15 }
+                    text: Caring
+                  - roll: { min: 16, max: 16 }
+                    text: Combative
+                  - roll: { min: 17, max: 17 }
+                    text: Condescending
+                  - roll: { min: 18, max: 18 }
+                    text: Cooperative
+                  - roll: { min: 19, max: 19 }
+                    text: Curious
+                  - roll: { min: 20, max: 21 }
+                    text: Cynical
+                  - roll: { min: 22, max: 22 }
+                    text: Deceitful
+                  - roll: { min: 23, max: 23 }
+                    text: Dejected
+                  - roll: { min: 24, max: 24 }
+                    text: Delusional
+                  - roll: { min: 25, max: 25 }
+                    text: Demanding
+                  - roll: { min: 26, max: 27 }
+                    text: Dependent
+                  - roll: { min: 28, max: 28 }
+                    text: Desperate
+                  - roll: { min: 29, max: 29 }
+                    text: Disgruntled
+                  - roll: { min: 30, max: 30 }
+                    text: Dismissive
+                  - roll: { min: 31, max: 31 }
+                    text: Disrespectful
+                  - roll: { min: 32, max: 33 }
+                    text: Distant
+                  - roll: { min: 34, max: 34 }
+                    text: Distressed
+                  - roll: { min: 35, max: 35 }
+                    text: Empathetic
+                  - roll: { min: 36, max: 36 }
+                    text: Friendly
+                  - roll: { min: 37, max: 37 }
+                    text: Harsh
+                  - roll: { min: 38, max: 39 }
+                    text: Helpful
+                  - roll: { min: 40, max: 40 }
+                    text: Helpless
+                  - roll: { min: 41, max: 41 }
+                    text: Honest
+                  - roll: { min: 42, max: 42 }
+                    text: Hostile
+                  - roll: { min: 43, max: 43 }
+                    text: Humble
+                  - roll: { min: 44, max: 45 }
+                    text: Independent
+                  - roll: { min: 46, max: 46 }
+                    text: Indifferent
+                  - roll: { min: 47, max: 47 }
+                    text: Insincere
+                  - roll: { min: 48, max: 48 }
+                    text: Kind
+                  - roll: { min: 49, max: 49 }
+                    text: Melodramatic
+                  - roll: { min: 50, max: 51 }
+                    text: Merciless
+                  - roll: { min: 52, max: 52 }
+                    text: Modest
+                  - roll: { min: 53, max: 53 }
+                    text: Nervous
+                  - roll: { min: 54, max: 54 }
+                    text: Obedient
+                  - roll: { min: 55, max: 55 }
+                    text: Open
+                  - roll: { min: 56, max: 57 }
+                    text: Passionate
+                  - roll: { min: 58, max: 58 }
+                    text: Passive
+                  - roll: { min: 59, max: 59 }
+                    text: Passive Aggressive
+                  - roll: { min: 60, max: 60 }
+                    text: Patronizing
+                  - roll: { min: 61, max: 61 }
+                    text: Pedantic
+                  - roll: { min: 62, max: 63 }
+                    text: Polite
+                  - roll: { min: 64, max: 64 }
+                    text: Pompous
+                  - roll: { min: 65, max: 65 }
+                    text: Pretentious
+                  - roll: { min: 66, max: 66 }
+                    text: Prudish
+                  - roll: { min: 67, max: 67 }
+                    text: Reasonable
+                  - roll: { min: 68, max: 69 }
+                    text: Resentful
+                  - roll: { min: 70, max: 70 }
+                    text: Reserved
+                  - roll: { min: 71, max: 71 }
+                    text: Responsible
+                  - roll: { min: 72, max: 72 }
+                    text: Ruthless
+                  - roll: { min: 73, max: 73 }
+                    text: Sarcastic
+                  - roll: { min: 74, max: 75 }
+                    text: Self-absorbed
+                  - roll: { min: 76, max: 76 }
+                    text: Selfish
+                  - roll: { min: 77, max: 77 }
+                    text: Selfless
+                  - roll: { min: 78, max: 78 }
+                    text: Shy
+                  - roll: { min: 79, max: 79 }
+                    text: Smug
+                  - roll: { min: 80, max: 81 }
+                    text: Snobbish
+                  - roll: { min: 82, max: 82 }
+                    text: Spiteful
+                  - roll: { min: 83, max: 83 }
+                    text: Stubborn
+                  - roll: { min: 84, max: 84 }
+                    text: Supportive
+                  - roll: { min: 85, max: 85 }
+                    text: Suspicious
+                  - roll: { min: 86, max: 87 }
+                    text: Sympathetic
+                  - roll: { min: 88, max: 88 }
+                    text: Threatening
+                  - roll: { min: 89, max: 89 }
+                    text: Timid
+                  - roll: { min: 90, max: 90 }
+                    text: Tolerant
+                  - roll: { min: 91, max: 91 }
+                    text: Trusting
+                  - roll: { min: 92, max: 93 }
+                    text: Unapproachable
+                  - roll: { min: 94, max: 94 }
+                    text: Uncommunicative
+                  - roll: { min: 95, max: 95 }
+                    text: Uncooperative
+                  - roll: { min: 96, max: 96 }
+                    text: Unfriendly
+                  - roll: { min: 97, max: 97 }
+                    text: Vain
+                  - roll: { min: 98, max: 99 }
+                    text: Wanting
+                  - roll: { min: 100, max: 100 }
+                    text: Withdrawn
+              first_look:
+                name: First Look
+                oracle_type: table_text
+                type: oracle_rollable
+                _source:
+                  <<: *Source
+                rows:
+                  - roll: { min: 1, max: 3 }
+                    text: Abashed
+                  - roll: { min: 4, max: 5 }
+                    text: Accented
+                  - roll: { min: 6, max: 8 }
+                    text: Accompanied
+                  - roll: { min: 9, max: 10 }
+                    text: Adorned
+                  - roll: { min: 11, max: 13 }
+                    text: Aged
+                  - roll: { min: 14, max: 15 }
+                    text: Alluring
+                  - roll: { min: 16, max: 18 }
+                    text: Armed
+                  - roll: { min: 19, max: 20 }
+                    text: Armored
+                  - roll: { min: 21, max: 23 }
+                    text: Athletic
+                  - roll: { min: 24, max: 25 }
+                    text: Attractive
+                  - roll: { min: 26, max: 28 }
+                    text: Augmented
+                  - roll: { min: 29, max: 30 }
+                    text: Concealed
+                  - roll: { min: 31, max: 33 }
+                    text: Distracted
+                  - roll: { min: 34, max: 35 }
+                    text: Eccentric
+                  - roll: { min: 36, max: 38 }
+                    text: Energetic
+                  - roll: { min: 39, max: 40 }
+                    text: Flashy
+                  - roll: { min: 41, max: 43 }
+                    text: Graceful
+                  - roll: { min: 44, max: 45 }
+                    text: Grim
+                  - roll: { min: 46, max: 48 }
+                    text: Haggard
+                  - roll: { min: 49, max: 50 }
+                    text: Ill-equipped
+                  - roll: { min: 51, max: 53 }
+                    text: Imposing
+                  - roll: { min: 54, max: 55 }
+                    text: Large
+                  - roll: { min: 56, max: 58 }
+                    text: Mutated
+                  - roll: { min: 59, max: 60 }
+                    text: Plain
+                  - roll: { min: 61, max: 63 }
+                    text: Poised
+                  - roll: { min: 64, max: 65 }
+                    text: Scarred
+                  - roll: { min: 66, max: 68 }
+                    text: Scruffy
+                  - roll: { min: 69, max: 70 }
+                    text: Shifty
+                  - roll: { min: 71, max: 73 }
+                    text: Sickly
+                  - roll: { min: 74, max: 75 }
+                    text: Slight
+                  - roll: { min: 76, max: 78 }
+                    text: Swaggering
+                  - roll: { min: 79, max: 80 }
+                    text: Tatooed
+                  - roll: { min: 81, max: 83 }
+                    text: Threatened
+                  - roll: { min: 84, max: 85 }
+                    text: Uncanny
+                  - roll: { min: 86, max: 88 }
+                    text: Visibly disabled
+                  - roll: { min: 89, max: 90 }
+                    text: Weathered
+                  - roll: { min: 91, max: 93 }
+                    text: Well-equipped
+                  - roll: { min: 94, max: 95 }
+                    text: Wiry
+                  - roll: { min: 96, max: 98 }
+                    text: Wounded
+                  - roll: { min: 99, max: 100 }
+                    text: Youthful
+      premises:
+        name: Premises
+        oracle_type: tables
+        type: oracle_collection
+        _source:
+          <<: *Source
+        contents:
+          busy_level:
+            name: Busy Level
+            oracle_type: table_text2
+            type: oracle_rollable
+            column_labels:
+              roll: Roll
+              text: Busy Level
+              text2: Effect
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 10 }
+                text: Empty
+                text2: Do not roll for occupants.
+              - roll: { min: 11, max: 30 }
+                text: Calm
+                text2: Roll for occupants once.
+              - roll: { min: 31, max: 55 }
+                text: Normal
+                text2: Roll for occupants 2-3 times.
+              - roll: { min: 56, max: 75 }
+                text: Busy
+                text2: Roll for occupants 4 times.
+              - roll: { min: 76, max: 90 }
+                text: Packed
+                text2: Roll for occupants 4-5 times.
+              - roll: { min: 91, max: 100 }
+                text: Suspicious
+                text2: Roll for occupants once, and apply the same 3 times.
+          occupants:
+            name: Occupants
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 3 }
+                text: A group of three Corp workers in suits.
+              - roll: { min: 4, max: 7 }
+                text: Two street-level gangers.
+              - roll: { min: 8, max: 10 }
+                text: One off-duty military officer.
+              - roll: { min: 11, max: 13 }
+                text: Four factory workers on a break.
+              - roll: { min: 14, max: 17 }
+                text: One business person on a hectic phone call.
+              - roll: { min: 18, max: 20 }
+                text: One homeless person in rags.
+              - roll: { min: 21, max: 23 }
+                text: A local, known street doc with scrubs on.
+              - roll: { min: 24, max: 26 }
+                text: One EMT in uniform.
+              - roll: { min: 27, max: 30 }
+                text: One elderly military veteran.
+              - roll: { min: 31, max: 33 }
+                text: Two highschool kids.
+              - roll: { min: 34, max: 36 }
+                text: One fellow runner with hidden weapons.
+              - roll: { min: 37, max: 39 }
+                text: Two people in suits with government style ear-wigs and sunglasses.
+              - roll: { min: 40, max: 42 }
+                text: One gang boss and their two loyal guards.
+              - roll: { min: 43, max: 45 }
+                text: One hacker with his tech-set in front of them.
+              - roll: { min: 46, max: 49 }
+                text: Five party-goers in the midst of a night on the town.
+              - roll: { min: 50, max: 52 }
+                text: One micro-celebrity.
+              - roll: { min: 53, max: 55 }
+                text: Two municipal maintenance workers.
+              - roll: { min: 56, max: 58 }
+                text: One Trix service engineer in gear and ready to fix the net.
+              - roll: { min: 59, max: 61 }
+                text: One city auditor in a cheap suit.
+              - roll: { min: 62, max: 64 }
+                text: Two police detectives.
+              - roll: { min: 65, max: 68 }
+                text: Four urban-scavengers in rag-tag punk clothes.
+              - roll: { min: 69, max: 71 }
+                text: A class of 10 children and their teacher on a field trip.
+              - roll: { min: 72, max: 74 }
+                text: Two police officers.
+              - roll: { min: 75, max: 77 }
+                text: Two unemployed day-laborers.
+              - roll: { min: 78, max: 81 }
+                text: One bus driver on their 20 minute break.
+              - roll: { min: 82, max: 84 }
+                text: One police captain and their family.
+              - roll: { min: 85, max: 93 }
+                text: Two premises staff members.
+              - roll: { min: 94, max: 100 }
+                text: The premises owner.
+          aesthetics:
+            name: Aesthetics
+            oracle_type: table_text
+            type: oracle_rollable
+            _source:
+              <<: *Source
+            rows:
+              - roll: { min: 1, max: 1 }
+                text: "'Grown' by nanites."
+              - roll: { min: 2, max: 3 }
+                text: A forgotten crime scene.
+              - roll: { min: 4, max: 4 }
+                text: A riot of satellite dishes.
+              - roll: { min: 5, max: 5 }
+                text: Accumulated trash heaps.
+              - roll: { min: 6, max: 7 }
+                text: All windows damaged.
+              - roll: { min: 8, max: 8 }
+                text: An active crime scene.
+              - roll: { min: 9, max: 10 }
+                text: Anti-drone system.
+              - roll: { min: 11, max: 11 }
+                text: AR heavy. Otherwise plain.
+              - roll: { min: 12, max: 13 }
+                text: Bad epoxy repairs.
+              - roll: { min: 14, max: 14 }
+                text: Bad wiring; high emf; black outs.
+              - roll: { min: 15, max: 16 }
+                text: Bright emoji glyphs and graphics.
+              - roll: { min: 17, max: 17 }
+                text: Brutalist.
+              - roll: { min: 18, max: 19 }
+                text: Built out of scavenged parts.
+              - roll: { min: 20, max: 20 }
+                text: Catastrophically polluted.
+              - roll: { min: 21, max: 22 }
+                text: Cellular black hole.
+              - roll: { min: 23, max: 23 }
+                text: Chic and minimalist.
+              - roll: { min: 24, max: 25 }
+                text: Clearly a repurposed municipal structure.
+              - roll: { min: 26, max: 27 }
+                text: Completely automated access and otherwise.
+              - roll: { min: 28, max: 28 }
+                text: Criss-crossed by unsecured cables and wiring.
+              - roll: { min: 29, max: 29 }
+                text: Crumbling cheapcrete.
+              - roll: { min: 30, max: 30 }
+                text: Decrepit and rundown.
+              - roll: { min: 31, max: 32 }
+                text: Elaborate balconies.
+              - roll: { min: 33, max: 33 }
+                text: Encased in plastic siding.
+              - roll: { min: 34, max: 35 }
+                text: Evidently endorsed by celebutant.
+              - roll: { min: 36, max: 36 }
+                text: Exotic/foreign architecture.
+              - roll: { min: 37, max: 38 }
+                text: Extensive drone docks.
+              - roll: { min: 39, max: 39 }
+                text: Extensive solar grid and fog catchers.
+              - roll: { min: 40, max: 40 }
+                text: External utilities.
+              - roll: { min: 41, max: 41 }
+                text: Extreme security protocols.
+              - roll: { min: 42, max: 42 }
+                text: Extremely leaky.
+              - roll: { min: 43, max: 43 }
+                text: For sale/to-let signs out front.
+              - roll: { min: 44, max: 44 }
+                text: Gothic style.
+              - roll: { min: 45, max: 45 }
+                text: Graffitipocalypse/street art heavy.
+              - roll: { min: 46, max: 46 }
+                text: Has an aggressively enforced no-parking zone.
+              - roll: { min: 47, max: 47 }
+                text: Hidden squatters.
+              - roll: { min: 48, max: 48 }
+                text: High tech equipment.
+              - roll: { min: 49, max: 49 }
+                text: Inadequate security.
+              - roll: { min: 50, max: 50 }
+                text: Incomplete.
+              - roll: { min: 51, max: 51 }
+                text: Industrial style.
+              - roll: { min: 52, max: 52 }
+                text: Infested with rogue remotes.
+              - roll: { min: 53, max: 53 }
+                text: Labyrinthine.
+              - roll: { min: 54, max: 54 }
+                text: Legacy infrastructure from a long time ago.
+              - roll: { min: 55, max: 55 }
+                text: Main entrance has an out of order sign.
+              - roll: { min: 56, max: 56 }
+                text: Mainly populated by hoarders.
+              - roll: { min: 57, max: 57 }
+                text: Malfunctioning incessant alarm.
+              - roll: { min: 58, max: 58 }
+                text: Nano immune system.
+              - roll: { min: 59, max: 59 }
+                text: Newly renovated.
+              - roll: { min: 60, max: 60 }
+                text: Not a building, but mobile.
+              - roll: { min: 61, max: 61 }
+                text: Obscured by ad screens.
+              - roll: { min: 62, max: 62 }
+                text: Obvious corporate sponsor.
+              - roll: { min: 63, max: 63 }
+                text: Obvious fire damage.
+              - roll: { min: 64, max: 64 }
+                text: Obvious flooding damage.
+              - roll: { min: 65, max: 65 }
+                text: Obvious gang turf.
+              - roll: { min: 66, max: 66 }
+                text: Obvious rat or roach problem.
+              - roll: { min: 67, max: 67 }
+                text: Patrolled by hired rent-a-cops.
+              - roll: { min: 68, max: 68 }
+                text: People queue to enter.
+              - roll: { min: 69, max: 69 }
+                text: Permadamp.
+              - roll: { min: 70, max: 70 }
+                text: Popular with particular subculture.
+              - roll: { min: 71, max: 71 }
+                text: Promotes having an AI guardian.
+              - roll: { min: 72, max: 72 }
+                text: Reinforced for repair work.
+              - roll: { min: 73, max: 73 }
+                text: Scheduled for demolition signs everywhere.
+              - roll: { min: 74, max: 74 }
+                text: Security camera overkill.
+              - roll: { min: 75, max: 75 }
+                text: Self sufficient.
+              - roll: { min: 76, max: 76 }
+                text: Several trashed cars out front.
+              - roll: { min: 77, max: 77 }
+                text: Shows signs of over-the-top security measures.
+              - roll: { min: 78, max: 78 }
+                text: Signage promotes religion.
+              - roll: { min: 79, max: 79 }
+                text: Signs claim this to be an independent nation state.
+              - roll: { min: 80, max: 80 }
+                text: Signs of having been a war zone.
+              - roll: { min: 81, max: 81 }
+                text: Skywalks to other buildings.
+              - roll: { min: 82, max: 82 }
+                text: Slowly collapsing or subsiding.
+              - roll: { min: 83, max: 83 }
+                text: Suggesting selective access.
+              - roll: { min: 84, max: 84 }
+                text: Surrounded by slum-like structures.
+              - roll: { min: 85, max: 85 }
+                text: Sweatshop conditions.
+              - roll: { min: 86, max: 86 }
+                text: Taken over by junkies.
+              - roll: { min: 87, max: 87 }
+                text: Tinted glass and carbon nano-tubes.
+              - roll: { min: 88, max: 88 }
+                text: Totally sterile facade.
+              - roll: { min: 89, max: 89 }
+                text: Trying too hard to be higher class than it is.
+              - roll: { min: 90, max: 90 }
+                text: Unfinished extension or empty levels.
+              - roll: { min: 91, max: 91 }
+                text: Unpleasant micro-climate.
+              - roll: { min: 92, max: 92 }
+                text: Unusual smell.
+              - roll: { min: 93, max: 93 }
+                text: Utilised solely for storage.
+              - roll: { min: 94, max: 94 }
+                text: Veiled behind polymer sheeting.
+              - roll: { min: 95, max: 95 }
+                text: Very few working lights.
+              - roll: { min: 96, max: 96 }
+                text: Very noisy utilities.
+              - roll: { min: 97, max: 97 }
+                text: Well guarded.
+              - roll: { min: 98, max: 98 }
+                text: Windows boarded with opaque acrylic.
+              - roll: { min: 99, max: 99 }
+                text: Years of clumsy modification.
+              - roll: { min: 100, max: 100 }
+                <<: *ActionTheme
