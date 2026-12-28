@@ -419,7 +419,7 @@
       "name": "Killian Gillespie"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2025-06-23",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1459,6 +1459,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you seize an objective in a fight__, envision how you take decisive action. Then, roll the challenge dice and compare to your progress.\n\nIf you have the upper hand, check the result as normal. If you are in a bad spot, count a strong hit without a match as a weak hit, and a weak hit as a miss.\n\nOn a __strong hit__, you prevail. Take +1 momentum. If any objectives remain and the fight continues, you gain or retain the upper hand.\n\nOn a __weak hit__, you achieve your objective, but not without cost. Roll on the table below or choose one. If the fight continues, you are in a bad spot.\n\n{{table>move.oracle_rollable:revenant/combat/take_decisive_action.take_decisive_action}}\n\nOn a __miss__, you are defeated or fail your objective. [Meet with Disaster](datasworn:move:revenant/fate/meet_with_disaster).",
+          "track_type": "combat",
           "tracks": {
             "category": "Combat",
             "controls": {}
@@ -1607,6 +1608,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your relationship with a connection is ready to mature__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you now share a bond. Mark a reward on your bonds legacy track per the connection's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward.\n\nWhen a connection with whom you share a bond aids you on a move closely associated with their role, add +2 instead of the usual +1.\n\nOn a __weak hit__, as above, but they ask something more of you first. To gain the bond and the legacy reward, envision the nature of the request, and do it (or [Make a Plan](datasworn:move:revenant/plan/make_a_plan) to see it done).\n\nOn a __miss__, they reveal something that fundamentally alters or undermines your relationship. If you recommit to this relationship, roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the connection's rank by one (if not already epic).",
+          "track_type": "connection",
           "tracks": {
             "category": "Connection",
             "controls": {}
@@ -2007,6 +2009,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your expedition or survey comes to an end__, roll the challenge dice and compare to your progress for that track.\n\nOn a __strong hit__, you reach your destination or complete your survey. Mark a reward on your discoveries legacy track per expedition's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this expedition also mark the reward.\n\nOn a __weak hit__, as above, but you face an unforeseen complication at the end of your expedition. Make the legacy reward one rank lower (none for a troublesome expedition), and envision what you encounter.\n\nOn a __miss__, your destination is lost to you, or you come to understand the true nature or cost of the expedition. Envision what happens and choose one.\n\n  * Abandon the expedition: Envision the cost of this setback and [Meet with Disaster](datasworn:move:revenant/fate/meet_with_disaster).\n  * Return to the expedition: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the expedition's rank by one (if not already epic).",
+          "track_type": "expedition",
           "tracks": {
             "category": "Expedition",
             "controls": {}
@@ -2852,6 +2855,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you reach the end of your plan__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, your plan is complete. Mark a reward on your plans legacy track per the plan's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this plan also mark the reward.\n\nOn a __weak hit__, as above, but there is more to be done or you realize a fault in your plan. If you [Make a Plan](datasworn:move:revenant/plan/make_a_plan) to set things right, take your full legacy reward. Otherwise, make the reward one rank lower (none for a troublesome plan).\n\nOn a __miss__, your plan is undone through an unexpected complication or a significant flaw or resource requirement that causes hardship. Envision what happens and choose one.\n\n  * [Abandon Your Plan](datasworn:move:revenant/plan/abandon_your_plan).\n  * Recommit to the plan: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the plan's rank by one (if not already epic).",
+          "track_type": "plan",
           "tracks": {
             "category": "Plan",
             "controls": {}
@@ -3515,6 +3519,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When the scene challenge tension clock or progress track is filled, or when events lead to the scene's conclusion__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you achieve your objective unconditionally.\n\nOn a __weak hit__, you succeed, but not without cost. You must [Meet with Disaster](datasworn:move:revenant/fate/meet_with_disaster) but, you can make this a minor cost relative to the scope of the scene.\n\nOn a __miss__, you fail or are undermined by a dire and costly turn of events. [Meet with Disaster](datasworn:move:revenant/fate/meet_with_disaster).",
+          "track_type": "scene_challenge",
           "tracks": {
             "category": "Scene Challenge",
             "controls": {}
@@ -4627,6 +4632,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "The name anaconda applies to a group of snakes, but it is often used to refer to only one species, the green anaconda. The green anaconda is also known as the giant emerald anaconda, common anaconda or common water boa, and is the largest and heaviest snake in the world. There are reports of anacondas reaching over 5 meters in length and a typical adult weighs between 30 and 80 kilograms.\n\nWhile the anaconda is native to the Amazon and Orinoco basins of South America they have been observed in the wild in Florida. They are slow on land but stealthy in the water and as such they live in swamps and rivers in tropical rainforests and seasonally flooded savannas. With eyes and nasal openings on the top of their heads, they can lie in wait for prey while remaining nearly completely submerged.",
           "drives": [
             "Kill and feed",
@@ -4661,6 +4667,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "extreme",
           "description": "Brown bears are found across Eurasia and North America and are recognised as a national and state animal in several European countries. They commonly weigh up to 600 kilograms and, when standing fully upright on their hindlegs, can be over 3 meters tall. The brown bears strength has been estimated at 2.5 to 5 times that of a human.\n\nThey are one of the most omnivorous animals in the world and consume the greatest variety of foods of any bear. They are regularly curious about the potential of eating virtually anything they encounter. Their jaw structure has evolved to fit this dietary habit.\n\nBrown bears love to eat carrion and, as long as the Revenant pathogen is unable to infect them, they would quickly learn that zombies make for good eating. Brown bears are not afraid of humans and have long, sharp claws designed for rolling over logs. They are more than capable of tearing zombies limb from limb before they pose any threat to the bear.",
           "drives": [
             "Protect the cubs",
@@ -4696,6 +4703,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "Most deer populations require constant hunting or culling and are known to cause crop damage and stop forestry regeneration. The deer population in an area only typically limits itself naturally through disease and starvation.\n\nHistorically, people have hunted animals and found new and inventive ways of using every part of the animal with little to no waste. Deer make excellent animals to hunt because, apart from the meat, their hides are useful for making clothing and carrying bags. Their antlers can be used for making tool and knife handles. Their bones can be used to create tools that work as well as their metal counterparts such as needles, fish hooks or arrowheads. The fat of the deer can also be used to create soap and candles.",
           "drives": [
             "Graze and mate",
@@ -4733,6 +4741,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "Cougars, often called the puma, panther, or mountain lion, are large cats native to north and south America. They are solitary by nature and stand almost 1 meter tall and generally weigh up to 70 kilograms. Cougars get smaller the closer to the poles.\n\nUnlike other big cat man-eaters, cougars do not kill humans as a result of old age, but in defense of territory. Most attacks are in late spring and summer when juvenile cougars leave their mothers and search for new territory. Such behaviours has been documented in hunts, where a cougar is flushed out by dogs—which it is capable of outrunning. Then, the cougar circles around and mauls the hunter in an ambush attack.",
           "drives": [
             "Defend territory",
@@ -4768,6 +4777,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "Zombies are very capable grapplers and are able to latch on to prey. However, they lack the strength and fine motor skills for swimming and crossing fast running water. A zombie's limited movement means they have difficulty getting themselves out of mud or deep water. Any animals in the region that are capable of being infected by the Revenant pathogen may not even need to be bitten.\n\nWhether the creatures in the aquatic environment can become zombies or not, the decay from the great number of undead in the waters would have a detrimental effect on the ecosystem. In these cases crocodiles would prey upon living humans more aggressively than they do presently if they are unable to source other food. However, crocodiles are also not beyond consuming carrion and would easily digest zombie flesh.",
           "drives": [
             "Feed",
@@ -4803,6 +4813,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "While the lion is only native to Africa and India there are numerous zoos across the world that hold these animals as specimens. In the early days of an apocalypse, lions could be set free by their keepers who do not wish to see them starve in captivity. However, in the later days of the apocalypse their numbers will be limited where they are not native due to having a limited or non-existent breeding pool.\n\nLions generally sleep for 20 hours a day and are continuously trying to keep cool. If there is a cataclysm that causes a global temperature drop, lions would actually become more active as long as they can find food. In a region that has a deer population, this would be very easy.\n\nWhile a human wouldn't typically be a lions first choice of prey, they are fiercely territorial and would kill to defend themselves or their cubs. They would also attack humans if they were starving.",
           "drives": [
             "Hunt",
@@ -4837,6 +4848,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "troublesome",
           "description": "Piranha are a tropical freshwater fish native to South America but they can survive in waters as low as 10 degrees Celsius for brief periods. When in colder water they feed less and are unable to digest their food. However, when the water begins to warm up even slightly they become more aggressive as they will be ravenous.\n\nContrary to popular belief, piranhas are not capable of stripping a human to the bone in seconds and prefer smaller food or carrion. It is for this reason that people may release a large number of these fish into waterways that could become blocked with the undead. However, if the piranha decimated the other aquatic population, they would attack anything that wander into the water.\n\nPiranha have one of the strongest bites and, relative to body mass, the black piranha produces one of the most forceful bites measured among invertebrates. Although piranhas often attack as individuals, piranha only swim in large numbers to avoid other predators.",
           "drives": [
             "Find warm water",
@@ -4872,6 +4884,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "troublesome",
           "description": "Rats will do everything in their power to escape a creature larger than them. But, if there is no way to escape, a cornered rat would not hesitate to attack a human. The last-ditch response of a rat to any threat it can't run away from is to go absolutely berserk, shrieking and snapping its teeth audibly while leaping up to 70cm into the air.\n\nWhile a lone rat may not normally pose any challenge in combat, the stakes are high if it is capable of transmitting the Revenant pathogen.\n\nRats are notorious for eating anything and having an incredible immune system. The fleas on rats were responsible for the black plague of the 14th century. It was discovered that fleas that had contracted the Yersinia pestis bacterium—that caused the bubonic plague—would have an obstruction in their midgut. The obstruction would be purged through overfeeding and regurgitation. This resulted in thousands of the Y. Pestis to flush into the feeding site, infecting the host.\n\nThe bubonic plague was so impactful due to the mechanism upon which it was dependant. Rats were immune to the disease, allowing for them to become hosts and spread the disease throughout Europe. Humans lacked that resistance to the disease. When the infected humans died, the fleas would move onto a new host, thus creating a human epidemic.\n\nIn a zombie apocalypse it's entirely possible that rats could even feed upon the reanimated dead and contract the Revenant pathogen. When you fight an enemy that has been infected, you will need to [Avoid Being Bitten](datasworn:move:revenant/combat/avoid_being_bitten) (see p. 226).",
           "drives": [
             "Feed",
@@ -4905,6 +4918,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "In an apocalypse there would be many dogs left behind in cities as their owners are evacuated or killed. These dogs would quickly break free and form packs. While some of the smaller dog species would fall prey to the other dogs, the more resourceful of them would find their way into small spaces to escape danger and be able to access food that the larger dogs would have trouble reaching. This would ingratiate them into existing packs and secure their safety.\n\nSome of these dogs will have no fear of humans as other animals do and would eagerly run down a lone human or a few vulnerable travellers. However, dogs are bred throughout history to be domesticated and could become so again. A person willing to take the time and the risk with domesticating a dog could be rewarded with a loyal companion.",
           "drives": [
             "Protect territory",
@@ -4927,6 +4941,7 @@
           "variants": {
             "pack_of_wild_dogs": {
               "_id": "npc.variant:revenant/animal_kingdom/wild_dogs.pack_of_wild_dogs",
+              "challenge_rank": "formidable",
               "description": "A pack of Wild Dogs roaming together.",
               "name": "Pack of Wild Dogs",
               "nature": "Animal",
@@ -4948,6 +4963,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "Animals typically work on instincts developed over hundreds of thousands of years of evolution. Zombies do not match any of these pre-programmed responses designed to determine the proper reaction to any situation relevant to the animal's natural habitat. In the event there is no proper response, the final instinct kicks in - run! However, animals are highly capable of learning routines and survival tactics. In an apocalypse, the zombies would relentlessly follow fleeing wolves. The wolf's only tactic would be to go on the offensive and attack.\n\nAdult wolves stand almost 1 meter tall and weigh upwards of 40 kilograms with wolves growing larger the further north they live. They would have no trouble facing off against a few of the undead and their thick fur would protect them from even the most savage of human bites. Although wolves usually only kill when they are hungry, wolves have been known to kill when prey are vulnerable and easy to catch. When this happens they may return later to feed on the carcass, or they may leave it to scavengers. It is entirely possible that wolves could learn to cache food for the roaming undead to ensure they are not followed to their dens.",
           "drives": [
             "Fight rivals",
@@ -4970,6 +4986,7 @@
           "variants": {
             "pack_of_wolves": {
               "_id": "npc.variant:revenant/animal_kingdom/wolf.pack_of_wolves",
+              "challenge_rank": "extreme",
               "description": "A pack of Wolves roaming together.",
               "name": "Pack of Wolves",
               "nature": "Animal",
@@ -5011,6 +5028,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "troublesome",
           "description": "Without food, people can be driven to desperate acts. Cannibals prey on other humans for food. However, the skeletal flesh of a human contains only a meagre 32,000 calories. Assuming the minimum daily requirement of 2,400 calories per adult, one person would barely provide a days calorie needs for dozen cannibals. In post-apocalyptic times when daily exertion is greater and calorie needs higher, a single human body would stretch for much less.\n\nIt is because of this that cannibals are only found on their own or in very small groups, such as; an elderly couple in a run-down diner who drug some of their visitors to keep meat in the pies; an extended family of degenerate savages who eat whatever or whoever they can catch; or, a small town that seems wholesome enough until you learn the punishment for breaking their strict laws is forfeiting your choice of limb.",
           "drives": [
             "Consume human flesh"
@@ -5031,6 +5049,7 @@
           "variants": {
             "clan_of_cannibals": {
               "_id": "npc.variant:revenant/humanity/cannibal.clan_of_cannibals",
+              "challenge_rank": "formidable",
               "description": "A larger number of 6-10 Cannibals together as a clan.",
               "name": "Clan of Cannibals",
               "nature": "Human",
@@ -5038,6 +5057,7 @@
             },
             "group_of_cannibals": {
               "_id": "npc.variant:revenant/humanity/cannibal.group_of_cannibals",
+              "challenge_rank": "dangerous",
               "description": "A small number of 3-5 Cannibals together in a group.",
               "name": "Group of Cannibals",
               "nature": "Human",
@@ -5059,6 +5079,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "When the looting started in the cities people with firearms were able to retain the most of their possessions. Anywhere that sold firearms was overrun with people trying to take whatever they could to make it on their own. People that were shot and killed in the riots who had been hiding bites reanimated shortly afterwards as zombies and made those places hotspots for infestations.\n\nDuring the first few months of the Fall, inexperienced hunters found a temporary solution within the confines of abandoned farms. These forsaken agricultural havens became a reliable source of sustenance, harboring domesticated animals that had been left to fend for themselves in the wake of societal collapse.\n\nAmong the livestock, most of the cattle were dairy cows rather than their beef counterparts. The significance lay in the nature of dairy cows: if not milked regularly, typically within a week, they faced the risk of falling ill. With the absence of human caretakers, these once-productive creatures became vulnerable to both the unforgiving reality of the post-apocalyptic world and the imminent threat of disease. As a result, a considerable number of these dairy cows were culled. The beef cattle and other sizable domesticated animals faced an insurmountable challenge during the Ash. The ability to feed these larger animals became impossible, and regrettably, many were also culled as a harsh but pragmatic measure.\n\nAs the remnants of abandoned farms were gradually exhausted of their domesticated inhabitants, the focus of the hunters shifted toward the untamed wilderness. Now, the hunted prey primarily consisted of wild animals, as survivors adapted their strategies to the unpredictable challenges of hunting in the open, post-apocalyptic landscape. The shift from contained, domesticated animals to elusive and unpredictable wild game marked a transition in the survival tactics of the remaining human population, reflecting the evolving dynamics of their struggle for sustenance in a world forever altered by catastrophe.",
           "drives": [
             "Provide for the community",
@@ -5080,6 +5101,7 @@
           "variants": {
             "clan_of_hunters": {
               "_id": "npc.variant:revenant/humanity/hunter.clan_of_hunters",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Hunters together as a clan.",
               "name": "Clan of Hunters",
               "nature": "Human",
@@ -5087,6 +5109,7 @@
             },
             "group_of_hunters": {
               "_id": "npc.variant:revenant/humanity/hunter.group_of_hunters",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Hunters together in a group.",
               "name": "Group of Hunters",
               "nature": "Human",
@@ -5108,6 +5131,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "The Last Man On Earth, often abbreviated to L.M.O.E or called an Elmo, is a type of wasteland warrior that doesn't want to rejoin society. They've carved out a decent piece of the world for themselves and they'll be damned if anyone is coming to take it from them. Most of them have a decent arsenal of salvaged gear and the skills to use it.",
           "drives": [
             "Defend what they have claimed",
@@ -5143,6 +5167,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "People who have committed serious crimes against their community are cast out into the wastelands. These outcasts start their own groups and often can only survive by seizing what they need from others. Sometimes these people merely become highwaymen or bandits that do what they must to get by on their own. Others, however, relish the freedom to do what they want upon the helpless inhabitants of the wastelands.\n\nThe larger groups generally unite under the most extreme or ferocious warriors among them. These warlords hold great power and attract other militant zealots and power hungry followers. They have such a control over their domain that a warlord's presence is known through their diehard followers before they themselves are seen.",
           "drives": [
             "Loot",
@@ -5165,6 +5190,7 @@
           "variants": {
             "clan_of_outcasts": {
               "_id": "npc.variant:revenant/humanity/outcast.clan_of_outcasts",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Outcasts together as a clan.",
               "name": "Clan of Outcasts",
               "nature": "Human",
@@ -5172,6 +5198,7 @@
             },
             "group_of_outcasts": {
               "_id": "npc.variant:revenant/humanity/outcast.group_of_outcasts",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Outcasts together in a group.",
               "name": "Group of Outcasts",
               "nature": "Human",
@@ -5193,6 +5220,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "After the people who fled the cities had pillaged the farmlands and the supplies they had taken with them were spent, they needed to return to the cities. The undead had formed hordes that congested the streets and others had become trapped in cars or buildings. Scavenging was a dangerous but essential task. In the safe areas, enclaves were established and fortified. They became centres for trade and havens for travellers but they also became targets for the raiders.\n\nAnywhere the raiders settled would disrupt trade and, because the economy was directed at only the most basic subsistence, the enclaves that relied purely on trade would fail. Soon enclaves started forming bands of warriors called Rangers who would defend the regions.\n\nEnclaves that had set up in the wilderness were thriving. They had left the concreted earth and found arable land. They produced their own food, clothing, and shelter. However, some of them had been responsible for enabling raids on other enclaves by providing the outcasts with food and supplies in return for protection.\n\nThe Rangers endeavoured to establish a standing army to defend the enclaves that uphold some semblance of law and order.\n\nThose enclaves lucky enough to have a garrison of Rangers were fast growing and soon became economic hubs of their region. These hubs attracted a variety of people and, without reliable identification processes, any number of people cast out of their own enclaves also found a place to hide out in plain sight.",
           "drives": [
             "Follow orders",
@@ -5215,6 +5243,7 @@
           "variants": {
             "garrison_of_rangers": {
               "_id": "npc.variant:revenant/humanity/ranger.garrison_of_rangers",
+              "challenge_rank": "epic",
               "description": "A group of rangers (6-10) standing together in unity.",
               "name": "Garrison of Rangers",
               "nature": "Human",
@@ -5236,6 +5265,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "People brave or desperate enough to risk venturing into the cities and other resource-rich areas claim the title of Scavenger with pride. They have an uncanny luck of finding the best gear in the best condition and can access the most hidden places. They are capable of remaining undetected and often have enough provisions to hide out for days if not weeks. Scavengers are often willing to help or trade supplies for the right price.",
           "drives": [
             "Find new gear",
@@ -5258,6 +5288,7 @@
           "variants": {
             "clan_of_scavengers": {
               "_id": "npc.variant:revenant/humanity/scavenger.clan_of_scavengers",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Scavengers together as a clan.",
               "name": "Clan of Scavengers",
               "nature": "Human",
@@ -5265,6 +5296,7 @@
             },
             "group_of_scavengers": {
               "_id": "npc.variant:revenant/humanity/scavenger.group_of_scavengers",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Scavengers together in a group.",
               "name": "Group of Scavengers",
               "nature": "Human",
@@ -5286,6 +5318,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "troublesome",
           "description": "During the Uprising many people with science qualifications were selected under the mandates to form into teams. These specialists were given basic combat and survival training in the field. Many of these teams held, and now maintain, strategic positions to ensure disasters are avoided or essential services are kept operational for local enclaves. The role of Technician in the Post-Ash is a role revered by many and even the most violent warlord will not only allow but will ensure safe passage through their claimed territory.",
           "drives": [
             "Maintain essential services",
@@ -5307,6 +5340,7 @@
           "variants": {
             "clan_of_technicians": {
               "_id": "npc.variant:revenant/humanity/technician.clan_of_technicians",
+              "challenge_rank": "formidable",
               "description": "A larger number of 6-10 Technicians together as a clan.",
               "name": "Clan of Technicians",
               "nature": "Human",
@@ -5314,6 +5348,7 @@
             },
             "group_of_technicians": {
               "_id": "npc.variant:revenant/humanity/technician.group_of_technicians",
+              "challenge_rank": "dangerous",
               "description": "A small number of 3-5 Technicians together in a group.",
               "name": "Group of Technicians",
               "nature": "Human",
@@ -5335,6 +5370,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "extreme",
           "description": "A veteran is a person who has long experience in a particular field, usually combat. Veterans are often found leading hunting parties, protecting enclaves or escorting Technicians through the perilous wilds. They have valuable knowledge of the wastelands that is hard-earned and well protected.",
           "drives": [
             "Take action",
@@ -5370,6 +5406,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "A Warden is more than just a leader to their people. They understand the resources and maintenance requirements of their enclave and how the decisions they make affect the region. They are responsible for the security of their enclave and enforcing any regulations. In the face of danger, they are skilled negotiators but they also know when deadly force is required.",
           "drives": [
             "Do what needs to be done",
@@ -5423,6 +5460,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "epic",
           "description": "Instead of facing the slow and lumbering hordes of the walking dead you may want a foe that has fewer numbers and facing even one foe poses the likelihood of defeat.\n\nNo other mythological creature has received as much attention as the dragon. Tales of dragons are known in many cultures and were believed to be real for centuries. It's not clear where these tales originated but, huge flying serpents with venomous breath have been described in texts as early as the ancient Greeks and Sumerians. The belief in dragons was not just founded in legend but also in physical evidence. The knowledge of dinosaurs would not come for millennia and people would attribute the huge fossilised bones to those of dragons.\n\nTales of dragons ranged from being watchful protectors to malicious hunters. When Christianity spread dragons took on a solely sinister interpretation and came to represent Satan. The mouth of a dragon was at this time first depicted to breathe fire and was a symbol of the entrance to hell itself. The church even created their own legends of righteous saints battling and vanquishing Satan in the form of dragons. Dragons are, in fact, one of the only monsters whose purpose is that of a fearsome opponent to be slain.\n\nAs such, dragons make a superb foe to bring about the end of the world.",
           "drives": [
             "Hunt and devour",
@@ -5479,6 +5517,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "The Hulk is a zombie that has been supersized. The Revenant pathogen is known to regenerate tissue. Not perfectly, but it keeps the dead walking. Muscle regrowth is achieved through hypertrophy. This happens when muscles sustain damage or injury and the body repairs them by fusing them. This creates larger and stronger muscles. In a Hulk, the pathogen has focused on rebuilding muscle tissue too well.",
           "drives": [
             "Clear a path",
@@ -5512,6 +5551,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "The runner isn't technically a zombie, yet. They're a human that's been infected with the Revenant pathogen and are presently affected by the first stage. You can't reason with them. You can't hope against all odds that the person they once were will shine through. Hell, you can barely even outrun them. A runner will expend its total energy without reserve. It won't wait patiently for someone to cross their path. They run. And run. And run.\n\nRunners are why the Revenant pathogen spread so quickly. These vectors would run full tilt until they encountered their prey. Then, once they catch up to them, they'll try to tear them limb from limb. The pathogen enters the victims' blood and soon they'll also go through Stage 1 and join the hunt.",
           "drives": [
             "Chase the living"
@@ -5531,6 +5571,7 @@
           "variants": {
             "handful_of_runners": {
               "_id": "npc.variant:revenant/the_undead/runner.handful_of_runners",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Runners are roaming together.",
               "name": "Handful of Runners",
               "nature": "Undead",
@@ -5538,6 +5579,7 @@
             },
             "pack_of_runners": {
               "_id": "npc.variant:revenant/the_undead/runner.pack_of_runners",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Runners are roaming together in a pack.",
               "name": "Pack of Runners",
               "nature": "Undead",
@@ -5559,6 +5601,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "formidable",
           "description": "A sable is the result of a mutation in a zombie brain. When it's ready, or when circumstances force it, the sable will form by pushing the zombies black blood into the cranium. This will cause it to explode and any large chunks of brain matter is then drawn into the blood.\n\nSables then search out a new host and, when it enters them, begins to change their anatomy. The Revenant pathogen starts by taking control of the central nervous system and, once it has finished, goes to work on rebuilding the host's sinew and collagen.",
           "drives": [
             "Enter a host",
@@ -5593,6 +5636,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "extreme",
           "description": "Initially the host of a sable may try to verbally communicate with others and warn them away. This is because the pathogen has taken control of the body, but not completely. The host will try to flee to isolation and safety. Once it has undergone the last of its changes it will rejoin its previous companions.\n\nEventually, a sable-host is stronger and smarter than they were before and, is capable of totally replicating the host's mannerisms and remembering their memories. Due to their increased intelligence, a sable-host will wait for an opportune moment to feed and try to remain undetected.",
           "drives": [
             "Remain undetected",
@@ -5627,6 +5671,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "Screamers have mutated to form massive packs of the undead. A normal zombie moan can call their kin from only a short distance. Even so, when one moans and another hears it, they moan and so on and so forth.\n\nThe screamers can call other zombies from kilometers away. Their chest cavities are massive and reinforced with enough sinew and cartilage that they have been known to stop low-powered ammunition.\n\nWhen you see a screamer, you better hope you see it before it sees you or you're in for a lot of trouble.",
           "drives": [
             "Gather the undead"
@@ -5646,6 +5691,7 @@
           "variants": {
             "handful_of_screamers": {
               "_id": "npc.variant:revenant/the_undead/screamer.handful_of_screamers",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Screamers are roaming together.",
               "name": "Handful of Screamers",
               "nature": "Undead",
@@ -5653,6 +5699,7 @@
             },
             "pack_of_screamers": {
               "_id": "npc.variant:revenant/the_undead/screamer.pack_of_screamers",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Screamers are roaming together in a pack.",
               "name": "Pack of Screamers",
               "nature": "Undead",
@@ -5674,6 +5721,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "dangerous",
           "description": "The contents of a zombie's stomach is a cesspool of bacteria and disease. Touching a zombie's skin alone would be enough to require a range of medications. A spitter zombie is one that has mutated the ability to regurgitate the contents of their stomach with such force that it sprays up to two meters. It then uses the distraction as an advantage to gorge itself upon its victim and refill the now empty stomach.",
           "drives": [
             "Get within spitting range"
@@ -5694,6 +5742,7 @@
           "variants": {
             "handful_of_spitters": {
               "_id": "npc.variant:revenant/the_undead/spitter.handful_of_spitters",
+              "challenge_rank": "formidable",
               "description": "A small number of 3-5 Spitters are roaming together.",
               "name": "Handful of Spitters",
               "nature": "Undead",
@@ -5701,6 +5750,7 @@
             },
             "pack_of_spitters": {
               "_id": "npc.variant:revenant/the_undead/spitter.pack_of_spitters",
+              "challenge_rank": "extreme",
               "description": "A larger number of 6-10 Spitters are roaming together in a pack.",
               "name": "Pack of Spitters",
               "nature": "Undead",
@@ -5722,6 +5772,7 @@
             "title": "Revenant",
             "url": "https://www.drivethrurpg.com/en/product/457762/revenant"
           },
+          "challenge_rank": "troublesome",
           "description": "The features, drives, and tactics from the Zombie NPC can be applied to anything suffering from reanimation caused by the Revenant pathogen. You should apply it to any mutations that you choose to include as well as their own unique features, drives, and tactics.\n\nYou may also apply these features like a template to any of the NPC's listed under the 'Animal Kingdom' section if you want the Revenant pathogen to be capable of reanimating creatures other than humans.",
           "drives": [
             "Seek out the living",
@@ -5746,6 +5797,7 @@
           "variants": {
             "handful_of_zombies": {
               "_id": "npc.variant:revenant/the_undead/zombie.handful_of_zombies",
+              "challenge_rank": "dangerous",
               "description": "A small number of 3-5 Zombies are roaming together.",
               "name": "Handful of Zombies",
               "nature": "Undead",
@@ -5753,6 +5805,7 @@
             },
             "horde_of_zombies": {
               "_id": "npc.variant:revenant/the_undead/zombie.horde_of_zombies",
+              "challenge_rank": "epic",
               "description": "A full horde of hundreds of Zombies.",
               "name": "Horde of Zombies",
               "nature": "Undead",
@@ -5760,6 +5813,7 @@
             },
             "pack_of_zombies": {
               "_id": "npc.variant:revenant/the_undead/zombie.pack_of_zombies",
+              "challenge_rank": "formidable",
               "description": "A larger number of 6-10 Zombies are roaming together in a pack.",
               "name": "Pack of Zombies",
               "nature": "Undead",
@@ -40543,6 +40597,28 @@
   },
   "rarities": {},
   "rules": {
+    "challenge_ranks": {
+      "dangerous": {
+        "label": "dangerous",
+        "progress_ticks": 8
+      },
+      "epic": {
+        "label": "epic",
+        "progress_ticks": 1
+      },
+      "extreme": {
+        "label": "extreme",
+        "progress_ticks": 2
+      },
+      "formidable": {
+        "label": "formidable",
+        "progress_ticks": 4
+      },
+      "troublesome": {
+        "label": "troublesome",
+        "progress_ticks": 12
+      }
+    },
     "condition_meters": {
       "endurance": {
         "description": "Endurance represents your current physical condition and stamina.",
@@ -40666,24 +40742,69 @@
         "label": "vehicle troubles"
       }
     },
+    "momentum": {
+      "default_reset": 2,
+      "impact_max_penalty": 1,
+      "impact_reset_penalty": 1,
+      "label": "momentum",
+      "max": 10,
+      "min": -6,
+      "starting_value": 2
+    },
+    "position": {
+      "label": "position",
+      "order": [
+        "reactive",
+        "proactive"
+      ],
+      "states": {
+        "proactive": {
+          "label": "in control"
+        },
+        "reactive": {
+          "label": "in a bad spot"
+        }
+      }
+    },
     "special_tracks": {
       "bonds_legacy": {
         "description": "Create connections and build relationships.",
         "label": "bonds",
         "optional": false,
-        "shared": false
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
+        "shared": false,
+        "track_kind": "progress"
       },
       "discoveries_legacy": {
         "description": "Explore the savage lands you inhabit and overcome their chaos.",
         "label": "discoveries",
         "optional": false,
-        "shared": false
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
+        "shared": false,
+        "track_kind": "progress"
       },
       "plans_legacy": {
         "description": "Make plans and do what you must to see them fulfilled.",
         "label": "plans",
         "optional": false,
-        "shared": false
+        "progress": {
+          "experience_per_box": 2,
+          "rollover": {
+            "experience_per_box": 1
+          }
+        },
+        "shared": false,
+        "track_kind": "progress"
       }
     },
     "stats": {
@@ -40708,7 +40829,46 @@
         "label": "wits"
       }
     },
-    "tags": {}
+    "tags": {},
+    "tracks": {
+      "clock": {
+        "clock": {
+          "segment_options": [
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "label": "clock",
+        "track_kind": "clock"
+      },
+      "combat": {
+        "label": "combat",
+        "track_kind": "progress"
+      },
+      "connection": {
+        "label": "connection",
+        "track_kind": "progress"
+      },
+      "expedition": {
+        "label": "expedition",
+        "track_kind": "progress"
+      },
+      "plan": {
+        "label": "plan",
+        "track_kind": "progress"
+      },
+      "scene_challenge": {
+        "clock": {
+          "segment_options": [
+            4
+          ]
+        },
+        "label": "scene challenge",
+        "track_kind": "hybrid"
+      }
+    }
   },
   "site_domains": {},
   "site_themes": {},

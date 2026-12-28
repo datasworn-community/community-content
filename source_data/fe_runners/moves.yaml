@@ -418,6 +418,7 @@ moves:
         name: Fulfill Your Vow
         roll_type: progress_roll
         type: move
+        track_type: vow
         tracks:
           category: Vow
         trigger:
@@ -611,6 +612,7 @@ moves:
         name: Forge a Bond
         roll_type: progress_roll
         type: move
+        track_type: connection
         tracks:
           category: Connection
         trigger:
@@ -924,6 +926,7 @@ moves:
         name: Take Decisive Action
         roll_type: progress_roll
         type: move
+        track_type: combat
         tracks:
           category: Combat
         trigger:
