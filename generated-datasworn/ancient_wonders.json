@@ -2574,7 +2574,7 @@
       "name": "Ludic Pen"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2024-01-01",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
@@ -2731,20 +2731,16 @@
               "text": "On a __weak hit__, you learn from your mistakes. Mark two ticks on your quests legacy track and clear all progress on the failure track."
             }
           },
-          "roll_type": "progress_roll",
+          "roll_type": "special_track",
           "text": "__When you spend time reflecting on your hardships and missteps__, and your failure track is +6 or greater, roll your challenge dice and compare to your progress.\n\nOn a __strong hit__, you commit to a dramatic change. Mark one box on your quests legacy track, clear all progress on the failure track, and choose one.\n\n  * Change course: Discard a single asset, take 2 experience for each marked ability, and [Advance](move:ancient_wonders/reworking_your_legacy/advance) to spend this experience on new assets or upgrades. Unused experience is discarded.\n  * Make it right: [Swear an Iron Vow](move:starforged/quest/swear_an_iron_vow) and reroll any dice.\n  * Ready your next steps: Take +3 momentum.\n\nOn a __weak hit__, you learn from your mistakes. Mark two ticks on your quests legacy track and clear all progress on the failure track.\n\nOn a __miss__, you've learned the wrong lessons. Mark 1 tick on your quests legacy track and clear all progress on the failure track. Then, envision how you set off on an ill-fated path.",
-          "tracks": {
-            "category": "Failure",
-            "controls": {}
-          },
           "trigger": {
             "conditions": [
               {
                 "_id": "move.condition:ancient_wonders/failing_forward/learn_from_your_failures.0",
-                "method": "progress_roll",
+                "method": "player_choice",
                 "roll_options": [
                   {
-                    "using": "progress_track"
+                    "using": "failure_track"
                   }
                 ]
               }
@@ -2978,43 +2974,24 @@
           "replaces": [
             "move:starforged/legacy/continue_a_legacy"
           ],
-          "roll_type": "progress_roll",
+          "roll_type": "special_track",
           "text": "__When you retire from your life as Ironsworn, or succumb to death or desolation__, you may create a new character in your established setting. If you do, roll the challenge dice and compare to each of the former character's legacy tracks: quests, bonds, and discoveries (one roll per track).\n\nFor each __strong hit__, choose one from below, or one from the weak hit or miss options.\n\n  * Follow their path: Take one path or companion asset (regular or special) from the former character (at no cost), including any marked abilities.\n  * Share a connection: Take one connection from the former character, including any accrued progress or bond benefits.\n  * Accept an inheritance: Take the former character's command vehicle and one module or support vehicle (at no cost), including any marked abilities.\n\nFor each __weak hit__, choose one from below, or one from the miss options.\n\n  * See it through: Choose one of the former character's unfinished quests, and [Swear an Iron Vow](move:starforged/quest/swear_an_iron_vow) (with an automatic strong hit) to see it done. You may immediately mark up to half their earned progress (round down) on this quest.\n  * Rebuild a connection: Name one of the former character's connections, and envision how time or circumstances have changed them in a dramatic way. When you [Make a Connection](move:starforged/connection/make_a_connection) with them, take an automatic strong hit and mark two ticks on your bonds legacy track.\n  * Explore familiar ground: Name a location that was meaningful to the former character. When you first visit that place, envision how it has changed or is endangered. Then, mark two ticks on your discoveries legacy track.\n\nFor each __miss__, choose one.\n\n  * Deal with the aftermath: Envision how one of your former character's foes has gained power or influence.\n  * Switch loyalties: Envision how you begin in opposition to your former character's beliefs, goals, or allegiances.\n  * Open Pandora's Box: Envision how an advancement or discovery has unleashed unexpectedly dire consequences.",
-          "tracks": {
-            "category": "Legacy",
-            "controls": {}
-          },
           "trigger": {
             "conditions": [
               {
                 "_id": "move.condition:ancient_wonders/reworking_your_legacy/continue_a_legacy.0",
-                "method": "progress_roll",
+                "method": "all",
                 "roll_options": [
                   {
-                    "using": "progress_track"
-                  }
-                ],
-                "text": "Roll for Quests Legacy"
-              },
-              {
-                "_id": "move.condition:ancient_wonders/reworking_your_legacy/continue_a_legacy.1",
-                "method": "progress_roll",
-                "roll_options": [
+                    "using": "quests_legacy"
+                  },
                   {
-                    "using": "progress_track"
-                  }
-                ],
-                "text": "Roll for Bonds Legacy"
-              },
-              {
-                "_id": "move.condition:ancient_wonders/reworking_your_legacy/continue_a_legacy.2",
-                "method": "progress_roll",
-                "roll_options": [
+                    "using": "bonds_legacy"
+                  },
                   {
-                    "using": "progress_track"
+                    "using": "discoveries_legacy"
                   }
-                ],
-                "text": "Roll for Discoveries Legacy"
+                ]
               }
             ],
             "text": "When you retire from your life as Ironsworn, or succumb to death or desolation..."
@@ -3124,6 +3101,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you take note of the fruits of your labor__, roll the challenge dice and compare to your progress.\n\nOn a __hit__, envision and record a ledger item with a wealth value per the hiatus duration and hit result.\n\n| Hiatus Duration | On a Strong Hit | On a Weak Hit |\n|---|---|---|\n| Half a season | 3 value | 2 value |\n| A full season | 5 value | 3 value |\n\nOn a __strong hit with a match__, record an additional ledger item with a value equivalent to a weak hit.\n\nOn a __miss__, the result of your labors do not translate into anything of value, and you become aware of some unanticipated complication or realization. [Pay the Price](move:starforged/fate/pay_the_price).",
+          "track_type": "downtime",
           "tracks": {
             "category": "Profit",
             "controls": {}
@@ -63156,6 +63134,7 @@
   },
   "rarities": {},
   "rules": {
+    "challenge_ranks": {},
     "condition_meters": {},
     "impacts": {},
     "special_tracks": {
@@ -63163,11 +63142,27 @@
         "description": "Rewards your character for the lessons learned when you fail to overcome challenges.",
         "label": "failure track",
         "optional": true,
-        "shared": false
+        "progress": {
+          "experience_per_box": 0
+        },
+        "shared": false,
+        "track_kind": "progress"
       }
     },
     "stats": {},
-    "tags": {}
+    "tags": {},
+    "tracks": {
+      "downtime": {
+        "clock": {
+          "segment_options": [
+            4,
+            8
+          ]
+        },
+        "label": "downtime",
+        "track_kind": "hybrid"
+      }
+    }
   },
   "ruleset": "starforged",
   "site_domains": {},

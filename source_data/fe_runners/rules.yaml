@@ -48,3 +48,10 @@ rules:
     vehicle_troubles:
       label: Vehicle Trouble
       description: Not applicable for Fe-Runners
+  tracks:
+    route:
+      label: route
+      track_kind: progress
+    system:
+      label: system
+      track_kind: progress

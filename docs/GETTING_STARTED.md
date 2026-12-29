@@ -40,7 +40,7 @@ dependencies:
 publishDependencies:
   - id: starforged
     packageName: "@datasworn-community/starforged"
-    schemaLine: "0.4"
+    schemaLine: "0.5"
 ```
 
 Keep `@datasworn-community/starforged` in `devDependencies` when your source

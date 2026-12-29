@@ -15,3 +15,10 @@ rules:
       label: failure track
       description: Rewards your character for the lessons learned when you fail to overcome challenges.
       optional: true
+      progress: {}
+  tracks:
+    downtime:
+      label: downtime
+      track_kind: hybrid
+      clock:
+        segment_options: [4, 8]

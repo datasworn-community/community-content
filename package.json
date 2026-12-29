@@ -16,10 +16,13 @@
     "bun": ">=1.3"
   },
   "devDependencies": {
-    "@datasworn-community/build-tools": "0.4.0",
-    "@datasworn-community/core": "0.4.0",
-    "@datasworn-community/ironsworn-classic": "0.4.0",
-    "@datasworn-community/ironsworn-classic-delve": "0.4.0",
-    "@datasworn-community/starforged": "0.4.0"
+    "@datasworn-community/build-tools": "0.4.1-experimental.71.53a187944acc",
+    "@datasworn-community/core": "0.4.1-experimental.71.53a187944acc",
+    "@datasworn-community/ironsworn-classic": "0.5.0-experimental.30.9bd1dbe1d9da",
+    "@datasworn-community/ironsworn-classic-delve": "0.5.0-experimental.30.9bd1dbe1d9da",
+    "@datasworn-community/starforged": "0.5.0-experimental.30.9bd1dbe1d9da"
+  },
+  "overrides": {
+    "@datasworn-community/core": "0.4.1-experimental.71.53a187944acc"
   }
 }

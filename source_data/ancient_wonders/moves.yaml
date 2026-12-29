@@ -373,6 +373,7 @@ moves:
         name: Measure Profit
         roll_type: progress_roll
         type: move
+        track_type: downtime
         tracks:
           category: Profit
         trigger:
@@ -470,15 +471,14 @@ moves:
 
       learn_from_your_failures:
         name: Learn From Your Failures
-        roll_type: progress_roll
+        roll_type: special_track
         type: move
-        tracks:
-          category: Failure
         trigger:
           text: When you spend time reflecting on your hardships and missteps, and your failure track is +6 or greater...
           conditions:
-            - roll_options:
-                - using: progress_track
+            - method: player_choice
+              roll_options:
+                - using: failure_track
         text: |-
           __When you spend time reflecting on your hardships and missteps__, and your failure track is +6 or greater, roll your challenge dice and compare to your progress.
 
@@ -548,24 +548,18 @@ moves:
 
       continue_a_legacy:
         name: Continue a Legacy
-        roll_type: progress_roll
+        roll_type: special_track
         type: move
         replaces:
           - move:starforged/legacy/continue_a_legacy
-        tracks:
-          category: Legacy
         trigger:
           text: When you retire from your life as Ironsworn, or succumb to death or desolation...
           conditions:
-            - text: Roll for Quests Legacy
+            - method: all
               roll_options:
-                - using: progress_track
-            - text: Roll for Bonds Legacy
-              roll_options:
-                - using: progress_track
-            - text: Roll for Discoveries Legacy
-              roll_options:
-                - using: progress_track
+                - using: quests_legacy
+                - using: bonds_legacy
+                - using: discoveries_legacy
         text: |-
           __When you retire from your life as Ironsworn, or succumb to death or desolation__, you may create a new character in your established setting. If you do, roll the challenge dice and compare to each of the former character's legacy tracks: quests, bonds, and discoveries (one roll per track).
 

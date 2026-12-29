@@ -2548,7 +2548,7 @@
       "name": "Craig Smith"
     }
   ],
-  "datasworn_version": "0.4.0",
+  "datasworn_version": "0.5.0",
   "date": "2024-08-10",
   "delve_sites": {},
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
@@ -3752,6 +3752,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you seize an objective in a fight__, envision how you take decisive action. Then, roll the challenge dice and compare to your progress.\n\nIf you are in control, check the result as normal. If you are in a bad spot, count a strong hit without a match as a weak hit, and a weak hit as a miss.\n\nOn a __strong hit__, you prevail. Take +1 momentum. If any objectives remain and the fight continues, you are in control.\n\nOn a __weak hit__, you achieve your objective, but not without cost. Roll on the table below or choose one. If the fight continues, you are in a bad spot.\n\n{{table>move.oracle_rollable:fe_runners/combat/take_decisive_action.take_decisive_action}}\n\nOn a __miss__, you are defeated or your objective is lost. [Pay the Price](datasworn:move:fe_runners/fate/pay_the_price).",
+          "track_type": "combat",
           "tracks": {
             "category": "Combat",
             "controls": {}
@@ -3900,6 +3901,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your relationship with a connection is ready to evolve__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, you now share a bond. Mark a reward on your bonds legacy track per the connection's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who share this connection also mark the reward. Then, choose one.\n\n  * Bolster their influence: When they aid you on a move closely associated with their role, add +2 instead of +1.\n  * Expand their influence: Give them a second role. When they aid you on a move closely associated with either role, add +1 and take +1 momentum on a hit.\n\nOn a __weak hit__, as above, but they ask something more of you first. To gain the bond and the legacy reward, envision the nature of the request, and do it (or [Swear an Iron Vow](datasworn:move:fe_runners/quest/swear_an_iron_vow) to see it done).\n\nOn a __miss__, they reveal a motivation or background that puts you at odds. If you recommit to this relationship, roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the connection's rank by one (if not already epic).",
+          "track_type": "connection",
           "tracks": {
             "category": "Connection",
             "controls": {}
@@ -4579,6 +4581,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you are traveling the network to reach your desired segment__.  Roll the challenge dice and \n compare it to your progress.\n On a __strong hit__, you successfully enter the segment.\n On a __weak hit__, you succeed but you face an unforeseen consequence.  Envision what you encounter.\n On a __miss__, you can’t enter the segment.  Envision what happens and either:\n ●  You forcibly [Disconnect](datasworn:move:fe_runners/exploration/disconnect).\n ●  You [Pay the Price](datasworn:move:fe_runners/fate/pay_the_price).\n ●  Experience a setback and loose progress.  Roll both challenge dice and take the lowest value, \n clear that number of progress.  Then increase the difficult ranking by one.",
+          "track_type": "route",
           "tracks": {
             "category": "Segment",
             "controls": {}
@@ -4658,6 +4661,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your exploration of a system comes to an end__, roll the challenge dice and compare to your \nprogress.  Momentum is ignored on this roll.\nOn a __strong hit__, you locate your objective and the situation favors you.  Choose one.\n●  Make another move now (not a progress move), and add +1\n●  Take +1 momentum\nOn a __weak hit__, You locate your objective but face an unforeseen hazard or complication.  Envision what \nyou find (Ask the Oracle if unsure).\nOn a __miss__, your objective falls out of reach, you have been misled about the nature of your objective, or \nyou discover that this system holds unexpected depths.  If you continue your exploration, clear all but one \nfilled progress and raise the system’s rank by one (if not already epic)",
+          "track_type": "system",
           "tracks": {
             "category": "Exploration",
             "controls": {}
@@ -5514,6 +5518,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you reach the end of your quest__, roll the challenge dice and compare to your progress.\n\nOn a __strong hit__, your vow is fulfilled. Mark a reward on your quests legacy track per the vow's rank: troublesome=1 tick; dangerous=2 ticks; formidable=1 box; extreme=2 boxes; epic=3 boxes. Any allies who shared this vow also mark the reward.\n\nOn a __weak hit__, as above, but there is more to be done or you realize the truth of your quest. If you [Swear an Iron Vow](datasworn:move:fe_runners/quest/swear_an_iron_vow) to set things right, take your full legacy reward. Otherwise, make the reward one rank lower.\n\nOn a __miss__, your vow is undone through an unexpected complication or realization. Envision what happens and choose one.\n\n  * Give up on the quest: [Forsake Your Vow](datasworn:move:fe_runners/quest/forsake_your_vow).\n  * Recommit to the quest: Roll both challenge dice, take the lowest value, and clear that number of progress boxes. Then, raise the vow's rank by one (if not already epic).",
+          "track_type": "vow",
           "tracks": {
             "category": "Vow",
             "controls": {}
@@ -32105,6 +32110,7 @@
   },
   "rarities": {},
   "rules": {
+    "challenge_ranks": {},
     "condition_meters": {},
     "impacts": {
       "current_rig": {
@@ -32172,7 +32178,17 @@
     },
     "special_tracks": {},
     "stats": {},
-    "tags": {}
+    "tags": {},
+    "tracks": {
+      "route": {
+        "label": "route",
+        "track_kind": "progress"
+      },
+      "system": {
+        "label": "system",
+        "track_kind": "progress"
+      }
+    }
   },
   "ruleset": "starforged",
   "site_domains": {},
