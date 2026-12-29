@@ -4581,6 +4581,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When you are traveling the network to reach your desired segment__.  Roll the challenge dice and \n compare it to your progress.\n On a __strong hit__, you successfully enter the segment.\n On a __weak hit__, you succeed but you face an unforeseen consequence.  Envision what you encounter.\n On a __miss__, you can’t enter the segment.  Envision what happens and either:\n ●  You forcibly [Disconnect](datasworn:move:fe_runners/exploration/disconnect).\n ●  You [Pay the Price](datasworn:move:fe_runners/fate/pay_the_price).\n ●  Experience a setback and loose progress.  Roll both challenge dice and take the lowest value, \n clear that number of progress.  Then increase the difficult ranking by one.",
+          "track_type": "route",
           "tracks": {
             "category": "Segment",
             "controls": {}
@@ -4660,6 +4661,7 @@
           },
           "roll_type": "progress_roll",
           "text": "__When your exploration of a system comes to an end__, roll the challenge dice and compare to your \nprogress.  Momentum is ignored on this roll.\nOn a __strong hit__, you locate your objective and the situation favors you.  Choose one.\n●  Make another move now (not a progress move), and add +1\n●  Take +1 momentum\nOn a __weak hit__, You locate your objective but face an unforeseen hazard or complication.  Envision what \nyou find (Ask the Oracle if unsure).\nOn a __miss__, your objective falls out of reach, you have been misled about the nature of your objective, or \nyou discover that this system holds unexpected depths.  If you continue your exploration, clear all but one \nfilled progress and raise the system’s rank by one (if not already epic)",
+          "track_type": "system",
           "tracks": {
             "category": "Exploration",
             "controls": {}
@@ -32177,7 +32179,16 @@
     "special_tracks": {},
     "stats": {},
     "tags": {},
-    "tracks": {}
+    "tracks": {
+      "route": {
+        "label": "route",
+        "track_kind": "progress"
+      },
+      "system": {
+        "label": "system",
+        "track_kind": "progress"
+      }
+    }
   },
   "ruleset": "starforged",
   "site_domains": {},

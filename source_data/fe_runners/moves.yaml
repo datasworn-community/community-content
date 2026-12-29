@@ -1067,6 +1067,7 @@ moves:
         name: Infiltrate a Segment
         roll_type: progress_roll
         type: move
+        track_type: route
         tracks:
           category: Segment
         trigger:
@@ -1311,6 +1312,7 @@ moves:
         name: Locate Your Objective
         roll_type: progress_roll
         type: move
+        track_type: system
         tracks:
           category: Exploration
         trigger:
